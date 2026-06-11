@@ -1,0 +1,40 @@
+INFO:     Started server process [589167]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:55928 - "GET /v1/explore?node_id=http://music-search.org/data/song_dawn_chaser&depth=1 HTTP/1.1" 200 OK
+INFO:     203.234.62.169:52359 - "GET / HTTP/1.1" 200 OK
+INFO:     203.234.62.169:52359 - "GET /flutter_bootstrap.js HTTP/1.1" 200 OK
+INFO:     203.234.62.169:53038 - "GET /manifest.json HTTP/1.1" 200 OK
+INFO:     203.234.62.169:52359 - "GET /main.dart.js HTTP/1.1" 200 OK
+INFO:     203.234.62.169:52359 - "GET /assets/FontManifest.json HTTP/1.1" 200 OK
+INFO:     203.234.62.169:52359 - "GET /favicon.png HTTP/1.1" 200 OK
+INFO:     203.234.62.169:52172 - "GET /assets/fonts/MaterialIcons-Regular.otf HTTP/1.1" 200 OK
+INFO:     203.234.62.169:54662 - "GET /assets/packages/cupertino_icons/assets/CupertinoIcons.ttf HTTP/1.1" 200 OK
+INFO:     203.234.62.169:54662 - "GET /assets/AssetManifest.bin.json HTTP/1.1" 200 OK
+INFO:     203.234.62.169:52172 - "GET /assets/assets/images/main-logo.png HTTP/1.1" 200 OK
+INFO:     203.234.62.169:54662 - "GET /v1/search?q=a&limit=12&offset=0 HTTP/1.1" 200 OK
+INFO:     203.234.62.169:55313 - "GET /manifest.json HTTP/1.1" 200 OK
+INFO:     203.234.62.169:60322 - "GET /main.dart.js HTTP/1.1" 200 OK
+INFO:     203.234.62.169:60322 - "GET /assets/FontManifest.json HTTP/1.1" 200 OK
+INFO:     203.234.62.169:60322 - "GET /assets/fonts/MaterialIcons-Regular.otf HTTP/1.1" 200 OK
+INFO:     203.234.62.169:50214 - "GET /assets/packages/cupertino_icons/assets/CupertinoIcons.ttf HTTP/1.1" 200 OK
+INFO:     203.234.62.169:64839 - "GET / HTTP/1.1" 200 OK
+INFO:     203.234.62.169:64839 - "GET /flutter_bootstrap.js HTTP/1.1" 200 OK
+INFO:     203.234.62.169:64839 - "GET /favicon.png HTTP/1.1" 200 OK
+INFO:     203.234.62.169:64839 - "GET /assets/AssetManifest.bin.json HTTP/1.1" 200 OK
+INFO:     203.234.62.169:64839 - "GET /assets/assets/images/main-logo.png HTTP/1.1" 200 OK
+INFO:     203.234.62.169:64839 - "GET / HTTP/1.1" 200 OK
+INFO:     203.234.62.169:61758 - "GET /v1/search?q=a&limit=12&offset=0 HTTP/1.1" 200 OK
+INFO:     203.234.62.169:61758 - "GET /v1/explore?node_id=http%3A%2F%2Fmusic-search.org%2Fdata%2Fsong_brave_heart&depth=1 HTTP/1.1" 200 OK
+INFO:     203.234.62.169:57588 - "GET /v1/search?q=a&limit=12&offset=0 HTTP/1.1" 200 OK
+INFO:     203.234.62.169:60224 - "GET /v1/autocomplete?prefix=%E3%84%B7%E3%85%8C&limit=10 HTTP/1.1" 200 OK
+INFO:     203.234.62.169:60224 - "GET /v1/autocomplete?prefix=exo&limit=10 HTTP/1.1" 200 OK
+INFO:     203.234.62.169:60224 - "GET /v1/search?q=exo&limit=50&offset=0 HTTP/1.1" 200 OK
+INFO:     203.234.62.169:60224 - "GET /v1/search?q=a&limit=12&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43010 - "GET /v1/search?q=%EA%BF%88&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52888 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [589167]
