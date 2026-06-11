@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"PIDS=$(pgrep -f 'uvicorn api.main' | tr '\\\\n' ' '); [ -n \\\"$PIDS\\\" ] && kill -TERM $PIDS 2>/dev/null\\nsleep 2\\nss -tlnp 2>/dev/null | grep :8080 || echo 'free'\",\"description\":\"Stop backend...",
+  "error": "Exit code 144",
+  "timestamp": "2026-05-09T15:52:41.640Z",
+  "retry_count": 1
+}
