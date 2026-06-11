@@ -1,0 +1,14 @@
+무라벨 후보 파일 501개 검색
+수집된 후보 문장: 7
+중복 제거 후: 3
+
+앙상블 추론 시작 (3문장 × 5 PLM)...
+  추론: klue-bert (3문장)...OK
+  추론: klue-roberta (3문장)...OK
+  추론: kcbert (3문장)...OK
+  추론: koelectra (3문장)...OK
+  추론: deberta-v3 (3문장)...OK
+
+저장:
+  - /home/hj/research/sw_engineering/B_ml-kg-support-agent/data_expansion/v3/pseudo_labeled.jsonl
+  - /home/hj/research/sw_engineering/B_ml-kg-support-agent/data_expansion/v3/q4_pseudo_label_report.md

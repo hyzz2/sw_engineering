@@ -1,0 +1,38 @@
+=== 1. 가사 전용 소스 수집 ===
+  ✓ lyrics.csv: 86곡 (['no', 'year', 'title', 'artist', 'lyric', 'BPM'])
+  ✓ lyrics_analyzed_final.csv: 87곡 (['no', 'year', 'title', 'artist', 'lyric', 'BPM'])
+  ✓ lyrics_preprocessed.csv: 86곡 (['no', 'year', 'title', 'artist', 'source', 'lyric'])
+
+총 가사 문장 후보: 14669
+중복 제거 후: 3654
+
+=== 2. seed=42 val set으로 감정별 가중치 도출 ===
+가중치 shape: (5, 6)
+  klue-bert: [0.189, 0.191, 0.185, 0.186, 0.197, 0.202]
+  klue-roberta: [0.212, 0.207, 0.222, 0.21, 0.206, 0.203]
+  kcbert: [0.206, 0.205, 0.206, 0.209, 0.206, 0.2]
+  koelectra: [0.207, 0.207, 0.215, 0.209, 0.203, 0.199]
+  deberta-v3: [0.186, 0.19, 0.172, 0.186, 0.188, 0.195]
+
+=== 3. 3654문장 × 5 PLM 추론 ===
+  klue-bert ... (3654, 6)
+  klue-roberta ... (3654, 6)
+  kcbert ... (3654, 6)
+  koelectra ... (3654, 6)
+  deberta-v3 ... (3654, 6)
+
+=== 4. C Per-Emotion-Weighted 앙상블 ===
+
+=== 5. 라벨별 차등 임계치 ===
+  분노: ≥0.7
+  슬픔: ≥0.7
+  불안: ≥0.7
+  상처: ≥0.7
+  당황: ≥0.7
+  기쁨: ≥0.95
+
+저장:
+  - /home/hj/research/sw_engineering/B_ml-kg-support-agent/data_expansion/v3/pseudo_labeled_v2.jsonl
+  - /home/hj/research/sw_engineering/B_ml-kg-support-agent/data_expansion/v3/q4_v2_pseudo_label_report.md
+
+통과 라벨별: 분노=100, 슬픔=76, 불안=22, 상처=56, 당황=18, 기쁨=93

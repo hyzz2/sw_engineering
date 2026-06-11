@@ -1,0 +1,36 @@
+Device: cuda, Models: ['klue-bert', 'klue-roberta', 'kcbert', 'koelectra', 'deberta-v3'], Seeds: [42, 123, 2024]
+데이터: 3431문장
+
+=== seed=42 | val=515 test=515 ===
+  추론: klue-bert — val F1_macro=0.7518
+  추론: klue-roberta — val F1_macro=0.8441
+  추론: kcbert — val F1_macro=0.8214
+  추론: koelectra — val F1_macro=0.8267
+  추론: deberta-v3/home/hj/miniconda3/envs/sw_eng/lib/python3.10/site-packages/statsmodels/stats/contingency_tables.py:1348: RuntimeWarning: divide by zero encountered in scalar divide
+  statistic = (np.abs(n1 - n2) - corr)**2 / (1. * (n1 + n2))
+ — val F1_macro=0.7232
+  앙상블  A(Uniform)=0.8258  B(Model-W)=0.8281  C(PerEmo)=0.8281
+
+=== seed=123 | val=515 test=515 ===
+  추론: klue-bert — val F1_macro=0.7388
+  추론: klue-roberta — val F1_macro=0.8733
+  추론: kcbert — val F1_macro=0.8304
+  추론: koelectra — val F1_macro=0.8534
+  추론: deberta-v3 — val F1_macro=0.7513
+  앙상블  A(Uniform)=0.8809  B(Model-W)=0.8814  C(PerEmo)=0.8814
+
+=== seed=2024 | val=515 test=515 ===
+  추론: klue-bert — val F1_macro=0.7272
+  추론: klue-roberta — val F1_macro=0.8566
+  추론: kcbert — val F1_macro=0.8268
+  추론: koelectra — val F1_macro=0.8479
+  추론: deberta-v3 — val F1_macro=0.7625
+  앙상블  A(Uniform)=0.8673  B(Model-W)=0.8695  C(PerEmo)=0.8720
+
+=== 종합 (3 seed 평균) ===
+technique  f1_mean   f1_std  acc_mean  acc_std
+A_uniform 0.858018 0.028708  0.873786 0.027529
+B_model_w 0.859688 0.027960  0.875081 0.026789
+C_per_emo 0.860511 0.028419  0.875728 0.027184
+
+보고서: /home/hj/research/sw_engineering/B_ml-kg-support-agent/experiments/ensemble_results/summary.md

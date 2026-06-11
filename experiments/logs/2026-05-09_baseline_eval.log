@@ -1,0 +1,19 @@
+Device: cuda
+Seeds: [42, 123, 2024]  |  Models: ['klue-bert', 'klue-roberta', 'kcbert', 'koelectra', 'deberta-v3']
+데이터 로드: 3431문장 (중립 제거 후)
+
+[seed=42] test set: 515문장
+  평가 중: klue-bert ...Traceback (most recent call last):
+  File "/home/hj/research/sw_engineering/B_ml-kg-support-agent/experiments/scripts/eval_baseline.py", line 207, in <module>
+    main()
+  File "/home/hj/research/sw_engineering/B_ml-kg-support-agent/experiments/scripts/eval_baseline.py", line 136, in main
+    res = evaluate_model(model_name, test_df)
+  File "/home/hj/research/sw_engineering/B_ml-kg-support-agent/experiments/scripts/eval_baseline.py", line 64, in evaluate_model
+    model = AutoModelForSequenceClassification.from_pretrained(str(model_path)).to(DEVICE)
+  File "/home/hj/miniconda3/envs/sw_eng/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 405, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/hj/miniconda3/envs/sw_eng/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4245, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(model, state_dict, checkpoint_files, load_config)
+  File "/home/hj/miniconda3/envs/sw_eng/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4363, in _load_pretrained_model
+    file_pointer = safe_open(file, framework="pt", device="cpu")
+safetensors_rust.SafetensorError: Error while deserializing header: header too large

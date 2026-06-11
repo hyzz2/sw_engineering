@@ -1,0 +1,365 @@
+{"sentence": "혼자 힘들게 지내고 있었어", "label_code": 3, "label": "상처", "confidence": 0.7384732371743321}
+{"sentence": "난 널 떠날 수 없단 걸", "label_code": 3, "label": "상처", "confidence": 0.886660903782855}
+{"sentence": "널 잡지 못했던 내가", "label_code": 3, "label": "상처", "confidence": 0.8101611984719373}
+{"sentence": "더 좋았었던 것 같아", "label_code": 1, "label": "슬픔", "confidence": 0.825953326856266}
+{"sentence": "이렇게 돼버린 우릴", "label_code": 3, "label": "상처", "confidence": 0.7016832287508481}
+{"sentence": "이 아픔이 난 행복해", "label_code": 3, "label": "상처", "confidence": 0.7454782522531244}
+{"sentence": "Tell me Tell me Please don’t tell", "label_code": 0, "label": "분노", "confidence": 0.7793633891643403}
+{"sentence": "So watch me bring the fire", "label_code": 5, "label": "기쁨", "confidence": 0.9538189547665052}
+{"sentence": "말이 안 되는 말이란 걸 왜 몰라", "label_code": 0, "label": "분노", "confidence": 0.7466985566896317}
+{"sentence": "미친놈처럼 I keep sayin", "label_code": 0, "label": "분노", "confidence": 0.8922470811325387}
+{"sentence": "And I know theres no making", "label_code": 0, "label": "분노", "confidence": 0.7844740992749052}
+{"sentence": "네가 참 좋아했었던 이런 날이면", "label_code": 1, "label": "슬픔", "confidence": 0.7028815364412941}
+{"sentence": "난 널 떠나서 행복할 수 없어", "label_code": 3, "label": "상처", "confidence": 0.7446812825019338}
+{"sentence": "밤 하늘을 보며 너를 추억해", "label_code": 1, "label": "슬픔", "confidence": 0.7402581760983517}
+{"sentence": "그리운 마음만", "label_code": 1, "label": "슬픔", "confidence": 0.7832379358489594}
+{"sentence": "날개 잃은 채로 추락했던 날", "label_code": 1, "label": "슬픔", "confidence": 0.7905090384973705}
+{"sentence": "딱한 감정의 노예", "label_code": 0, "label": "분노", "confidence": 0.9356429786148274}
+{"sentence": "Zoom, I hit the mic like boom", "label_code": 5, "label": "기쁨", "confidence": 0.9716266414396152}
+{"sentence": "Beating louder with no way to guard it", "label_code": 0, "label": "분노", "confidence": 0.724099505418972}
+{"sentence": "당장 놈의 주리를 틀어", "label_code": 0, "label": "분노", "confidence": 0.8997978224853582}
+{"sentence": "Yeah I got all the feels for ya", "label_code": 5, "label": "기쁨", "confidence": 0.9565217507663841}
+{"sentence": "모두 무너질까 봐", "label_code": 2, "label": "불안", "confidence": 0.9038411546241852}
+{"sentence": "But 뒤를 돌아보니 여기 우두커니 서니", "label_code": 4, "label": "당황", "confidence": 0.7434328665734523}
+{"sentence": "Hittin' you from every angle, there's no doubt", "label_code": 0, "label": "분노", "confidence": 0.8072176833183674}
+{"sentence": "나 나나나 난난 난난나 나나난나", "label_code": 5, "label": "기쁨", "confidence": 0.9748856089668765}
+{"sentence": "다 똑같은 사람이야 aint so special", "label_code": 0, "label": "분노", "confidence": 0.7693232361840903}
+{"sentence": "난 싫은데 왜 날 밀어내려고 하니", "label_code": 0, "label": "분노", "confidence": 0.7870959546149537}
+{"sentence": "Zoom I hit the mic like boom", "label_code": 5, "label": "기쁨", "confidence": 0.9528732601797133}
+{"sentence": "억울한가 봐 나만 힘든 것 같아", "label_code": 4, "label": "당황", "confidence": 0.7247250076485297}
+{"sentence": "내 손 트로피와 금빛 마이크", "label_code": 5, "label": "기쁨", "confidence": 0.9772616692275992}
+{"sentence": "만 원짜리 커플링 고맙다며 펑펑 울던", "label_code": 1, "label": "슬픔", "confidence": 0.7896550264877028}
+{"sentence": "Like an arrow in the blue sky", "label_code": 5, "label": "기쁨", "confidence": 0.9777960674299467}
+{"sentence": "난 두려워 시간이 쌓여갈수록", "label_code": 2, "label": "불안", "confidence": 0.9610781339269117}
+{"sentence": "그리워질 빗소리에", "label_code": 1, "label": "슬픔", "confidence": 0.909373254786559}
+{"sentence": "I do it I do it 넌 맛없는 라따뚜이", "label_code": 0, "label": "분노", "confidence": 0.7339059851462308}
+{"sentence": "너를 만날 때 가장 난 행복해", "label_code": 5, "label": "기쁨", "confidence": 0.9891860156338255}
+{"sentence": "몹시 아프네", "label_code": 3, "label": "상처", "confidence": 0.7898683872153489}
+{"sentence": "Hope on the street 이젠 나만의 길", "label_code": 5, "label": "기쁨", "confidence": 0.9707907053969196}
+{"sentence": "지울 수도 없는 너를", "label_code": 3, "label": "상처", "confidence": 0.7755591966029663}
+{"sentence": "난데 말이야", "label_code": 4, "label": "당황", "confidence": 0.7213164077778074}
+{"sentence": "우리는 너를 따라 이 긴 밤을 수놓을 거야", "label_code": 5, "label": "기쁨", "confidence": 0.9864320413006857}
+{"sentence": "마냥 삼시 세끼 다 먹는 나란 새끼", "label_code": 0, "label": "분노", "confidence": 0.8061235221386313}
+{"sentence": "오 왜 그럴까 조금", "label_code": 4, "label": "당황", "confidence": 0.8127003533704793}
+{"sentence": "아름답던 우리 그날", "label_code": 1, "label": "슬픔", "confidence": 0.7343198997545429}
+{"sentence": "제발 혼자 두지 말아 줘 너무 아파", "label_code": 3, "label": "상처", "confidence": 0.8675555154967002}
+{"sentence": "Ain’t no (bummer)", "label_code": 0, "label": "분노", "confidence": 0.7521365888606506}
+{"sentence": "한 번 더 떠오른 추억에", "label_code": 1, "label": "슬픔", "confidence": 0.8442548646743351}
+{"sentence": "나처럼 아픈 시간 속에 살았기를", "label_code": 3, "label": "상처", "confidence": 0.7087472325228514}
+{"sentence": "There ain’t no one to prove", "label_code": 0, "label": "분노", "confidence": 0.8156078616491257}
+{"sentence": "해야 하나 싶죠", "label_code": 2, "label": "불안", "confidence": 0.727315707846014}
+{"sentence": "What’s my thang", "label_code": 0, "label": "분노", "confidence": 0.7686676235305223}
+{"sentence": "So I’mma light it up", "label_code": 5, "label": "기쁨", "confidence": 0.983993682357091}
+{"sentence": "Like a criminal undercover", "label_code": 0, "label": "분노", "confidence": 0.7523631212057396}
+{"sentence": "그때가 좋았어", "label_code": 1, "label": "슬픔", "confidence": 0.7427040670350947}
+{"sentence": "울컥 그리움이 솟는다", "label_code": 1, "label": "슬픔", "confidence": 0.7168938583776011}
+{"sentence": "내 맘을 설레게 해", "label_code": 5, "label": "기쁨", "confidence": 0.9945240564945275}
+{"sentence": "손가락질 해", "label_code": 0, "label": "분노", "confidence": 0.7276588155473126}
+{"sentence": "난 내 눈에 널 맞추고 싶어", "label_code": 5, "label": "기쁨", "confidence": 0.9673034610648077}
+{"sentence": "언제나 사랑 받는 아이 YOU", "label_code": 5, "label": "기쁨", "confidence": 0.9907744720811413}
+{"sentence": "너 없는 바다는 결국", "label_code": 3, "label": "상처", "confidence": 0.72674984092653}
+{"sentence": "웃음에 감춰진 나의 색깔 blue & grey", "label_code": 5, "label": "기쁨", "confidence": 0.9699360850452872}
+{"sentence": "기다리는 게 이별일 텐데", "label_code": 1, "label": "슬픔", "confidence": 0.869793222273746}
+{"sentence": "Yeah 누가 내 수저 더럽대", "label_code": 0, "label": "분노", "confidence": 0.8192954246193201}
+{"sentence": "걷기만 해도 그리워지니까", "label_code": 1, "label": "슬픔", "confidence": 0.9007785978848776}
+{"sentence": "좀 독해 난 Toxic", "label_code": 0, "label": "분노", "confidence": 0.7169910081607459}
+{"sentence": "왜 자꾸 나를 밀어내려 해", "label_code": 0, "label": "분노", "confidence": 0.8629852875964451}
+{"sentence": "자격도 없으니까", "label_code": 0, "label": "분노", "confidence": 0.8637251736335665}
+{"sentence": "나를 불쌍해 하는 네가 내 눈엔 더 불쌍해", "label_code": 3, "label": "상처", "confidence": 0.776433055535744}
+{"sentence": "다 알면서 딴청 피우지 마", "label_code": 0, "label": "분노", "confidence": 0.8037594708549781}
+{"sentence": "더 소중하니까", "label_code": 5, "label": "기쁨", "confidence": 0.9603921498701321}
+{"sentence": "붙잡지 못해 아프다", "label_code": 3, "label": "상처", "confidence": 0.8783492981858219}
+{"sentence": "Makin’ you fall like that", "label_code": 0, "label": "분노", "confidence": 0.7105357191375109}
+{"sentence": "Yeah we’ll keep going", "label_code": 5, "label": "기쁨", "confidence": 0.9512019425031828}
+{"sentence": "오늘도 의미없는", "label_code": 1, "label": "슬픔", "confidence": 0.764703175351205}
+{"sentence": "돌아 올 거라고 믿은 내가 바보야", "label_code": 0, "label": "분노", "confidence": 0.7045528686095951}
+{"sentence": "사랑의 숨통을 끊어야겠어", "label_code": 0, "label": "분노", "confidence": 0.7573758882913835}
+{"sentence": "Whats my thang", "label_code": 0, "label": "분노", "confidence": 0.7602376523599031}
+{"sentence": "그 어느 때보다 밝게 보이는 star", "label_code": 5, "label": "기쁨", "confidence": 0.9915679496483314}
+{"sentence": "못 해준 게 더 많아서 미안해", "label_code": 1, "label": "슬픔", "confidence": 0.7287616333047325}
+{"sentence": "눈물이 언젠가는", "label_code": 1, "label": "슬픔", "confidence": 0.8589037883864246}
+{"sentence": "옆자리 허전한 너의 풍경", "label_code": 1, "label": "슬픔", "confidence": 0.775207344875115}
+{"sentence": "너 하나로 나는 행복해", "label_code": 5, "label": "기쁨", "confidence": 0.9908990439251522}
+{"sentence": "왜 원하지도 않는 걸 강요해", "label_code": 0, "label": "분노", "confidence": 0.7199404906844347}
+{"sentence": "No love letters no x and os", "label_code": 3, "label": "상처", "confidence": 0.7714349559342302}
+{"sentence": "가장 독한 걸로 줘", "label_code": 0, "label": "분노", "confidence": 0.9202511531999957}
+{"sentence": "너와 함께 날아가 가", "label_code": 5, "label": "기쁨", "confidence": 0.9720931750067534}
+{"sentence": "난 혼자 남겨지는 게", "label_code": 3, "label": "상처", "confidence": 0.8360212093824186}
+{"sentence": "난 이 순간 행복해", "label_code": 5, "label": "기쁨", "confidence": 0.9926414810103577}
+{"sentence": "날카롭게 패인 이 상처가 깊어", "label_code": 3, "label": "상처", "confidence": 0.9150716185035442}
+{"sentence": "색채 같은 말은 간지러워", "label_code": 0, "label": "분노", "confidence": 0.8065848862288746}
+{"sentence": "너는 내가 사랑하니까", "label_code": 5, "label": "기쁨", "confidence": 0.9567275374773785}
+{"sentence": "붕 떠 버린 것 같아", "label_code": 4, "label": "당황", "confidence": 0.9013237128317538}
+{"sentence": "내일 무슨 일이 있어도 함께", "label_code": 5, "label": "기쁨", "confidence": 0.9733274851817502}
+{"sentence": "어느 누구도 난 부럽지 않아", "label_code": 5, "label": "기쁨", "confidence": 0.9507913506933026}
+{"sentence": "Errday do ma thang damn if I fail", "label_code": 0, "label": "분노", "confidence": 0.7270290298804267}
+{"sentence": "초점 없이 난 덩그러니 서있어", "label_code": 4, "label": "당황", "confidence": 0.7019488064255205}
+{"sentence": "그대와 함께 하는 매일이", "label_code": 5, "label": "기쁨", "confidence": 0.9869743068310627}
+{"sentence": "돌이킬 수 없이 멀리 왔다는 거", "label_code": 3, "label": "상처", "confidence": 0.7139326286388707}
+{"sentence": "바래다주던 그 날 밤처럼", "label_code": 1, "label": "슬픔", "confidence": 0.8655739073223815}
+{"sentence": "버려 겁겁겁 버려", "label_code": 0, "label": "분노", "confidence": 0.7286152848136768}
+{"sentence": "천사 같은 Hi 끝엔 악마 같은 Bye", "label_code": 0, "label": "분노", "confidence": 0.9187817579290055}
+{"sentence": "but don’t shop there", "label_code": 0, "label": "분노", "confidence": 0.8705129119632078}
+{"sentence": "내 맘 너의 곁에 닿게 될까", "label_code": 2, "label": "불안", "confidence": 0.7656451740623511}
+{"sentence": "내게 그랬던 것처럼", "label_code": 3, "label": "상처", "confidence": 0.7481034903524882}
+{"sentence": "내겐 천국이죠", "label_code": 5, "label": "기쁨", "confidence": 0.9876792145513477}
+{"sentence": "신기하게 자꾸만 숨이 멎는 게", "label_code": 4, "label": "당황", "confidence": 0.7094290224002445}
+{"sentence": "절대 돌이킬 수 없게 돼버린걸", "label_code": 3, "label": "상처", "confidence": 0.8134928764633432}
+{"sentence": "You gon like that that that that that", "label_code": 0, "label": "분노", "confidence": 0.816875790056469}
+{"sentence": "너무 busy 내 온몸이 모잘라", "label_code": 4, "label": "당황", "confidence": 0.7008867720977127}
+{"sentence": "갑자기 낯선 이 풍경", "label_code": 4, "label": "당황", "confidence": 0.7855269262791404}
+{"sentence": "So Imma light it up", "label_code": 5, "label": "기쁨", "confidence": 0.9599838078513276}
+{"sentence": "다시 그때로 우리", "label_code": 1, "label": "슬픔", "confidence": 0.7738597697310207}
+{"sentence": "삼켰던 내 눈물이", "label_code": 1, "label": "슬픔", "confidence": 0.7520765517402834}
+{"sentence": "내가 없이 혼자 걷는 널 바라본다", "label_code": 1, "label": "슬픔", "confidence": 0.8143914450170809}
+{"sentence": "오직 너를 위한 내가 될게", "label_code": 5, "label": "기쁨", "confidence": 0.9645574929980218}
+{"sentence": "고개를 떨구던 뒷모습만", "label_code": 1, "label": "슬픔", "confidence": 0.7592716984752751}
+{"sentence": "괜찮아 질거라고 왜 거짓말을 해", "label_code": 0, "label": "분노", "confidence": 0.8377877088270843}
+{"sentence": "후회가 돼", "label_code": 1, "label": "슬픔", "confidence": 0.9415459512354085}
+{"sentence": "추억할 그 밤 위에 갈피를 꽂고선", "label_code": 1, "label": "슬픔", "confidence": 0.8164146293939818}
+{"sentence": "지나간 날들에 눈물이 흘러", "label_code": 1, "label": "슬픔", "confidence": 0.9291047654315181}
+{"sentence": "그러면 이따 밤에 잠도 잘 올 거에요", "label_code": 5, "label": "기쁨", "confidence": 0.9542887551503474}
+{"sentence": "이건 답이 없는 Test", "label_code": 0, "label": "분노", "confidence": 0.9702713103287078}
+{"sentence": "아무것도 몰랐네", "label_code": 4, "label": "당황", "confidence": 0.8546706795764506}
+{"sentence": "방아쇠를 cock back", "label_code": 0, "label": "분노", "confidence": 0.8444825442992088}
+{"sentence": "You gon’ like that that that that that", "label_code": 0, "label": "분노", "confidence": 0.8431159384302136}
+{"sentence": "다 성가시죠", "label_code": 1, "label": "슬픔", "confidence": 0.7424930777077938}
+{"sentence": "우리 만남은 수학의 공식", "label_code": 5, "label": "기쁨", "confidence": 0.9856792967946437}
+{"sentence": "사랑은 slippin’ and fallin’", "label_code": 3, "label": "상처", "confidence": 0.7398036926376343}
+{"sentence": "Lalisa Lalisa Lalisa 하늘 위 당당해", "label_code": 5, "label": "기쁨", "confidence": 0.989209752620959}
+{"sentence": "Day or night the skys alight", "label_code": 5, "label": "기쁨", "confidence": 0.9835437436962953}
+{"sentence": "되돌아가자 그때로", "label_code": 1, "label": "슬픔", "confidence": 0.8909786515487216}
+{"sentence": "이제 너를 다 지워냈지만", "label_code": 3, "label": "상처", "confidence": 0.8617763082433372}
+{"sentence": "싹다 죽여 난 예의 없이", "label_code": 0, "label": "분노", "confidence": 0.8247789128087633}
+{"sentence": "Im in the stars tonight", "label_code": 5, "label": "기쁨", "confidence": 0.9642246269260925}
+{"sentence": "Yeah 날 만든 사람 바로 너니까", "label_code": 5, "label": "기쁨", "confidence": 0.9636308570363333}
+{"sentence": "미련 남길바엔 그리워 아픈 게 나아", "label_code": 1, "label": "슬픔", "confidence": 0.7694147450127612}
+{"sentence": "아마 다 잠깐 일지도 몰라", "label_code": 2, "label": "불안", "confidence": 0.791083733376045}
+{"sentence": "No love letters, no x and o’s", "label_code": 3, "label": "상처", "confidence": 0.8252051688763401}
+{"sentence": "Cos you got me good and I wanna be ya boo", "label_code": 5, "label": "기쁨", "confidence": 0.9714112722011684}
+{"sentence": "Cause theres no looking back", "label_code": 0, "label": "분노", "confidence": 0.7957846222448918}
+{"sentence": "니가 준 이카루스의 날개로", "label_code": 5, "label": "기쁨", "confidence": 0.954796996078773}
+{"sentence": "내 눈물이 무뎌져도", "label_code": 1, "label": "슬픔", "confidence": 0.7314057117387158}
+{"sentence": "훅 들어갑니다", "label_code": 0, "label": "분노", "confidence": 0.7602216023226702}
+{"sentence": "kiss kiss and make up", "label_code": 5, "label": "기쁨", "confidence": 0.9618284352235951}
+{"sentence": "너는 내 별이자 나의 우주니까", "label_code": 5, "label": "기쁨", "confidence": 0.9931846019068997}
+{"sentence": "I wanna be your summer", "label_code": 5, "label": "기쁨", "confidence": 0.961134558920965}
+{"sentence": "but dont shop there", "label_code": 0, "label": "분노", "confidence": 0.8596093548608337}
+{"sentence": "알 수 없는 이 떨림과 둘이 걸어요", "label_code": 5, "label": "기쁨", "confidence": 0.9670254960179306}
+{"sentence": "너 없인 나 혼자 살지 못해", "label_code": 3, "label": "상처", "confidence": 0.831109904109868}
+{"sentence": "끝까지 이기적인 내가", "label_code": 0, "label": "분노", "confidence": 0.7336948633202046}
+{"sentence": "네 전부를 함께하고 싶어", "label_code": 5, "label": "기쁨", "confidence": 0.9741065835177072}
+{"sentence": "Don't be a liar 까고 말해봐요", "label_code": 0, "label": "분노", "confidence": 0.9079226244571773}
+{"sentence": "행복해서 눈물 나던", "label_code": 1, "label": "슬픔", "confidence": 0.8668911530350806}
+{"sentence": "역시 넌 받아 주지를 않네", "label_code": 0, "label": "분노", "confidence": 0.8045427919305236}
+{"sentence": "헤어지면 가슴 아플 거라 생각해", "label_code": 3, "label": "상처", "confidence": 0.771381886444964}
+{"sentence": "아프다 행복해 줘", "label_code": 3, "label": "상처", "confidence": 0.8245446507185666}
+{"sentence": "니가 있는 곳에 나도 함께 할게", "label_code": 5, "label": "기쁨", "confidence": 0.9795369833999858}
+{"sentence": "원할 땐 대놓고 뺏지", "label_code": 0, "label": "분노", "confidence": 0.7299251511006617}
+{"sentence": "불안한 내 눈빛 속에 널 담아", "label_code": 2, "label": "불안", "confidence": 0.8247249947603927}
+{"sentence": "다시 고쳐볼 수는 없을 지", "label_code": 2, "label": "불안", "confidence": 0.8041524323799436}
+{"sentence": "But 너의 상처는 나의 상처", "label_code": 3, "label": "상처", "confidence": 0.8697355639359607}
+{"sentence": "흑백 거리 가운데 넌 뒤돌아본다", "label_code": 1, "label": "슬픔", "confidence": 0.7005910594612346}
+{"sentence": "여긴 나의 작업실 내 스튜디오", "label_code": 5, "label": "기쁨", "confidence": 0.979643139090216}
+{"sentence": "아름답던 그날처럼", "label_code": 1, "label": "슬픔", "confidence": 0.8138366774700955}
+{"sentence": "그 속에 영원히 갇혀 버린 데도", "label_code": 3, "label": "상처", "confidence": 0.8525218721421524}
+{"sentence": "Shining through the city", "label_code": 5, "label": "기쁨", "confidence": 0.9776802231806068}
+{"sentence": "Cos ah ah", "label_code": 5, "label": "기쁨", "confidence": 0.9702917698717208}
+{"sentence": "like dynamite", "label_code": 5, "label": "기쁨", "confidence": 0.957322706502096}
+{"sentence": "밤새도록 커져 버린 그리움", "label_code": 1, "label": "슬픔", "confidence": 0.7090090669946301}
+{"sentence": "새로운 우리가 될 거야", "label_code": 5, "label": "기쁨", "confidence": 0.9906467400985106}
+{"sentence": "시끄런 감정은 태울래", "label_code": 0, "label": "분노", "confidence": 0.8937960742737932}
+{"sentence": "작은 감정마저 그렇게 사라질까 봐", "label_code": 2, "label": "불안", "confidence": 0.8091835614468501}
+{"sentence": "부서진 내 맘이 더 아파와", "label_code": 3, "label": "상처", "confidence": 0.9236179790471639}
+{"sentence": "아무 말 하지 못했는데", "label_code": 4, "label": "당황", "confidence": 0.776842712378522}
+{"sentence": "오늘도 그리고 그리워하다", "label_code": 1, "label": "슬픔", "confidence": 0.8710875600998726}
+{"sentence": "까맣게 그을린 밤이 찾아오고", "label_code": 1, "label": "슬픔", "confidence": 0.7484563913474939}
+{"sentence": "When I buy the things I like", "label_code": 5, "label": "기쁨", "confidence": 0.9513240810032606}
+{"sentence": "I’m in the stars tonight", "label_code": 5, "label": "기쁨", "confidence": 0.980598214839756}
+{"sentence": "나 널 아프게 했던", "label_code": 3, "label": "상처", "confidence": 0.9158520367825342}
+{"sentence": "like dynamite woah", "label_code": 5, "label": "기쁨", "confidence": 0.9685612142460394}
+{"sentence": "갑작스런 맘에 문득", "label_code": 4, "label": "당황", "confidence": 0.744709527289686}
+{"sentence": "만약에 내가 널 지우게", "label_code": 3, "label": "상처", "confidence": 0.7633076958932633}
+{"sentence": "‘Cause there’s no looking back", "label_code": 0, "label": "분노", "confidence": 0.7369776925050063}
+{"sentence": "그만 좀 해", "label_code": 0, "label": "분노", "confidence": 0.7630368508533671}
+{"sentence": "비록 지금은 멀어졌어도", "label_code": 1, "label": "슬픔", "confidence": 0.768917863327324}
+{"sentence": "상처난 내 마음을", "label_code": 3, "label": "상처", "confidence": 0.9491318073733575}
+{"sentence": "커피 한잔의 여유를 아는 품격", "label_code": 5, "label": "기쁨", "confidence": 0.9632960572749898}
+{"sentence": "너란 사람은 내게 가장 특별해", "label_code": 5, "label": "기쁨", "confidence": 0.9812054751088002}
+{"sentence": "네 멋대로 내 사랑을 끝낼 순 없어", "label_code": 3, "label": "상처", "confidence": 0.762619712277667}
+{"sentence": "난 더 갈 수 없단 걸", "label_code": 3, "label": "상처", "confidence": 0.8079117781297385}
+{"sentence": "Yeah, tell me baby what’s the deal", "label_code": 0, "label": "분노", "confidence": 0.7347128044383981}
+{"sentence": "I’m not sorry", "label_code": 0, "label": "분노", "confidence": 0.7090053345539942}
+{"sentence": "계속 으르렁대 썩은 동아줄을 tap", "label_code": 0, "label": "분노", "confidence": 0.8909378150701461}
+{"sentence": "다 똑같은 사람이야 ain’t so special", "label_code": 0, "label": "분노", "confidence": 0.8665438681231611}
+{"sentence": "새까만 핑크빛 왕관 belongs to we", "label_code": 5, "label": "기쁨", "confidence": 0.9505884563988817}
+{"sentence": "또 그리워 더 그리워", "label_code": 1, "label": "슬픔", "confidence": 0.9002476828503247}
+{"sentence": "사랑했던 우리가 참 그리워", "label_code": 1, "label": "슬픔", "confidence": 0.9143671121611188}
+{"sentence": "널 좋아하는 내 마음이 표현이 안 돼", "label_code": 5, "label": "기쁨", "confidence": 0.9734355284656883}
+{"sentence": "우린 그저 눈물만", "label_code": 1, "label": "슬픔", "confidence": 0.8373279387306704}
+{"sentence": "널 사랑해", "label_code": 5, "label": "기쁨", "confidence": 0.969120241927369}
+{"sentence": "그리워 더 그리워", "label_code": 1, "label": "슬픔", "confidence": 0.9148561626130162}
+{"sentence": "why do you push me away", "label_code": 0, "label": "분노", "confidence": 0.8044053694164338}
+{"sentence": "Why you sad I don't know 난 몰라", "label_code": 0, "label": "분노", "confidence": 0.7964147936631896}
+{"sentence": "Don't know what to do with", "label_code": 0, "label": "분노", "confidence": 0.734843351010052}
+{"sentence": "찢어질 것같이 아파할 수 없어 난", "label_code": 3, "label": "상처", "confidence": 0.901279014979952}
+{"sentence": "난 미움보다 걱정스런 맘에", "label_code": 3, "label": "상처", "confidence": 0.8391115339112555}
+{"sentence": "Don’t like me", "label_code": 0, "label": "분노", "confidence": 0.7154882971795344}
+{"sentence": "Rollin up to party got the right vibe", "label_code": 5, "label": "기쁨", "confidence": 0.9672177720688422}
+{"sentence": "너와 함께 날아가 (가)", "label_code": 5, "label": "기쁨", "confidence": 0.9517918333225055}
+{"sentence": "내게 아침을 선물한 건 너야", "label_code": 5, "label": "기쁨", "confidence": 0.9745389622709586}
+{"sentence": "넌 모르지만 조금은 힘들었어", "label_code": 3, "label": "상처", "confidence": 0.742536125348616}
+{"sentence": "조금 아쉬울 뿐이니까", "label_code": 1, "label": "슬픔", "confidence": 0.746058396758675}
+{"sentence": "내 안에 숨쉬는 아름 다운 그대", "label_code": 5, "label": "기쁨", "confidence": 0.9851373736280044}
+{"sentence": "사랑은 slippin and fallin", "label_code": 3, "label": "상처", "confidence": 0.7028988651655865}
+{"sentence": "Dont be a liar 까고 말해봐요", "label_code": 0, "label": "분노", "confidence": 0.8981052353517367}
+{"sentence": "내가 안쓰러워 보여", "label_code": 2, "label": "불안", "confidence": 0.7367671412510055}
+{"sentence": "I’m ill, 그래 내가 일 그 자체", "label_code": 5, "label": "기쁨", "confidence": 0.9850444308733319}
+{"sentence": "오늘은 슬프거나", "label_code": 1, "label": "슬픔", "confidence": 0.8692717525369281}
+{"sentence": "Oh 너의 눈을 나의 손으로 포개", "label_code": 5, "label": "기쁨", "confidence": 0.9509041339874353}
+{"sentence": "나도 모르게", "label_code": 4, "label": "당황", "confidence": 0.7717409290175431}
+{"sentence": "그대 상처 주네요", "label_code": 3, "label": "상처", "confidence": 0.9511198856616392}
+{"sentence": "So sorry 누가 You are", "label_code": 0, "label": "분노", "confidence": 0.7687574741991094}
+{"sentence": "한 번 더 떠오른 기억에", "label_code": 1, "label": "슬픔", "confidence": 0.8489071508164732}
+{"sentence": "무력해져 가는 내가 싫어", "label_code": 0, "label": "분노", "confidence": 0.7533223353615273}
+{"sentence": "그저 내 곁에만 있어줘", "label_code": 2, "label": "불안", "confidence": 0.8427456233091842}
+{"sentence": "아직은 잘 모르겠지", "label_code": 2, "label": "불안", "confidence": 0.7228127594994661}
+{"sentence": "너보다 다섯 살 밖에 안 먹었는데", "label_code": 3, "label": "상처", "confidence": 0.7527236906293407}
+{"sentence": "이 아픔 없인 난 아무 의미가 없어", "label_code": 3, "label": "상처", "confidence": 0.9464848095557254}
+{"sentence": "이제 끝이라는 걸 알지만", "label_code": 3, "label": "상처", "confidence": 0.7776276147776746}
+{"sentence": "눈물 머금고", "label_code": 1, "label": "슬픔", "confidence": 0.7942967501005523}
+{"sentence": "이제 그 손 내가 잡아도 될까", "label_code": 2, "label": "불안", "confidence": 0.7522346165036587}
+{"sentence": "불안한 지금이라도", "label_code": 2, "label": "불안", "confidence": 0.7719595713602392}
+{"sentence": "Dynnnnnanana life is dynamite", "label_code": 5, "label": "기쁨", "confidence": 0.9937006648899804}
+{"sentence": "떠나야만 했어", "label_code": 3, "label": "상처", "confidence": 0.7377833192192951}
+{"sentence": "나를 꿰뚫어 무너뜨려", "label_code": 0, "label": "분노", "confidence": 0.702349872203437}
+{"sentence": "믿어요 Marry Me", "label_code": 5, "label": "기쁨", "confidence": 0.9715527851129928}
+{"sentence": "슬픈 기억 속으로 보내", "label_code": 1, "label": "슬픔", "confidence": 0.7424922364565292}
+{"sentence": "Yeah we were born to be alone", "label_code": 1, "label": "슬픔", "confidence": 0.702126828479338}
+{"sentence": "되돌려 놓을 수 없는 그 얘기", "label_code": 3, "label": "상처", "confidence": 0.7006359788545042}
+{"sentence": "새하얀 빛으로 그댈 비춰 줄게요", "label_code": 5, "label": "기쁨", "confidence": 0.973028947770481}
+{"sentence": "널 가둔 채 살아", "label_code": 3, "label": "상처", "confidence": 0.7994788140347038}
+{"sentence": "니 곁에 있음에 감사해", "label_code": 5, "label": "기쁨", "confidence": 0.9840399281249147}
+{"sentence": "어제보다 더 내일 더 널 사랑해", "label_code": 5, "label": "기쁨", "confidence": 0.9779820430915956}
+{"sentence": "And I know there's no making", "label_code": 0, "label": "분노", "confidence": 0.7965797285964092}
+{"sentence": "이기적이고 불안한 내가", "label_code": 2, "label": "불안", "confidence": 0.9341587680622832}
+{"sentence": "I got the medicine", "label_code": 5, "label": "기쁨", "confidence": 0.9554821374938198}
+{"sentence": "운전대를 못 잡던 어릴 때가", "label_code": 1, "label": "슬픔", "confidence": 0.8448421758117957}
+{"sentence": "어느 장단에 맞춰야 될지", "label_code": 2, "label": "불안", "confidence": 0.770294655761601}
+{"sentence": "그날의 그때처럼 말없이", "label_code": 1, "label": "슬픔", "confidence": 0.8737540480862753}
+{"sentence": "멀어지는 바람처럼", "label_code": 1, "label": "슬픔", "confidence": 0.7551471283777138}
+{"sentence": "날 지워 너의 인형이 되려 해", "label_code": 3, "label": "상처", "confidence": 0.7295995935777699}
+{"sentence": "얼마나 그리고 그리워해야", "label_code": 1, "label": "슬픔", "confidence": 0.8272467686147214}
+{"sentence": "애초부터 내 심장은 널 향해 뛰니까", "label_code": 5, "label": "기쁨", "confidence": 0.9516408188065948}
+{"sentence": "찬란했던 우리 그날처럼", "label_code": 1, "label": "슬픔", "confidence": 0.8733520176062906}
+{"sentence": "How you like that that that that that", "label_code": 0, "label": "분노", "confidence": 0.8654880590623192}
+{"sentence": "참 많은 시간이 흘러가고", "label_code": 1, "label": "슬픔", "confidence": 0.8939349118962784}
+{"sentence": "너는 내 꿈의 출처", "label_code": 5, "label": "기쁨", "confidence": 0.9543796780070533}
+{"sentence": "이 순간이 영원하길 난 정말 행복해", "label_code": 5, "label": "기쁨", "confidence": 0.9932175032374533}
+{"sentence": "What’s my thang tell me now", "label_code": 0, "label": "분노", "confidence": 0.8281224044332793}
+{"sentence": "못 배기겠어", "label_code": 0, "label": "분노", "confidence": 0.7589557919124338}
+{"sentence": "모든 순간들이 영원이 돼", "label_code": 5, "label": "기쁨", "confidence": 0.9774155884881954}
+{"sentence": "아무런 말도 넌 하지마", "label_code": 0, "label": "분노", "confidence": 0.8579459392098032}
+{"sentence": "뜻밖의 표정 하나에 넌 당황하겠지", "label_code": 4, "label": "당황", "confidence": 0.8712122714128488}
+{"sentence": "애써 참았던 눈물이 흘러", "label_code": 1, "label": "슬픔", "confidence": 0.9033679379495845}
+{"sentence": "보란 듯이 널 끌어 안고 싶어", "label_code": 0, "label": "분노", "confidence": 0.7009959493715802}
+{"sentence": "너무 빨러 너는 삐끗", "label_code": 0, "label": "분노", "confidence": 0.7338731514524297}
+{"sentence": "and set the night alight", "label_code": 5, "label": "기쁨", "confidence": 0.9785312930202812}
+{"sentence": "많이 좋아해요", "label_code": 5, "label": "기쁨", "confidence": 0.9795140069892558}
+{"sentence": "미친놈처럼 I keep sayin’", "label_code": 0, "label": "분노", "confidence": 0.732121621254891}
+{"sentence": "한 눈 팔지 마 너야말로", "label_code": 0, "label": "분노", "confidence": 0.7568038848676089}
+{"sentence": "다시 살아가야만 해", "label_code": 3, "label": "상처", "confidence": 0.7250359946410135}
+{"sentence": "그댈 추억하기보단 기다리는 게", "label_code": 1, "label": "슬픔", "confidence": 0.7483736381926278}
+{"sentence": "어두운 나날 속에 갇혀 있던 날", "label_code": 1, "label": "슬픔", "confidence": 0.7136201412899797}
+{"sentence": "이제 너라는 지도를 활짝 펼칠게", "label_code": 5, "label": "기쁨", "confidence": 0.9930607269963025}
+{"sentence": "알랑가몰라 난리난리 났어", "label_code": 0, "label": "분노", "confidence": 0.7395950828844444}
+{"sentence": "계속 함께 있을 줄 알았나 봐", "label_code": 1, "label": "슬픔", "confidence": 0.7074903151626187}
+{"sentence": "물리적인 건 직업이 주는 stun!", "label_code": 0, "label": "분노", "confidence": 0.7001767431709662}
+{"sentence": "Hittin' you from every angle there's no doubt", "label_code": 0, "label": "분노", "confidence": 0.8173448846042679}
+{"sentence": "핸드폰은 내려놔 고개 돌릴 생각도 마", "label_code": 0, "label": "분노", "confidence": 0.7725704563634415}
+{"sentence": "난 너에게만 이제 약속할게", "label_code": 5, "label": "기쁨", "confidence": 0.9597154112443719}
+{"sentence": "버럭해 잘 못 익은 것들", "label_code": 0, "label": "분노", "confidence": 0.752168891300627}
+{"sentence": "아무도 없는 방", "label_code": 4, "label": "당황", "confidence": 0.7175369086735061}
+{"sentence": "이 아픔을 기다린 것처럼", "label_code": 3, "label": "상처", "confidence": 0.765097737518228}
+{"sentence": "얼어 죽을 사랑해", "label_code": 0, "label": "분노", "confidence": 0.7475010463482104}
+{"sentence": "큰 비전 그려가는 Plan", "label_code": 5, "label": "기쁨", "confidence": 0.9684315277940682}
+{"sentence": "Electricity tonight bebe", "label_code": 5, "label": "기쁨", "confidence": 0.978441793808879}
+{"sentence": "세상이 어두워지고", "label_code": 1, "label": "슬픔", "confidence": 0.8476464152100525}
+{"sentence": "Party's over, it ain't over", "label_code": 0, "label": "분노", "confidence": 0.7753504101280122}
+{"sentence": "당장 놈의 목을 쳐", "label_code": 0, "label": "분노", "confidence": 0.9363972405941771}
+{"sentence": "괜히 추억에 잠겨", "label_code": 1, "label": "슬픔", "confidence": 0.7131248806792962}
+{"sentence": "창문 없는 방에 우릴 가둔 love", "label_code": 3, "label": "상처", "confidence": 0.8047291373198846}
+{"sentence": "끝이라는 게 난 너무나 두려워서", "label_code": 2, "label": "불안", "confidence": 0.8392541381532416}
+{"sentence": "부자 곁엔 아무도 없는", "label_code": 1, "label": "슬픔", "confidence": 0.7133482624876849}
+{"sentence": "Whats my thang tell me now", "label_code": 0, "label": "분노", "confidence": 0.713298862513741}
+{"sentence": "We are the lovesick girls", "label_code": 3, "label": "상처", "confidence": 0.8154941395603568}
+{"sentence": "늘 하던 시작과 끝 ‘안녕’이란 말로", "label_code": 1, "label": "슬픔", "confidence": 0.7190518966223768}
+{"sentence": "그 슬픈 페이지", "label_code": 1, "label": "슬픔", "confidence": 0.7279985060311082}
+{"sentence": "이렇게 네가 그리워", "label_code": 1, "label": "슬픔", "confidence": 0.7606731669302345}
+{"sentence": "여기 내 손을 잡아", "label_code": 5, "label": "기쁨", "confidence": 0.963463673270684}
+{"sentence": "평생의 동반자로 함께", "label_code": 5, "label": "기쁨", "confidence": 0.9831311972132166}
+{"sentence": "소리 없는 소릴 질러", "label_code": 0, "label": "분노", "confidence": 0.9361608924970634}
+{"sentence": "널 사랑하지 않아", "label_code": 3, "label": "상처", "confidence": 0.794252474727217}
+{"sentence": "면상에다 침을 칵 뱉어", "label_code": 0, "label": "분노", "confidence": 0.8485620979033546}
+{"sentence": "이미 떠나버린 니 맘", "label_code": 3, "label": "상처", "confidence": 0.8533384118575336}
+{"sentence": "눈 감아도 잊지 못할 추억의 널 묻고", "label_code": 1, "label": "슬픔", "confidence": 0.8242805868848939}
+{"sentence": "죽어도 못 보내 정말로 못 보내", "label_code": 0, "label": "분노", "confidence": 0.7030804764247841}
+{"sentence": "노란색 빛을 내는 저기 저 신호등이", "label_code": 2, "label": "불안", "confidence": 0.7519797075625758}
+{"sentence": "신사이길 거부하는 신사", "label_code": 0, "label": "분노", "confidence": 0.8079358457886882}
+{"sentence": "더 내놔봐 give me some more", "label_code": 0, "label": "분노", "confidence": 0.8578928464628869}
+{"sentence": "어차피 떠나면 상처투성인 채로", "label_code": 3, "label": "상처", "confidence": 0.7733110884787496}
+{"sentence": "말도 안돼", "label_code": 0, "label": "분노", "confidence": 0.9485842895218832}
+{"sentence": "왜 나만 다른 시공간 속인 걸까", "label_code": 4, "label": "당황", "confidence": 0.8643361499482385}
+{"sentence": "뭘 어쩌고 저쩌고 떠들어대셔", "label_code": 0, "label": "분노", "confidence": 0.7541819379990471}
+{"sentence": "이 도시 위로 춤춘다", "label_code": 5, "label": "기쁨", "confidence": 0.9618754305444339}
+{"sentence": "우리의 시간을 되돌려줘", "label_code": 3, "label": "상처", "confidence": 0.7070339641845915}
+{"sentence": "뱉어댄 차가운 말들", "label_code": 0, "label": "분노", "confidence": 0.772359316723577}
+{"sentence": "그런데 이게 뭐랄까 난 난 술 한잔하면서", "label_code": 4, "label": "당황", "confidence": 0.9124895167733627}
+{"sentence": "Tic tok 선비새끼들", "label_code": 0, "label": "분노", "confidence": 0.9053109008254727}
+{"sentence": "나는 전혀 신경 쓰지 않네", "label_code": 0, "label": "분노", "confidence": 0.8756653512740558}
+{"sentence": "이제 우리 같은 시간 속을 남처럼", "label_code": 1, "label": "슬픔", "confidence": 0.7014919898274408}
+{"sentence": "보란 듯이 무너졌어", "label_code": 0, "label": "분노", "confidence": 0.9594448277290865}
+{"sentence": "어둠이 오면 빛이 돼줄게", "label_code": 5, "label": "기쁨", "confidence": 0.9726631795127608}
+{"sentence": "Hittin you from every angle theres no doubt", "label_code": 0, "label": "분노", "confidence": 0.7305378454620135}
+{"sentence": "흩날리는 벚꽃 잎이 많군요 좋아요", "label_code": 5, "label": "기쁨", "confidence": 0.9716059253698618}
+{"sentence": "매번 미칠듯한 High 뒤엔 뱉어야", "label_code": 0, "label": "분노", "confidence": 0.7243101944383976}
+{"sentence": "답답해 미치겠어", "label_code": 0, "label": "분노", "confidence": 0.8891611204683172}
+{"sentence": "Hater들은 벌써 학을 떼", "label_code": 0, "label": "분노", "confidence": 0.7491204003266583}
+{"sentence": "그녀를 볼 때마다 소스라치게 놀라", "label_code": 4, "label": "당황", "confidence": 0.7713304415923656}
+{"sentence": "그 때로 돌아가고 싶은데", "label_code": 1, "label": "슬픔", "confidence": 0.8288589406119893}
+{"sentence": "그렇게 웃고 울었던 기억들이", "label_code": 1, "label": "슬픔", "confidence": 0.831739997806948}
+{"sentence": "난 너뿐이야", "label_code": 5, "label": "기쁨", "confidence": 0.9810305594667178}
+{"sentence": "적막 짙은 도로 위에 걸음을 포갠다", "label_code": 1, "label": "슬픔", "confidence": 0.796194324758106}
+{"sentence": "눈부시게 빛나던 추억 속에", "label_code": 1, "label": "슬픔", "confidence": 0.919710720548864}
+{"sentence": "Day or night the sky’s alight", "label_code": 5, "label": "기쁨", "confidence": 0.9775502606537352}
+{"sentence": "혼자 바라고 바라만 보다", "label_code": 1, "label": "슬픔", "confidence": 0.7024418787062293}
+{"sentence": "슬픔은 간이역의 코스모스로 피고", "label_code": 1, "label": "슬픔", "confidence": 0.8017469448881317}
+{"sentence": "밤의 달빛이 어울려요", "label_code": 5, "label": "기쁨", "confidence": 0.985450601202589}
+{"sentence": "with a little funk and soul", "label_code": 5, "label": "기쁨", "confidence": 0.9648421975445108}
+{"sentence": "지난날에 그때가 참 좋았어", "label_code": 1, "label": "슬픔", "confidence": 0.8519840980895893}
+{"sentence": "넌 부족하다는 그 말", "label_code": 3, "label": "상처", "confidence": 0.7220250859363853}
+{"sentence": "모두 결국 떠나가고", "label_code": 3, "label": "상처", "confidence": 0.7992621620483331}
+{"sentence": "느린지도 모르겠어", "label_code": 2, "label": "불안", "confidence": 0.7818993289881414}
+{"sentence": "I’m into that I’m good to go", "label_code": 5, "label": "기쁨", "confidence": 0.968266647505704}
+{"sentence": "실컷 비웃어라 꼴좋으니까", "label_code": 0, "label": "분노", "confidence": 0.7745449524541848}
+{"sentence": "Rollin' up to party got the right vibe", "label_code": 5, "label": "기쁨", "confidence": 0.9576553722944668}
+{"sentence": "주마등이 길을 비춘 먼 곳을 본다", "label_code": 1, "label": "슬픔", "confidence": 0.8260441994606089}
+{"sentence": "넌 불 보듯이 뻔해", "label_code": 0, "label": "분노", "confidence": 0.7584015937663466}
+{"sentence": "오래되었어 그때 너의 웃음", "label_code": 1, "label": "슬픔", "confidence": 0.7291683111525532}
+{"sentence": "중간에 금방 에러가 날것인지", "label_code": 2, "label": "불안", "confidence": 0.8352198914606173}
+{"sentence": "혹 배가 아프다면 고소해", "label_code": 0, "label": "분노", "confidence": 0.7975166277706078}
+{"sentence": "Light it up like dynamite", "label_code": 5, "label": "기쁨", "confidence": 0.968211378215013}
+{"sentence": "내가 빠른지도", "label_code": 2, "label": "불안", "confidence": 0.8822142221436541}
+{"sentence": "이럴 거면 바래다주었던 그날 밤", "label_code": 1, "label": "슬픔", "confidence": 0.7987456792677878}
+{"sentence": "Don’t need no Usher", "label_code": 0, "label": "분노", "confidence": 0.7980124587122419}
+{"sentence": "니 현실을 봐라 쌔 쌤통", "label_code": 0, "label": "분노", "confidence": 0.9017602370419515}
+{"sentence": "더 두려울 텐데", "label_code": 2, "label": "불안", "confidence": 0.8690255227640191}
+{"sentence": "Let’s go", "label_code": 5, "label": "기쁨", "confidence": 0.9543794531677992}
+{"sentence": "Im ill 그래 내가 일 그 자체", "label_code": 5, "label": "기쁨", "confidence": 0.9750413348938433}
+{"sentence": "늘 그리워 그리워", "label_code": 1, "label": "슬픔", "confidence": 0.9206572940246271}
+{"sentence": "이 아픔없인 난 아무 의미가 없어", "label_code": 3, "label": "상처", "confidence": 0.9532503855570345}
+{"sentence": "Ain’t no other", "label_code": 0, "label": "분노", "confidence": 0.8464678212479917}
+{"sentence": "혼자가 아니야 우린 함께니까", "label_code": 5, "label": "기쁨", "confidence": 0.9908055315865566}
+{"sentence": "Yeah, I got all the feels for ya", "label_code": 5, "label": "기쁨", "confidence": 0.9620345888092441}
+{"sentence": "내 곁에만 있어줘", "label_code": 2, "label": "불안", "confidence": 0.7388951919336273}
+{"sentence": "뜨거웠던 여름 지나", "label_code": 1, "label": "슬픔", "confidence": 0.9078989458516744}

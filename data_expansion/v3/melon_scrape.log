@@ -1,0 +1,76 @@
+[load] 369 songs
+[save] 5/369 | last='새 사랑' candidates=2
+[save] 10/369 | last='사랑이란 멜로는 없어' candidates=2
+[save] 15/369 | last='안녕' candidates=5
+[save] 20/369 | last='그대라는 시' candidates=3
+[save] 25/369 | last='Snapping' candidates=1
+[save] 30/369 | last='오늘도 빛나는 너에게 To You My Light Feat이라온' candidates=5
+[save] 35/369 | last='니 소식' candidates=4
+[save] 40/369 | last='작은 것들을 위한 시 Boy With Luv Feat Halsey' candidates=4
+[save] 45/369 | last='시든 꽃에 물을 주듯' candidates=5
+[save] 50/369 | last='그건 아마 우리의 잘못은 아닐 거야' candidates=1
+[save] 55/369 | last='술이 달다 Feat Crush' candidates=1
+[save] 60/369 | last='이 노래가 클럽에서 나온다면' candidates=5
+[save] 65/369 | last='넘쳐흘러' candidates=2
+[save] 70/369 | last='Love Shot' candidates=5
+[save] 75/369 | last='아름답고도 아프구나' candidates=2
+[save] 80/369 | last='Tempo' candidates=5
+[save] 85/369 | last='Good Day Feat 팔로알토 Prod 코드 쿤스트' candidates=1
+[save] 90/369 | last='IDOL' candidates=5
+[save] 95/369 | last='지나오다' candidates=2
+[save] 100/369 | last='힘든 건 사랑이 아니다' candidates=5
+[save] 105/369 | last='When We Disco Duet with 선미' candidates=1
+[save] 110/369 | last='취기를 빌려 취향저격 그녀 X 산들' candidates=3
+[save] 115/369 | last='보라빛 밤 pporappippam' candidates=1
+[save] 120/369 | last='깡 Official Remix' candidates=1
+[save] 125/369 | last='나비와 고양이 feat백현 BAEKHYUN' candidates=1
+[save] 130/369 | last='그대 고운 내사랑' candidates=4
+[save] 135/369 | last='좋은 사람 있으면 소개시켜줘' candidates=3
+[save] 140/369 | last='Moon' candidates=2
+[save] 145/369 | last='시차' candidates=1
+[save] 150/369 | last='그때 그 아인' candidates=4
+[save] 155/369 | last='어떤 날엔' candidates=4
+[save] 160/369 | last='Psycho' candidates=1
+[save] 165/369 | last='반만' candidates=3
+[save] 170/369 | last='HIP' candidates=4
+[save] 175/369 | last='strawberry moon' candidates=1
+[save] 180/369 | last='낙하 with 아이유' candidates=1
+[save] 185/369 | last='바라만 본다' candidates=1
+[save] 190/369 | last='AlcoholFree' candidates=3
+[save] 195/369 | last='다정히 내 이름을 부르면' candidates=2
+[save] 200/369 | last='그냥 안아달란 말야' candidates=3
+[save] 205/369 | last='라일락' candidates=1
+[save] 210/369 | last='LOVE DAY 2021 바른연애 길잡이 X 양요섭 정은지' candidates=2
+[save] 215/369 | last='Celebrity' candidates=1
+[save] 220/369 | last='내일이 오면 Feat 기리보이 BIG Naughty 서동현' candidates=1
+[save] 225/369 | last='밤하늘의 별을2020' candidates=2
+[save] 230/369 | last='OHAYO MY NIGHT' candidates=2
+[save] 235/369 | last='상상더하기' candidates=5
+[save] 240/369 | last='살다가' candidates=5
+[save] 245/369 | last='Shut Down' candidates=5
+[save] 250/369 | last='Cookie' candidates=4
+[save] 255/369 | last='그때 그 순간 그대로 그그그' candidates=2
+[save] 260/369 | last='도깨비불 Illusion' candidates=1
+[save] 265/369 | last='다시 만날 수 있을까' candidates=1
+[save] 270/369 | last='우리들의 블루스' candidates=1
+[save] 275/369 | last='사건의 지평선' candidates=1
+[save] 280/369 | last='TOMBOY' candidates=2
+[save] 285/369 | last='사랑인가 봐' candidates=5
+[save] 290/369 | last='호랑수월가' candidates=2
+[save] 295/369 | last='Dreams Come True' candidates=5
+[save] 300/369 | last='눈이 오잖아Feat헤이즈' candidates=1
+[save] 305/369 | last='사랑은 늘 도망가' candidates=2
+[save] 310/369 | last='너의 모든 순간' candidates=5
+[save] 315/369 | last='Fast Forward' candidates=1
+[save] 320/369 | last='New Jeans' candidates=5
+[save] 325/369 | last='Allergy' candidates=1
+[save] 330/369 | last='UNFORGIVEN feat Nile Rodgers' candidates=3
+[save] 335/369 | last='빛이 나는 너에게' candidates=2
+[save] 340/369 | last='Kitsch' candidates=1
+[save] 345/369 | last='심心' candidates=2
+[save] 350/369 | last='건물 사이에 피어난 장미 Rose Blossom' candidates=2
+[save] 355/369 | last='Candy' candidates=5
+[save] 360/369 | last='떠나보낼 준비해 둘걸 그랬어' candidates=5
+[save] 365/369 | last='A bientot' candidates=1
+[save] 369/369 | last='희재' candidates=5
+[done] wrote 369 → /home/hj/research/sw_engineering/B_ml-kg-support-agent/data_expansion/v3/melon_candidates.json

@@ -1,0 +1,27 @@
+[load] csv=/home/hj/research/sw_engineering/project_topic/lyrics_by_year_1964_2023_with_lyric.csv
+[filter] 2019-2023 non-x_rated rows: 498
+[split] total sentences: 26792
+[load] model=/home/hj/research/paper/RQ1/models_singlestage/cond3/klue-roberta/best_model
+[device] cuda | n_labels=6
+[infer] 64/26792 | 553 sent/s | ETA 48s
+[infer] 1344/26792 | 3465 sent/s | ETA 7s
+[infer] 2624/26792 | 4018 sent/s | ETA 6s
+[infer] 3904/26792 | 4193 sent/s | ETA 5s
+[infer] 5184/26792 | 4283 sent/s | ETA 5s
+[infer] 6464/26792 | 4226 sent/s | ETA 5s
+[infer] 7744/26792 | 4261 sent/s | ETA 4s
+[infer] 9024/26792 | 4320 sent/s | ETA 4s
+[infer] 10304/26792 | 4390 sent/s | ETA 4s
+[infer] 11584/26792 | 4356 sent/s | ETA 3s
+[infer] 12864/26792 | 4331 sent/s | ETA 3s
+[infer] 14144/26792 | 4327 sent/s | ETA 3s
+[infer] 15424/26792 | 4333 sent/s | ETA 3s
+[infer] 16704/26792 | 4281 sent/s | ETA 2s
+[infer] 17984/26792 | 4264 sent/s | ETA 2s
+[infer] 19264/26792 | 4238 sent/s | ETA 2s
+[infer] 20544/26792 | 4243 sent/s | ETA 1s
+[infer] 21824/26792 | 4245 sent/s | ETA 1s
+[infer] 23104/26792 | 4246 sent/s | ETA 1s
+[infer] 24384/26792 | 4226 sent/s | ETA 1s
+[infer] 25664/26792 | 4209 sent/s | ETA 0s
+[done] wrote 26792 sentences → /home/hj/research/sw_engineering/B_ml-kg-support-agent/data_expansion/v3/inferred_sentences.jsonl in 6.4s
