@@ -1,0 +1,54 @@
+{
+  "sessions": {
+    "019e8111-2a45-7d82-9d14-1652c7e531d7": {
+      "ordinary_no_progress_guard": {
+        "fingerprint": "ordinary|{\"title\":\"wbs·cpm 문서 작성\"}",
+        "first_seen_at": "2026-06-01T02:44:15.582Z",
+        "last_seen_at": "2026-06-01T02:44:15.582Z",
+        "repeat_count": 1,
+        "last_turn_id": "019e8111-2a88-7d32-8698-566502974e7d",
+        "last_thread_id": null
+      }
+    },
+    "019e8111-319f-7742-9aee-a2923f5418c7": {
+      "ordinary_no_progress_guard": {
+        "fingerprint": "ordinary|{\"suggestions\":[{\"title\":\"wire the flutter client to the v1 auth and search contract\",\"description\":\"`pm-agent/todo_list.md` still shows the c↔d json contract as unresolved, and `api_client.dart`/`auth_service.dart` are still placeholders. codex can turn the existing `d_backend-agent/api/openapi.md` contract into real client calls and unblock the first usable search flow.\",\"prompt\":\"implement the flutter-side api integration against the current backend contract. in `/home/hj/research/sw_engineering/c_frontend-agent/moodia_app`, replace the placeholder logic in `lib/services/api_client.dart` and `lib/services/auth_service.dart`, add the request/response models needed for login, search, and autocomplete from `d_backend-agent/api/openapi.md`, and wire one visible screen path so the app can actually call the backend. keep the diff focused, verify with the repo's available checks, and summarize any contract mismatches you had to resolve.\",\"appid\":\"mcp__codex_apps__notion\"},{\"title\":\"apply ontology v2 and fuseki ping changes in the fastapi layer\",\"description\":\"a's may 9 ontology handoff added q9-q13 and changed the healthcheck target to `/$/ping`, but the backend still has placeholder routers and pass-through integrations. codex can fold the new kg contract into `d_backend-agent` before the api surface drifts further from the notion sprint plan.\",\"prompt\":\"update the fastapi backend to match the latest kg handoff. in `/home/hj/research/sw_engineering/d_backend-agent`, apply the fuseki `/$/ping` healthcheck change, map the ontology v2 query expectations from `a_kg-agent/completed/2026-05-09_ontology_v2.md` and `a_kg-agent/triplestore/sample_queries_v2.sparql`, and replace the most relevant `/search`, `/autocomplete`, or `/explore` placeholders with real sparql-backed behavior. verify with the smallest meaningful checks and report any remaining schema gaps between a and d.\",\"appid\":\"mcp__codex_apps__notion\"},{\"title\":\"re-run pseudo-labeling on lyrics-only data and emit kg-ready triples\",\"description\":\"the latest b status report says pseudo-labeling is blocked by a 92.5% joy bias from mixed-domain text, and the next handoff is `auto_tagged_v0.ttl`. codex can narrow the source set, tune thresholds, and produce a cleaner artifact a can load into fuseki.\",\"prompt\":\"fix the pseudo-labeling pipeline in `/home/hj/research/sw_engineering/b_ml-kg-support-agent` using the follow-up plan from `completed/2026-05-09_q1q2q3q4q5_execution.md`: switch to lyrics-only sources, apply label-aware confidence thresholds, prefer the best ensemble where appropriate, and generate a kg-ready triple output for a such as `a_kg-agent/ontology/auto_tagged_v0.ttl` or an equivalent handoff file. run the pipeline far enough to show the new class distribution and document the outputs you produced.\",\"appid\":\"mcp__codex_apps__notion\"}]}",
+        "first_seen_at": "2026-06-01T02:46:09.916Z",
+        "last_seen_at": "2026-06-01T02:46:09.916Z",
+        "repeat_count": 1,
+        "last_turn_id": "019e8111-31db-71d3-ab4e-81ecb4b75123",
+        "last_thread_id": null
+      }
+    },
+    "019e8111-29f2-7633-98c9-917ef3ac5e03": {
+      "ordinary_no_progress_guard": {
+        "fingerprint": "ordinary|반영했습니다. [wbs_cpm_schedule.md](/home/hj/research/sw_engineering/pm-agent/presentation/wbs_cpm_schedule.md:9)의 wbs를 사용자 서비스 이용 관점으로 다시 작성했습니다. 이제 wbs는 다음처럼 기능 중심으로 나뉩니다. - 사용자 계정 서비스: 회원가입, 로그인, 로그아웃, 토큰 갱신, 마이페이지 - 홈·음악 콘텐츠 탐색 서비스: 홈, 인기곡, 곡/아티스트/앨범 상세 - 음악 검색·자동완성 서비스: 키워드 검색, 필터, 자동완성, 자연어 검색 - 지식그래프 탐색 서비스: 관계 조회, 1-hop/3-hop 탐색, 그래프 시각화 - 감정·가사 분석 서비스: mood, lyrics theme, 문장 감정 분석 - 개인 보관함·플레이리스트 서비스: 즐겨찾기, 플레이리스트 crud - 데이터·운영 관리 시스템 - 공통 품질·보안 시스템 wbs가 바뀐 만큼 cpm 활동 목록과 es/ef/ls/lf/st도 사용자 기능형 wbs 기준으로 재계산했습니다. 새 결과는 `14주`, 임계 경로는 두 개입니다. - `a → d → f → i → k → m → n` - `a → d → g → i → k → m → n`",
+        "first_seen_at": "2026-06-01T04:13:14.262Z",
+        "last_seen_at": "2026-06-01T04:13:14.262Z",
+        "repeat_count": 1,
+        "last_turn_id": "019e815f-4255-76b3-9c0c-fc1764e96b8b",
+        "last_thread_id": null
+      }
+    },
+    "019e8125-85f0-7592-a16a-a60af0db7a61": {
+      "ordinary_no_progress_guard": {
+        "fingerprint": "ordinary|{\"title\":\"superpowers 플러그인 확인\"}",
+        "first_seen_at": "2026-06-01T03:06:27.511Z",
+        "last_seen_at": "2026-06-01T03:06:27.511Z",
+        "repeat_count": 1,
+        "last_turn_id": "019e8125-8621-7f61-8a10-fbf14f838021",
+        "last_thread_id": null
+      }
+    },
+    "019e8124-5132-7e01-a8d1-3a052f1c8548": {
+      "ordinary_no_progress_guard": {
+        "fingerprint": "ordinary|사용하려면 먼저 실제 설치를 해야 해요. codex app에서는 보통: 1. 왼쪽 사이드바에서 **plugins** 2. **coding** 섹션에서 **superpowers** 3. `+` 버튼으로 설치 4. 새 thread/session 시작 cli로는 이 명령입니다: ```bash codex plugin add superpowers@openai-curated ``` 설치 확인: ```bash codex plugin list ``` 여기서 `superpowers@openai-curated`가 `installed`로 바뀌어야 합니다. 설치 후 새 세션에서 사용할 수 있는 대표 스킬은 이런 것들이에요: `brainstorming`, `writing-plans`, `test-driven-development`, `systematic-debugging`, `executing-plans`, `requesting-code-review`, `verification-before-completion`. 중요한 점: **지금 열린 이 thread에는 설치 직후 바로 안 잡힐 수 있고, 새 thread를 열어야 로드됩니다.**",
+        "first_seen_at": "2026-06-01T03:14:10.131Z",
+        "last_seen_at": "2026-06-01T03:14:10.131Z",
+        "repeat_count": 1,
+        "last_turn_id": "019e812c-59f9-77f3-b766-fd260a99c965",
+        "last_thread_id": null
+      }
+    }
+  }
+}
