@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moodia — 우수작품 경진대회 발표자료</title>
+<style>
+  :root{
+    --bg:#1b1c1f; --panel:#232428; --ink:#16171a; --paper:#ffffff; --paper2:#f4f5f7;
+    --muted:#8a8f98; --line:#e3e5ea;
+    --red:#e8553e; --orange:#f5a623; --green:#3fae74; --yellow:#f2c94c; --teal:#2f9bb8; --blue:#3d7bd6;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;height:100%;background:#0d0e10;font-family:"Pretendard","NanumGothic","Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--ink);}
+  #stageWrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+  #stage{width:1280px;height:720px;position:relative;transform-origin:center center;}
+  .slide{position:absolute;inset:0;display:none;flex-direction:column;overflow:hidden;}
+  .slide.active{display:flex;}
+
+  /* top bar (dark + light variants) */
+  .topbar{height:44px;flex:0 0 44px;display:flex;align-items:center;justify-content:center;position:relative;font-size:13px;letter-spacing:.04em;}
+  .topbar .dots{position:absolute;left:18px;display:flex;gap:7px;}
+  .topbar .dots i{width:9px;height:9px;border-radius:50%;display:block;}
+  .topbar .brand{position:absolute;right:18px;font-size:11px;opacity:.55;}
+  .dark .topbar{background:#0f1012;color:#cfd2d8;}
+  .light .topbar{background:#101113;color:#e9eaee;}
+
+  .body{flex:1;padding:46px 60px 30px;display:flex;flex-direction:column;}
+  .dark{background:var(--bg);color:#eef0f4;}
+  .light{background:var(--paper);color:var(--ink);}
+
+  .eyebrow{font-size:14px;letter-spacing:.16em;color:var(--red);font-weight:700;margin:0 0 10px;}
+  h1.title{font-size:34px;font-weight:800;margin:0 0 6px;line-height:1.15;}
+  h1.title.big{font-size:60px;}
+  .lead{font-size:17px;color:var(--muted);margin:0 0 26px;line-height:1.5;}
+  .dark .lead{color:#aeb4bf;}
+
+  .rule{width:54px;height:4px;background:var(--red);border-radius:2px;margin:0 0 20px;}
+
+  /* generic grids */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1;}
+  .grid4{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:18px;flex:1;}
+  .card{background:var(--paper2);border-radius:14px;padding:24px 26px;border:1px solid var(--line);}
+  .dark .card{background:#26282d;border-color:#33363c;}
+  .card .num{font-size:13px;font-weight:800;color:#fff;width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;}
+  .card h3{font-size:19px;margin:0 0 8px;font-weight:800;}
+  .card p{font-size:14.5px;line-height:1.55;color:#555;margin:0;}
+  .dark .card p{color:#b7bcc6;}
+
+  /* KPI stat boxes */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:6px;}
+  .stat{background:var(--paper2);border-radius:14px;padding:22px;border-top:5px solid var(--red);}
+  .dark .stat{background:#26282d;}
+  .stat .v{font-size:38px;font-weight:800;line-height:1;}
+  .stat .u{font-size:14px;color:var(--muted);margin-top:8px;font-weight:600;}
+  .stat .d{font-size:12.5px;color:#9aa0aa;margin-top:6px;}
+
+  /* table */
+  table.t{width:100%;border-collapse:collapse;font-size:14.5px;}
+  table.t th,table.t td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);}
+  table.t th{background:var(--paper2);font-weight:700;font-size:13px;color:#444;}
+  table.t td.ok{color:var(--green);font-weight:800;text-align:center;}
+  table.t td.mono{font-family:"SFMono-Regular",Consolas,monospace;font-size:13px;color:var(--blue);}
+  .dark table.t th{background:#26282d;color:#cdd2da;}
+  .dark table.t th,.dark table.t td{border-color:#33363c;}
+
+  /* funnel */
+  .funnel{display:flex;flex-direction:column;align-items:center;gap:10px;flex:1;justify-content:center;}
+  .funnel .f{color:#fff;font-weight:700;text-align:center;padding:14px;border-radius:8px;font-size:15px;}
+
+  /* pipeline */
+  .pipe{display:flex;align-items:stretch;gap:0;flex:1;}
+  .pipe .step{flex:1;background:var(--paper2);border-radius:14px;padding:20px 16px;display:flex;flex-direction:column;border:1px solid var(--line);}
+  .pipe .step .ico{width:42px;height:42px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff;margin-bottom:12px;}
+  .pipe .step h4{font-size:15px;margin:0 0 6px;}
+  .pipe .step p{font-size:12.5px;color:#666;margin:0;line-height:1.45;}
+  .pipe .arrow{display:flex;align-items:center;justify-content:center;width:26px;color:var(--muted);font-size:20px;}
+
+  /* bar chart */
+  .bars{display:flex;flex-direction:column;gap:13px;justify-content:center;flex:1;padding-right:10px;}
+  .bar{display:flex;align-items:center;gap:14px;}
+  .bar .lab{width:130px;font-size:14px;text-align:right;color:#444;font-weight:600;}
+  .bar .track{flex:1;background:var(--paper2);border-radius:6px;height:26px;position:relative;overflow:hidden;}
+  .bar .fill{height:100%;border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;color:#fff;font-size:12.5px;font-weight:800;}
+
+  /* node diagram */
+  .nodes{display:flex;align-items:center;justify-content:space-between;flex:1;gap:8px;}
+  .node{background:var(--paper2);border:2px solid var(--line);border-radius:12px;padding:16px 14px;text-align:center;font-size:13.5px;font-weight:700;min-width:120px;}
+  .node .sub{font-size:11.5px;color:#888;font-weight:500;margin-top:4px;}
+  .node.hl{border-color:var(--red);}
+  .nedge{flex:0 0 34px;text-align:center;color:var(--red);font-size:13px;font-weight:700;}
+
+  /* icon row */
+  .iconrow{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;flex:1;align-content:center;}
+  .feat{text-align:center;padding:8px;}
+  .feat .ic{width:64px;height:64px;border-radius:16px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff;}
+  .feat h4{font-size:16px;margin:0 0 8px;}
+  .feat p{font-size:12.5px;color:#666;line-height:1.45;margin:0;}
+  .feat code{font-size:11px;color:var(--blue);}
+
+  /* compare 2col */
+  .cmp{display:grid;grid-template-columns:1fr 1fr;gap:22px;flex:1;}
+  .cmp .col{border-radius:14px;padding:24px 26px;}
+  .cmp .col.old{background:var(--paper2);border:1px solid var(--line);}
+  .cmp .col.new{background:#fff;border:2px solid var(--red);}
+  .cmp .col h3{margin:0 0 16px;font-size:20px;}
+  .cmp .col.old h3{color:#8a8f98;}
+  .cmp .col.new h3{color:var(--red);}
+  .cmp ul{margin:0;padding-left:0;list-style:none;}
+  .cmp li{font-size:15px;padding:9px 0 9px 26px;position:relative;line-height:1.4;border-bottom:1px dashed var(--line);}
+  .cmp li:last-child{border-bottom:none;}
+  .cmp .old li:before{content:"\2715";position:absolute;left:0;color:#bbb;font-weight:800;}
+  .cmp .new li:before{content:"\2713";position:absolute;left:0;color:var(--green);font-weight:800;}
+
+  /* donut */
+  .donutwrap{display:flex;align-items:center;gap:40px;flex:1;}
+  .legend{flex:1;}
+  .legend .row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px;}
+  .legend .row b{margin-left:auto;font-variant-numeric:tabular-nums;}
+  .legend .sw{width:14px;height:14px;border-radius:4px;}
+
+  /* roadmap */
+  .road{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;flex:1;align-content:center;}
+  .rstep{background:var(--paper2);border-radius:14px;padding:22px;border-top:5px solid var(--teal);}
+  .rstep .ph{font-size:12px;font-weight:800;color:var(--teal);letter-spacing:.08em;}
+  .rstep h4{font-size:16px;margin:8px 0 8px;}
+  .rstep p{font-size:13px;color:#666;margin:0;line-height:1.45;}
+
+  /* divider slide */
+  .divider .body{justify-content:center;align-items:flex-start;}
+  .divider .secno{font-size:90px;font-weight:800;color:var(--red);line-height:1;opacity:.95;}
+  .divider h1{font-size:46px;margin:14px 0 0;}
+  .divider .lead{margin-top:18px;max-width:760px;}
+
+  /* title slide */
+  .titleslide .body{justify-content:center;align-items:flex-start;}
+  .titleslide .logo{font-size:88px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,var(--red),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1;}
+  .titleslide .tag{font-size:24px;color:#cfd3da;margin:18px 0 0;font-weight:600;}
+  .titleslide .meta{margin-top:34px;font-size:14.5px;color:#9aa0aa;line-height:1.9;}
+  .titleslide .chips{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap;}
+  .titleslide .chip{border:1px solid #3a3d44;border-radius:999px;padding:7px 16px;font-size:13px;color:#cfd3da;}
+
+  .foot{position:absolute;bottom:14px;right:20px;font-size:11.5px;color:#aab;opacity:.6;}
+  .dark .foot{color:#777c86;}
+
+  /* nav */
+  #nav{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:14px;background:rgba(20,21,24,.82);color:#e8eaee;padding:8px 16px;border-radius:999px;font-size:13px;z-index:50;backdrop-filter:blur(6px);}
+  #nav button{background:none;border:none;color:#e8eaee;font-size:16px;cursor:pointer;padding:2px 6px;}
+  #nav #pn{min-width:54px;text-align:center;font-variant-numeric:tabular-nums;}
+  .pill{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle;}
+  .tmpl{font-size:11px;color:#9aa0aa;margin-left:6px;}
+</style>
+</head>
+<body>
+<div id="stageWrap"><div id="stage">
+
+<!-- ============ S1 TITLE (dark) ============ -->
+<section class="slide dark titleslide active">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">우수작품 경진대회</div></div>
+  <div class="body">
+    <div class="logo">Moodia</div>
+    <div class="tag">지식그래프(KG) 기반 한국 가요 검색 · 감정 분석 앱</div>
+    <div class="meta">
+      노래를 <b style="color:#fff">키워드가 아니라 의미 · 감정 · 관계</b>로 검색하는 앱<br>
+      팀 구성 : 4인 (A 지식그래프 · B ML/KG · C 프론트엔드 · D 백엔드) + PM
+    </div>
+    <div class="chips">
+      <span class="chip">OWL 2 · SKOS · SPARQL 1.1</span>
+      <span class="chip">Flutter Web</span>
+      <span class="chip">FastAPI</span>
+      <span class="chip">Apache Jena Fuseki</span>
+      <span class="chip">가사 감정분류 ML</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S2 작품 개요 (template 24) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">0. 작품 소개</div></div>
+  <div class="body">
+    <p class="eyebrow">0. 작품 소개</p>
+    <h1 class="title">작품 개요<span class="tmpl">— 템플릿 24</span></h1>
+    <div class="rule"></div>
+    <div class="grid2" style="grid-template-columns:0.85fr 1.15fr;">
+      <div class="card" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:#101113;color:#fff;border:none;">
+        <div style="font-size:30px;font-weight:800;background:linear-gradient(90deg,var(--red),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent;">Moodia</div>
+        <p style="color:#c7ccd4;margin-top:14px;font-size:15px;line-height:1.6;">의미 · 감정 · 관계로<br>노래를 찾는 검색 경험</p>
+        <div style="margin-top:18px;display:flex;gap:8px;">
+          <span style="font-size:30px;font-weight:800;color:#fff;">128,836</span>
+        </div>
+        <div style="color:#8a8f98;font-size:12px;">라이브 트리플</div>
+      </div>
+      <div>
+        <table class="t">
+          <tr><th style="width:130px;">도메인</th><td>한국 가요 — 2019~2023 멜론 <b>실데이터</b></td></tr>
+          <tr><th>핵심 기술</th><td>타입드 지식그래프 + 가사 문장별 감정분류 ML</td></tr>
+          <tr><th>데이터 규모</th><td>라이브 <b>128,836 트리플</b> (SPARQL COUNT 실측)</td></tr>
+          <tr><th>표준</th><td>OWL 2 + SKOS + SPARQL 1.1 (국제 표준)</td></tr>
+          <tr><th>기술 스택</th><td>Flutter Web · FastAPI · Apache Jena Fuseki</td></tr>
+          <tr><th>통합 서빙</th><td>앱 + API를 <b>한 포트</b>에서 동시 서빙 (CORS 불필요)</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 차별점 2x2 (template 18) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">0. 작품 소개</div></div>
+  <div class="body">
+    <p class="eyebrow">0. 작품 소개</p>
+    <h1 class="title">한눈에 보는 차별점<span class="tmpl">— 템플릿 18</span></h1>
+    <div class="rule"></div>
+    <div class="grid4">
+      <div class="card"><div class="num" style="background:var(--red)">01</div><h3>실데이터 지식그래프</h3><p>2019~2023 멜론 실데이터를 RDF로 변환·적재 → 라이브 <b>128,836 트리플</b>. 가상 데이터가 아닌 실제 가요 데이터.</p></div>
+      <div class="card"><div class="num" style="background:var(--teal)">02</div><h3>ML ↔ KG 감정 통합</h3><p>가사 문장별 감정 태깅 결과를 KG에 통합 → 곡 상세에서 <b>6감정 분포 막대</b>와 문장별 하이라이트로 표시.</p></div>
+      <div class="card"><div class="num" style="background:var(--orange)">03</div><h3>국제 표준 준수</h3><p><b>OWL 2 + SKOS + SPARQL 1.1</b>. 개별 DB가 아닌 표준 기반 개방형 그래프로 재사용·추론 가능.</p></div>
+      <div class="card"><div class="num" style="background:var(--green)">04</div><h3>동작하는 데모</h3><p>Fuseki + FastAPI + Flutter Web을 <b>한 포트에서 통합 서빙</b>. 심사 현장에서 라이브 호출 가능.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 DIVIDER 1 (template 23) ============ -->
+<section class="slide dark divider">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">Moodia</div></div>
+  <div class="body">
+    <div class="secno">01</div>
+    <h1>개발 배경 및 문제 정의</h1>
+    <p class="lead">기존 키워드 검색이 놓치는 것 — 의미 · 감정 · 관계. 왜 지식그래프와 감정분석이 필요한가.</p>
+  </div>
+</section>
+
+<!-- ============ S5 문제 정의 4박스 (template 25) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">1. 개발 배경 및 문제 정의</div></div>
+  <div class="body">
+    <p class="eyebrow">1. 개발 배경 및 문제 정의</p>
+    <h1 class="title">기존 키워드 검색의 한계<span class="tmpl">— 템플릿 25</span></h1>
+    <div class="rule"></div>
+    <div class="grid4">
+      <div class="card"><div class="num" style="background:var(--red)">!</div><h3>의미·감정 질의 불가</h3><p>"슬픈 90년대 록"처럼 의미·감정이 섞인 질의를 문자 일치 검색으로는 처리하지 못한다.</p></div>
+      <div class="card"><div class="num" style="background:var(--orange)">!</div><h3>감정 정보 부재</h3><p>곡이 담은 정서(분위기)가 메타데이터에 없어 검색·탐색·추천에 활용할 수 없다.</p></div>
+      <div class="card"><div class="num" style="background:var(--teal)">!</div><h3>관계 탐색 불가</h3><p>아티스트·앨범·장르·유사곡으로 이어지는 관계를 따라가는 탐색이 어렵다.</p></div>
+      <div class="card"><div class="num" style="background:var(--green)">!</div><h3>닫힌 데이터</h3><p>표준 없이 개별 DB에 갇혀 재사용·추론·연동이 제한된다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 해결 접근 깔때기 (template 20) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">1. 개발 배경 및 문제 정의</div></div>
+  <div class="body">
+    <p class="eyebrow">1. 개발 배경 및 문제 정의</p>
+    <h1 class="title">해결 접근 — 키워드에서 의미·감정·관계로<span class="tmpl">— 템플릿 20</span></h1>
+    <div class="rule"></div>
+    <div class="grid2" style="grid-template-columns:1.1fr 0.9fr;align-items:center;">
+      <div class="funnel">
+        <div class="f" style="background:var(--blue);width:100%;">입력 : 자연어 / 키워드 질의</div>
+        <div class="f" style="background:var(--teal);width:85%;">타입드 지식그래프 — 곡·아티스트·앨범·장르·분위기·가사주제</div>
+        <div class="f" style="background:var(--orange);width:68%;">가사 문장별 감정 자동 태깅 (ML)</div>
+        <div class="f" style="background:var(--red);width:50%;">SPARQL 의미 질의 · N-hop 관계 탐색</div>
+        <div class="f" style="background:#16171a;width:34%;">의미 · 감정 · 관계 기반 결과</div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:18px;">핵심 아이디어</h3>
+        <p style="font-size:15px;">곡·아티스트·앨범·장르·<b>분위기</b>·<b>가사 주제</b>를 타입드 지식그래프로 연결하고, 가사 감정분류 ML이 각 곡을 문장 단위로 자동 태깅한다.</p>
+        <p style="font-size:15px;margin-top:14px;">→ 사용자는 문자 일치가 아니라 <b>의미·감정·관계</b>로 노래를 찾는다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 DIVIDER 2 (template 37) ============ -->
+<section class="slide dark divider">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">Moodia</div></div>
+  <div class="body">
+    <div class="secno">02</div>
+    <h1>가사 감정분석 연계</h1>
+    <p class="lead">시드 데이터에서 모델 학습, 앙상블, 그리고 KG 자동 태깅까지 — 감정이 검색으로 이어지는 과정.</p>
+  </div>
+</section>
+
+<!-- ============ S8 파이프라인 (template 35) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">2. 가사 감정분석 연계</div></div>
+  <div class="body">
+    <p class="eyebrow">2. 가사 감정분석 연계</p>
+    <h1 class="title">감정분석 파이프라인<span class="tmpl">— 템플릿 35</span></h1>
+    <div class="rule"></div>
+    <div class="pipe">
+      <div class="step"><div class="ico" style="background:var(--blue)">1</div><h4>시드 데이터</h4><p>3,436 문장 → 6-class 변환 (3,431). 중립 5건 제거.</p></div>
+      <div class="arrow">▶</div>
+      <div class="step"><div class="ico" style="background:var(--teal)">2</div><h4>데이터 증강</h4><p>Korean EDA(Okt) <b>7.07배</b> 증강 → 24,246 문장. 클래스 균형.</p></div>
+      <div class="arrow">▶</div>
+      <div class="step"><div class="ico" style="background:var(--orange)">3</div><h4>모델 평가</h4><p>사전학습 <b>5종 × 3 seeds</b> Macro F1 평가.</p></div>
+      <div class="arrow">▶</div>
+      <div class="step"><div class="ico" style="background:var(--yellow)">4</div><h4>앙상블</h4><p>Per-Emotion-Weighted 최적 + McNemar 검정.</p></div>
+      <div class="arrow">▶</div>
+      <div class="step"><div class="ico" style="background:var(--red)">5</div><h4>KG 자동 태깅</h4><p>가사 문장별 감정 → 트리플로 KG 적재.</p></div>
+    </div>
+    <p style="font-size:12.5px;color:#9aa0aa;margin-top:14px;">6감정 : 분노 · 슬픔 · 불안 · 상처 · 당황 · 기쁨 &nbsp;|&nbsp; 라벨 분포(6-class) : 기쁨 1,103 · 슬픔 531 · 분노 500 · 상처 478 · 당황 435 · 불안 384</p>
+  </div>
+</section>
+
+<!-- ============ S9 모델 성과 비교 (template 27) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">2. 가사 감정분석 연계</div></div>
+  <div class="body">
+    <p class="eyebrow">2. 가사 감정분석 연계</p>
+    <h1 class="title">모델 성과 비교 — Macro F1 (3 seeds 평균)<span class="tmpl">— 템플릿 27</span></h1>
+    <div class="rule"></div>
+    <div class="grid2" style="grid-template-columns:1.35fr 0.65fr;align-items:center;">
+      <div class="bars">
+        <div class="bar"><div class="lab">klue-roberta ★</div><div class="track"><div class="fill" style="width:85.5%;background:var(--red)">0.855</div></div></div>
+        <div class="bar"><div class="lab">koelectra</div><div class="track"><div class="fill" style="width:83.5%;background:var(--orange)">0.835</div></div></div>
+        <div class="bar"><div class="lab">kcbert</div><div class="track"><div class="fill" style="width:82.1%;background:var(--teal)">0.821</div></div></div>
+        <div class="bar"><div class="lab">klue-bert</div><div class="track"><div class="fill" style="width:74.0%;background:#9aa0aa">0.740</div></div></div>
+        <div class="bar"><div class="lab">deberta-v3</div><div class="track"><div class="fill" style="width:71.3%;background:#9aa0aa">0.713</div></div></div>
+        <div class="bar"><div class="lab" style="color:var(--green);font-weight:800;">앙상블 (Per-Emotion)</div><div class="track" style="background:#e9f7ef;"><div class="fill" style="width:86.1%;background:var(--green)">0.861</div></div></div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:17px;">앙상블 3종 비교</h3>
+        <p style="font-size:14px;">· Soft Voting <b>0.858</b><br>· Model-Weighted <b>0.860</b><br>· Per-Emotion-Weighted <b style="color:var(--green)">0.861</b> ★</p>
+        <p style="font-size:13px;margin-top:12px;color:#888;">단일 best(klue-roberta) 대비 <b style="color:var(--green)">+0.6%p</b>. 차이 유의성은 McNemar 검정으로 산출.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 ML↔KG 통합 (template 29) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">2. 가사 감정분석 연계</div></div>
+  <div class="body">
+    <p class="eyebrow">2. 가사 감정분석 연계</p>
+    <h1 class="title">ML → KG 통합 구조<span class="tmpl">— 템플릿 29</span></h1>
+    <div class="rule"></div>
+    <div class="nodes">
+      <div class="node">가사 문장<div class="sub">LyricSentence</div></div>
+      <div class="nedge">감정분류 ▶</div>
+      <div class="node hl">Mood<div class="sub">6감정</div></div>
+      <div class="nedge">ms:hasMood ▶</div>
+      <div class="node">트리플<div class="sub">KG 적재</div></div>
+      <div class="nedge">SPARQL ▶</div>
+      <div class="node hl">곡 상세<div class="sub">6감정 분포 막대</div></div>
+    </div>
+    <div class="card" style="margin-top:22px;">
+      <h3 style="font-size:17px;">실제 예시 — "사랑인가 봐" (멜로망스)</h3>
+      <p style="font-size:15px;">24문장 감정 태깅 → <b>6감정 분포 : 기쁨 14 · 불안 4 · 당황 4 · 슬픔 2</b>. 곡 상세 화면에서 분포 막대 + 문장별 감정 하이라이트로 표시된다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S11 DIVIDER 3 (dark, template 30) ============ -->
+<section class="slide dark divider">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">Moodia</div></div>
+  <div class="body">
+    <div class="secno">03</div>
+    <h1>주요 기능</h1>
+    <p class="lead">검색 · 자동완성 · 곡 상세 감정분석 · 추론/오타교정 · 홈 추천 — 모두 라이브 KG에서 생성.</p>
+  </div>
+</section>
+
+<!-- ============ S12 주요 기능 5종 (template 26) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">3. 주요 기능</div></div>
+  <div class="body">
+    <p class="eyebrow">3. 주요 기능</p>
+    <h1 class="title">핵심 기능 5종<span class="tmpl">— 템플릿 26</span></h1>
+    <div class="rule"></div>
+    <div class="iconrow">
+      <div class="feat"><div class="ic" style="background:var(--red)">🔎</div><h4>의미 검색</h4><p>SPARQL로 곡 카드 리스트 생성<br><code>/v1/search</code></p></div>
+      <div class="feat"><div class="ic" style="background:var(--orange)">⌨️</div><h4>자동완성</h4><p>접두사 매칭 후보 제시<br><code>/v1/autocomplete</code></p></div>
+      <div class="feat"><div class="ic" style="background:var(--teal)">😊</div><h4>곡 상세 감정분석</h4><p>6감정 분포 + 문장별 하이라이트<br><code>/v1/songs/{id}</code></p></div>
+      <div class="feat"><div class="ic" style="background:var(--green)">🔁</div><h4>추론·오타교정</h4><p>관련어·후보 추천<br><code>/v1/suggest</code></p></div>
+      <div class="feat"><div class="ic" style="background:var(--blue)">🏠</div><h4>홈 추천</h4><p>5섹션 큐레이션<br><code>/v1/home/sections</code></p></div>
+    </div>
+    <p style="font-size:12.5px;color:#9aa0aa;margin-top:10px;">FastAPI 17 라우터 · Flutter 12화면 / 15라우트 · 검색·자동완성·곡상세·추론·홈·인기 모두 그래프에서 생성</p>
+  </div>
+</section>
+
+<!-- ============ S13 라이브 동작 검증 (template 31) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">3. 주요 기능</div></div>
+  <div class="body">
+    <p class="eyebrow">3. 주요 기능</p>
+    <h1 class="title">라이브 동작 검증 (2026-05-29 실측)<span class="tmpl">— 템플릿 31</span></h1>
+    <div class="rule"></div>
+    <table class="t">
+      <tr><th>기능</th><th>호출</th><th>실제 응답 (발췌)</th><th style="text-align:center;width:54px;">상태</th></tr>
+      <tr><td>키워드 검색</td><td class="mono">GET /v1/search?q=사랑</td><td>3곡(나의 X에게 / 어떤 날엔 / GANADARA), <b>107 ms</b></td><td class="ok">✓</td></tr>
+      <tr><td>자동완성</td><td class="mono">GET /v1/autocomplete?prefix=사</td><td>사랑인가 봐 · 사랑하기 싫어 · 사랑은 늘 도망가 …</td><td class="ok">✓</td></tr>
+      <tr><td>곡 상세 + 감정분석</td><td class="mono">GET /v1/songs/{id}</td><td>"사랑인가 봐"(멜로망스) — 6감정 분포 · 24문장 태깅</td><td class="ok">✓</td></tr>
+      <tr><td>검색 추론·오타교정</td><td class="mono">GET /v1/suggest?q=사랑</td><td>candidates 3건 + related(기쁨, 멜로망스)</td><td class="ok">✓</td></tr>
+      <tr><td>홈 5섹션 추천</td><td class="mono">GET /v1/home/sections</td><td>today · popular · by_genre · by_era · artists</td><td class="ok">✓</td></tr>
+      <tr><td>인기</td><td class="mono">GET /v1/popular</td><td>방탄소년단 · 아이유 · 임영웅 · NewJeans · 10CM · aespa</td><td class="ok">✓</td></tr>
+      <tr><td>헬스체크 / 앱 서빙</td><td class="mono">GET /healthz · GET /</td><td>{"status":"ok"} · Flutter Web index 200</td><td class="ok">✓</td></tr>
+    </table>
+    <p style="font-size:12.5px;color:#9aa0aa;margin-top:12px;">데이터는 모두 라이브 KG(128,836 트리플, 실제 한국 가요)에서 생성됨.</p>
+  </div>
+</section>
+
+<!-- ============ S14 DIVIDER 4 ============ -->
+<section class="slide dark divider">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">Moodia</div></div>
+  <div class="body">
+    <div class="secno">04</div>
+    <h1>차별성 및 성과</h1>
+    <p class="lead">실측 수치로 증명하는 차별성 — 규모 · 속도 · 정확도 · 구현 완성도.</p>
+  </div>
+</section>
+
+<!-- ============ S15 KPI 스탯 (template 21/22) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">4. 차별성 및 성과</div></div>
+  <div class="body">
+    <p class="eyebrow">4. 차별성 및 성과</p>
+    <h1 class="title">핵심 성과 (실측)<span class="tmpl">— 템플릿 21/22</span></h1>
+    <div class="rule"></div>
+    <div class="stats">
+      <div class="stat" style="border-color:var(--red)"><div class="v">128,836</div><div class="u">라이브 트리플</div><div class="d">2019~2023 멜론 실데이터</div></div>
+      <div class="stat" style="border-color:var(--orange)"><div class="v">107 ms</div><div class="u">검색 응답</div><div class="d">목표 1.5초 대비 약 14배</div></div>
+      <div class="stat" style="border-color:var(--green)"><div class="v">0.861</div><div class="u">Macro F1 (앙상블)</div><div class="d">단일 best 대비 +0.6%p</div></div>
+      <div class="stat" style="border-color:var(--teal)"><div class="v">13,440</div><div class="u">코드 LOC</div><div class="d">4인 합산 실측</div></div>
+    </div>
+    <div class="grid2" style="margin-top:24px;flex:0;">
+      <div class="card"><h3 style="font-size:16px;">보안 · 비기능 (구현 확인)</h3><p>JWT Access 15분 / Refresh 7일 · bcrypt cost 12 · 로그인 5회 실패 잠금 · 검색 ≤ 1.5초(실측 107ms)</p></div>
+      <div class="card"><h3 style="font-size:16px;">구현 규모</h3><p>FastAPI 17 라우터 · Flutter 12화면/15라우트 · 사전학습 5종 × 3 seeds 평가 · 4-tier 한 포트 통합 서빙</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S16 기존 vs Moodia (template 41) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">4. 차별성 및 성과</div></div>
+  <div class="body">
+    <p class="eyebrow">4. 차별성 및 성과</p>
+    <h1 class="title">기존 키워드 검색 vs Moodia<span class="tmpl">— 템플릿 41</span></h1>
+    <div class="rule"></div>
+    <div class="cmp">
+      <div class="col old">
+        <h3>기존 키워드 검색</h3>
+        <ul>
+          <li>문자 일치에 의존</li>
+          <li>곡의 감정·정서 무시</li>
+          <li>아티스트·장르 관계 단절</li>
+          <li>표준 없는 닫힌 데이터</li>
+          <li>의미 질의·추론 불가</li>
+        </ul>
+      </div>
+      <div class="col new">
+        <h3>Moodia</h3>
+        <ul>
+          <li>의미 · 감정 · 관계 기반 검색</li>
+          <li>곡 상세 6감정 분포 + 문장 하이라이트</li>
+          <li>N-hop 그래프 관계 탐색</li>
+          <li>OWL 2 + SKOS + SPARQL 표준 개방</li>
+          <li>SPARQL 의미 질의 · 오타교정 · 추론</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S17 코드 규모 도넛 (template 28) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">4. 차별성 및 성과</div></div>
+  <div class="body">
+    <p class="eyebrow">4. 차별성 및 성과</p>
+    <h1 class="title">코드 규모 분포 — 총 13,440 LOC<span class="tmpl">— 템플릿 28</span></h1>
+    <div class="rule"></div>
+    <div class="donutwrap">
+      <svg width="280" height="280" viewBox="0 0 42 42">
+        <circle cx="21" cy="21" r="15.915" fill="#fff"/>
+        <!-- C 44.3 / D 28.7 / A 16.2 / B 10.8  (circumference 100) -->
+        <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#e8553e" stroke-width="9" stroke-dasharray="44.3 55.7" stroke-dashoffset="25"/>
+        <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#3d7bd6" stroke-width="9" stroke-dasharray="28.7 71.3" stroke-dashoffset="-19.3"/>
+        <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#f5a623" stroke-width="9" stroke-dasharray="16.2 83.8" stroke-dashoffset="-48"/>
+        <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#3fae74" stroke-width="9" stroke-dasharray="10.8 89.2" stroke-dashoffset="-64.2"/>
+        <text x="21" y="20" text-anchor="middle" font-size="6" font-weight="800" fill="#16171a">13,440</text>
+        <text x="21" y="26" text-anchor="middle" font-size="2.6" fill="#8a8f98">TOTAL LOC</text>
+      </svg>
+      <div class="legend">
+        <div class="row"><span class="sw" style="background:var(--red)"></span>C — 프론트엔드 (Flutter)<b>5,956 · 44%</b></div>
+        <div class="row"><span class="sw" style="background:var(--blue)"></span>D — 백엔드 (FastAPI)<b>3,861 · 29%</b></div>
+        <div class="row"><span class="sw" style="background:var(--orange)"></span>A — 지식그래프 (RDF/SPARQL)<b>2,173 · 16%</b></div>
+        <div class="row"><span class="sw" style="background:var(--green)"></span>B — ML / KG 서포트<b>1,450 · 11%</b></div>
+        <div class="row" style="border:none;color:#888;font-size:13px;">정량 관리 : LOC · COCOMO · Function Point 3대 비용산정 기법 적용</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S18 결론 요약 (template 36) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">5. 결론</div></div>
+  <div class="body">
+    <p class="eyebrow">5. 결론</p>
+    <h1 class="title">결론 — 무엇을 이루었는가<span class="tmpl">— 템플릿 36</span></h1>
+    <div class="rule"></div>
+    <div class="grid2" style="grid-template-columns:repeat(3,1fr);flex:0;">
+      <div class="card" style="border-top:5px solid var(--red)"><h3>성과</h3><p>실데이터 KG(128,836 트리플) + 가사 감정 ML 통합 + <b>라이브 동작 데모</b>를 한 포트에서 완성.</p></div>
+      <div class="card" style="border-top:5px solid var(--orange)"><h3>과정</h3><p>애자일 3스프린트. E2E 결함 2건(Fuseki OOM·prefix 불일치) 발견 후 <b>3일 만에 복귀</b> — 검사와 적응.</p></div>
+      <div class="card" style="border-top:5px solid var(--green)"><h3>의의</h3><p>국제 표준(OWL·SKOS·SPARQL) 위에서 <b>의미·감정 기반 음악 검색</b>을 실제 동작으로 실증.</p></div>
+    </div>
+    <div class="card" style="margin-top:22px;background:#101113;color:#fff;border:none;">
+      <p style="font-size:16px;margin:0;">Moodia는 <b style="color:var(--orange)">"키워드가 아니라 의미·감정·관계로 노래를 찾는다"</b>는 한 문장을, 실데이터·표준·동작하는 데모로 증명한 작품이다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S19 향후 로드맵 (template 40) ============ -->
+<section class="slide light">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">5. 결론</div></div>
+  <div class="body">
+    <p class="eyebrow">5. 결론 · 정직 고지</p>
+    <h1 class="title">향후 계획 (미구현 항목 명시)<span class="tmpl">— 템플릿 40</span></h1>
+    <div class="rule"></div>
+    <div class="road">
+      <div class="rstep"><div class="ph">NEXT</div><h4>그래프 시각화 위젯</h4><p>백엔드 <code>/v1/explore</code> 그래프 데이터 반환까지 완료. <b>프론트 렌더링 위젯 미구현.</b></p></div>
+      <div class="rstep" style="border-color:var(--orange)"><div class="ph">NEXT</div><h4>자연어 → SPARQL</h4><p>자연어 질의를 SPARQL로 자동 변환 (향후).</p></div>
+      <div class="rstep" style="border-color:var(--green)"><div class="ph">NEXT</div><h4>Redis 캐시 실연결</h4><p>데코레이터 구조만 존재, 실연결은 향후.</p></div>
+      <div class="rstep" style="border-color:var(--red)"><div class="ph">NEXT</div><h4>PostgreSQL 영구저장</h4><p>사용자·플레이리스트 일부 로컬 DB → 마이그레이션 정비 향후.</p></div>
+    </div>
+    <p style="font-size:12.5px;color:#9aa0aa;margin-top:14px;">* 출품작 신뢰성을 위해 구현이 끝나지 않은 항목을 분리·명시한다. (출품서 §4)</p>
+  </div>
+</section>
+
+<!-- ============ S20 CLOSING ============ -->
+<section class="slide dark titleslide">
+  <div class="topbar"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--teal)"></i><i style="background:var(--orange)"></i></div><div class="brand">우수작품 경진대회</div></div>
+  <div class="body">
+    <div class="logo" style="font-size:64px;">감사합니다</div>
+    <div class="tag">Moodia — 의미 · 감정 · 관계로 노래를 찾다</div>
+    <div class="meta">
+      심사용 시연 (한 포트 통합 서빙)<br>
+      <span style="color:#fff;font-family:monospace;">http://localhost:8003/</span> &nbsp;앱 &nbsp;·&nbsp;
+      <span style="color:#fff;font-family:monospace;">/docs</span> &nbsp;Swagger &nbsp;·&nbsp;
+      <span style="color:#fff;font-family:monospace;">/v1/search?q=사랑</span> &nbsp;검색 API
+    </div>
+    <div class="chips">
+      <span class="chip">128,836 트리플</span>
+      <span class="chip">검색 107ms</span>
+      <span class="chip">앙상블 F1 0.861</span>
+      <span class="chip">13,440 LOC</span>
+    </div>
+  </div>
+</section>
+
+</div></div>
+
+<div id="nav">
+  <button id="prev">◀</button>
+  <span id="pn">1 / 20</span>
+  <button id="next">▶</button>
+</div>
+
+<script>
+  const slides=[...document.querySelectorAll('.slide')];
+  const stage=document.getElementById('stage');
+  const pn=document.getElementById('pn');
+  let i=0;
+  function show(n){
+    i=Math.max(0,Math.min(slides.length-1,n));
+    slides.forEach((s,k)=>s.classList.toggle('active',k===i));
+    pn.textContent=(i+1)+' / '+slides.length;
+    location.hash=i+1;
+  }
+  function fit(){
+    const s=Math.min(window.innerWidth/1280,window.innerHeight/720);
+    stage.style.transform='scale('+s+')';
+  }
+  document.getElementById('next').onclick=()=>show(i+1);
+  document.getElementById('prev').onclick=()=>show(i-1);
+  document.addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' ')show(i+1);
+    else if(e.key==='ArrowLeft'||e.key==='PageUp')show(i-1);
+    else if(e.key==='Home')show(0);
+    else if(e.key==='End')show(slides.length-1);
+  });
+  window.addEventListener('resize',fit);
+  const start=parseInt(location.hash.replace('#',''))||1;
+  fit(); show(start-1);
+</script>
+</body>
+</html>

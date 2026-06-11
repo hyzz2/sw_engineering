@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>Moodia 지식그래프 — 스키마 & 실데이터 (흑백)</title>
+<script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<style>
+  body { font-family: "NanumGothic","Malgun Gothic",sans-serif; margin: 0; background:#fff; color:#111; }
+  h1 { font-size: 20px; margin: 18px 24px 2px; }
+  h2 { font-size: 16px; margin: 22px 24px 4px; }
+  p.sub { margin: 0 24px 6px; color:#666; font-size: 13px; }
+  .net { height: 560px; margin: 6px 16px 24px; border: 1px solid #ddd; border-radius: 8px; background:#fff; }
+  .hint { margin: 0 24px; color:#999; font-size:12px; }
+</style>
+</head>
+<body>
+
+<h1>Moodia 지식그래프 (흑백)</h1>
+<p class="sub">노드를 드래그/확대할 수 있는 인터랙티브 그래프. 색상 없이 형태·관계만 표현.</p>
+
+<h2>① 온톨로지 스키마 (T-Box) — 11 클래스 · 15 관계</h2>
+<p class="sub">Artist ⊑ Person (점선=subClassOf), similarTo(대칭), LyricSentence ms:partOf Song</p>
+<div id="schema" class="net"></div>
+
+<h2>② 구축된 지식그래프 (A-Box) — 실데이터 서브그래프</h2>
+<p class="sub">곡 '사랑인가 봐'(멜로망스, 2022) · 가사 6문장 → 감정(숫자=ms:taggingConfidence) · 라이브 KG 128,836 트리플</p>
+<div id="instance" class="net"></div>
+<p class="hint">* 인터넷 연결이 필요합니다(vis-network CDN). 오프라인 발표용이 필요하면 라이브러리를 내장한 버전을 요청하세요.</p>
+
+<script>
+const NODE = {
+  shape:'box', margin:8, borderWidth:1.6,
+  color:{ background:'#ffffff', border:'#222222',
+          highlight:{ background:'#f0f0f0', border:'#000000' } },
+  font:{ color:'#111111', size:16, face:'NanumGothic, sans-serif', multi:false }
+};
+const NODE_SONG = JSON.parse(JSON.stringify(NODE));
+NODE_SONG.borderWidth = 3; NODE_SONG.font.size = 18;
+
+const EDGE = {
+  color:{ color:'#555555', highlight:'#000000' },
+  font:{ color:'#000000', size:12, strokeWidth:4, strokeColor:'#ffffff', face:'sans-serif' },
+  arrows:{ to:{ enabled:true, scaleFactor:0.7 } },
+  smooth:{ enabled:true, type:'dynamic' }
+};
+const OPTS = {
+  nodes: NODE, edges: EDGE,
+  interaction:{ hover:true, dragNodes:true, zoomView:true },
+  physics:{ stabilization:{ iterations:200 },
+            barnesHut:{ gravitationalConstant:-9000, springLength:150, springConstant:0.04 } }
+};
+
+/* ── ① 스키마 ───────────────────────────────────────────── */
+const schemaNodes = new vis.DataSet([
+  { id:'Song', label:'Song\n노래', ...NODE_SONG },
+  { id:'Artist', label:'Artist\n아티스트' },
+  { id:'Person', label:'Person\n인물' },
+  { id:'Agency', label:'Agency\n소속사' },
+  { id:'Album', label:'Album\n앨범' },
+  { id:'Genre', label:'Genre\n장르' },
+  { id:'Mood', label:'Mood\n분위기' },
+  { id:'LyricsTheme', label:'LyricsTheme\n가사주제' },
+  { id:'Era', label:'Era\n시대' },
+  { id:'Place', label:'Place\n장소' },
+  { id:'LyricSentence', label:'LyricSentence\n가사문장' }
+]);
+const schemaEdges = new vis.DataSet([
+  { from:'Song', to:'Artist', label:'performedBy' },
+  { from:'Song', to:'Album', label:'inAlbum' },
+  { from:'Song', to:'Genre', label:'hasGenre' },
+  { from:'Song', to:'Mood', label:'hasMood' },
+  { from:'Song', to:'LyricsTheme', label:'hasLyricsTheme' },
+  { from:'Song', to:'Era', label:'hasEra' },
+  { from:'Song', to:'Place', label:'mentionsPlace' },
+  { from:'Song', to:'Person', label:'composedBy' },
+  { from:'Artist', to:'Agency', label:'signedWith' },
+  { from:'Artist', to:'Person', label:'subClassOf', dashes:true },
+  { from:'Song', to:'Song', label:'similarTo' },
+  { from:'LyricSentence', to:'Song', label:'partOf' },
+  { from:'LyricSentence', to:'Mood', label:'hasMood' }
+]);
+new vis.Network(document.getElementById('schema'),
+  { nodes:schemaNodes, edges:schemaEdges }, OPTS);
+
+/* ── ② 실데이터 서브그래프 ──────────────────────────────── */
+const sents = [
+  ['s1','"너와 함께 하고 싶은\n일들을"','기쁨','0.99'],
+  ['s2','"아무래도 사랑인가 봐"','당황','0.58'],
+  ['s3','"점점 너와 하고 싶은\n일들 생각하면서"','슬픔','0.94'],
+  ['s4','"이건 누가 봐도\n사랑일 텐데"','기쁨','0.99'],
+  ['s5','"종일 함께면 질릴 텐데"','불안','0.51'],
+  ['s6','"나 돌아서도\n온통 너인 건"','기쁨','0.86']
+];
+const instNodes = new vis.DataSet([
+  { id:'song', label:'사랑인가 봐\n(Song)', ...NODE_SONG },
+  { id:'artist', label:'멜로망스\n(Artist)' },
+  { id:'album', label:'사랑인가 봐 OST\n(Album)' },
+  { id:'era', label:'2020년대\n(Era)' },
+  { id:'기쁨', label:'기쁨\n(Mood)' },
+  { id:'당황', label:'당황\n(Mood)' },
+  { id:'슬픔', label:'슬픔\n(Mood)' },
+  { id:'불안', label:'불안\n(Mood)' }
+]);
+const instEdges = new vis.DataSet([
+  { from:'song', to:'artist', label:'performedBy' },
+  { from:'song', to:'album', label:'inAlbum' },
+  { from:'song', to:'era', label:'hasEra' },
+  { from:'song', to:'기쁨', label:'hasMood (대표)' }
+]);
+sents.forEach(([id,txt,mood,conf]) => {
+  instNodes.add({ id, label:txt, font:{ color:'#111', size:12, face:'NanumGothic, sans-serif' } });
+  instEdges.add({ from:id, to:'song', label:'partOf', color:{color:'#bbb'}, dashes:true });
+  instEdges.add({ from:id, to:mood, label:conf });
+});
+new vis.Network(document.getElementById('instance'),
+  { nodes:instNodes, edges:instEdges }, OPTS);
+</script>
+</body>
+</html>
