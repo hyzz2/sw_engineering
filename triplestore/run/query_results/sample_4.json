@@ -1,0 +1,12 @@
+{ "head": {
+    "vars": [ "title" , "infName" ]
+  } ,
+  "results": {
+    "bindings": [
+      { 
+        "title": { "type": "literal" , "value": "Old Radio" } ,
+        "infName": { "type": "literal" , "value": "Echo" }
+      }
+    ]
+  }
+}

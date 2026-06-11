@@ -1,0 +1,193 @@
+@prefix ms:   <http://music-search.org/ontology#> .
+@prefix msd:  <http://music-search.org/data/> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc:   <http://purl.org/dc/elements/1.1/> .
+
+# =========================================================
+# Moodia 샘플 인스턴스 데이터 v0 (검증용)
+# - 5곡 / 3아티스트 / 3앨범 / 4장르 / 5무드 / 3시대
+# - 모든 인물·곡명은 가상 (저작권·이미지권 회피)
+# - R01~R07 관계 모두 최소 1회 등장
+# =========================================================
+
+# ---- Era 인스턴스 ----
+msd:era_2010s a ms:Era ;
+    rdfs:label "2010년대"@ko, "2010s"@en ;
+    ms:eraStartYear 2010 ;
+    ms:eraEndYear   2019 .
+
+msd:era_2020s a ms:Era ;
+    rdfs:label "2020년대"@ko, "2020s"@en ;
+    ms:eraStartYear 2020 ;
+    ms:eraEndYear   2029 .
+
+msd:era_1990s a ms:Era ;
+    rdfs:label "1990년대"@ko, "1990s"@en ;
+    ms:eraStartYear 1990 ;
+    ms:eraEndYear   1999 .
+
+# ---- Genre 인스턴스 (SKOS) ----
+msd:genre_pop a ms:Genre ;
+    rdfs:label "팝"@ko, "Pop"@en ;
+    skos:prefLabel "Pop"@en .
+
+msd:genre_ballad a ms:Genre ;
+    rdfs:label "발라드"@ko, "Ballad"@en ;
+    skos:prefLabel "Ballad"@en ;
+    skos:broader msd:genre_pop .
+
+msd:genre_rock a ms:Genre ;
+    rdfs:label "록"@ko, "Rock"@en .
+
+msd:genre_kpop a ms:Genre ;
+    rdfs:label "케이팝"@ko, "K-Pop"@en ;
+    skos:prefLabel "K-Pop"@en ;
+    skos:broader msd:genre_pop .
+
+# ---- Mood 인스턴스 ----
+msd:mood_joy a ms:Mood ;
+    rdfs:label "기쁨"@ko, "Joy"@en .
+
+msd:mood_sadness a ms:Mood ;
+    rdfs:label "슬픔"@ko, "Sadness"@en .
+
+msd:mood_anger a ms:Mood ;
+    rdfs:label "분노"@ko, "Anger"@en .
+
+msd:mood_anxiety a ms:Mood ;
+    rdfs:label "불안"@ko, "Anxiety"@en .
+
+msd:mood_calm a ms:Mood ;
+    rdfs:label "평온"@ko, "Calm"@en .
+
+# ---- LyricsTheme 인스턴스 ----
+msd:theme_love a ms:LyricsTheme ;
+    rdfs:label "사랑"@ko, "Love"@en .
+
+msd:theme_breakup a ms:LyricsTheme ;
+    rdfs:label "이별"@ko, "Breakup"@en .
+
+msd:theme_dream a ms:LyricsTheme ;
+    rdfs:label "꿈/희망"@ko, "Dream/Hope"@en .
+
+# ---- Artist 인스턴스 (가상) ----
+msd:artist_aurora a ms:Artist ;
+    rdfs:label "오로라"@ko, "Aurora"@en ;
+    ms:artistName       "Aurora" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear        2015 .
+
+msd:artist_nova a ms:Artist ;
+    rdfs:label "노바"@ko, "Nova"@en ;
+    ms:artistName       "Nova" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear        2018 .
+
+msd:artist_echo a ms:Artist ;
+    rdfs:label "에코"@ko, "Echo"@en ;
+    ms:artistName       "Echo" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear        1995 .
+
+# 영향 관계 (R05)
+msd:artist_nova ms:influencedBy msd:artist_echo .
+msd:artist_aurora ms:influencedBy msd:artist_echo .
+
+# ---- Album 인스턴스 ----
+msd:album_skylight a ms:Album ;
+    rdfs:label "Skylight"@en ;
+    ms:albumTitle    "Skylight" ;
+    ms:releasedDate  "2021-05-08"^^xsd:date .
+
+msd:album_starlit a ms:Album ;
+    rdfs:label "Starlit"@en ;
+    ms:albumTitle    "Starlit" ;
+    ms:releasedDate  "2018-09-12"^^xsd:date .
+
+msd:album_echoes a ms:Album ;
+    rdfs:label "Echoes of 90s"@en ;
+    ms:albumTitle    "Echoes of 90s" ;
+    ms:releasedDate  "1996-03-21"^^xsd:date .
+
+# ---- Song 인스턴스 ----
+msd:song_dawn_chaser a ms:Song ;
+    rdfs:label "Dawn Chaser"@en, "새벽을 좇는 자"@ko ;
+    ms:title         "Dawn Chaser" ;
+    ms:bpm           120 ;
+    ms:musicalKey    "C major" ;
+    ms:releasedDate  "2021-05-08"^^xsd:date ;
+    ms:durationSeconds 215 ;
+    ms:performedBy    msd:artist_aurora ;
+    ms:inAlbum        msd:album_skylight ;
+    ms:hasGenre       msd:genre_kpop ;
+    ms:hasMood        msd:mood_joy ;
+    ms:hasMood        msd:mood_calm ;
+    ms:lyrics         "새벽 하늘 별빛 따라 너에게 달려가" .
+
+msd:song_fading_letter a ms:Song ;
+    rdfs:label "Fading Letter"@en, "지워진 편지"@ko ;
+    ms:title         "Fading Letter" ;
+    ms:bpm           72 ;
+    ms:musicalKey    "A minor" ;
+    ms:releasedDate  "2021-05-08"^^xsd:date ;
+    ms:durationSeconds 245 ;
+    ms:performedBy    msd:artist_aurora ;
+    ms:inAlbum        msd:album_skylight ;
+    ms:hasGenre       msd:genre_ballad ;
+    ms:hasMood        msd:mood_sadness ;
+    ms:lyrics         "잉크가 번진 마음을 다시 접어두고 너의 이름을 지운다" .
+
+msd:song_neon_dream a ms:Song ;
+    rdfs:label "Neon Dream"@en, "네온의 꿈"@ko ;
+    ms:title         "Neon Dream" ;
+    ms:bpm           128 ;
+    ms:releasedDate  "2018-09-12"^^xsd:date ;
+    ms:durationSeconds 198 ;
+    ms:performedBy    msd:artist_nova ;
+    ms:inAlbum        msd:album_starlit ;
+    ms:hasGenre       msd:genre_kpop ;
+    ms:hasMood        msd:mood_joy ;
+    ms:lyrics         "네온이 켜진 거리 위에서 꿈을 꾸는 우리" .
+
+msd:song_storm_inside a ms:Song ;
+    rdfs:label "Storm Inside"@en, "마음의 폭풍"@ko ;
+    ms:title         "Storm Inside" ;
+    ms:bpm           150 ;
+    ms:musicalKey    "E minor" ;
+    ms:releasedDate  "2018-09-12"^^xsd:date ;
+    ms:durationSeconds 232 ;
+    ms:performedBy    msd:artist_nova ;
+    ms:inAlbum        msd:album_starlit ;
+    ms:hasGenre       msd:genre_rock ;
+    ms:hasMood        msd:mood_anger ;
+    ms:hasMood        msd:mood_anxiety ;
+    ms:lyrics         "내 안의 폭풍이 이 거리 모두를 흔들어 놓는다" .
+
+msd:song_old_radio a ms:Song ;
+    rdfs:label "Old Radio"@en, "낡은 라디오"@ko ;
+    ms:title         "Old Radio" ;
+    ms:bpm           90 ;
+    ms:musicalKey    "G major" ;
+    ms:releasedDate  "1996-03-21"^^xsd:date ;
+    ms:durationSeconds 263 ;
+    ms:performedBy    msd:artist_echo ;
+    ms:inAlbum        msd:album_echoes ;
+    ms:hasGenre       msd:genre_ballad ;
+    ms:hasMood        msd:mood_sadness ;
+    ms:lyrics         "낡은 라디오가 들려주는 그날의 멜로디 그리움이 흐른다" .
+
+# ---- Featured_in (R07) ----
+msd:artist_echo ms:featuredIn msd:song_old_radio .
+msd:artist_nova ms:featuredIn msd:song_dawn_chaser .
+
+# ---- SimilarTo (R04) — symmetric ----
+msd:song_dawn_chaser ms:similarTo msd:song_neon_dream .
+msd:song_fading_letter ms:similarTo msd:song_old_radio .
+
+# ---- Composed_by (R08) ----
+msd:song_dawn_chaser ms:composedBy msd:artist_aurora .
+msd:song_storm_inside ms:composedBy msd:artist_nova .
+msd:song_old_radio   ms:composedBy msd:artist_echo .

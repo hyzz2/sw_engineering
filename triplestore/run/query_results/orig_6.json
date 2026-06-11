@@ -1,0 +1,9 @@
+{ "head": {
+    "vars": [ "entity" , "relation" ]
+  } ,
+  "results": {
+    "bindings": [
+      
+    ]
+  }
+}

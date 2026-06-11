@@ -1,0 +1,24 @@
+PREFIX dc:   <http://purl.org/dc/elements/1.1/>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX ms:   <http://music-search.org/ontology#>
+PREFIX msd:  <http://music-search.org/data/>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+msd:song_dawn_chaser  rdf:type  ms:Song;
+        rdfs:label          "Dawn Chaser"@en , "새벽을 좇는 자"@ko;
+        ms:bpm              120;
+        ms:composedBy       msd:artist_aurora;
+        ms:durationSeconds  215;
+        ms:hasGenre         msd:genre_kpop;
+        ms:hasMood          msd:mood_calm , msd:mood_joy;
+        ms:inAlbum          msd:album_skylight;
+        ms:lyrics           "새벽 하늘 별빛 따라 너에게 달려가";
+        ms:musicalKey       "C major";
+        ms:performedBy      msd:artist_aurora;
+        ms:releasedDate     "2021-05-08"^^xsd:date;
+        ms:similarTo        msd:song_neon_dream;
+        ms:title            "Dawn Chaser" .

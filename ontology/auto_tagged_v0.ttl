@@ -1,0 +1,2570 @@
+@prefix ms:   <http://music-search.org/ontology#> .
+@prefix msd:  <http://music-search.org/data/> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# ===========================================
+# 자동 태깅 결과 v0 (Mood + LyricsTheme)
+# 출처: B Q4 v2 (C 앙상블, 차등 임계치) + LyricsTheme keyword classifier
+# 생성일: 2026-05-09
+# ===========================================
+
+msd:auto_tag_method_v0 a ms:TaggingMethod ;
+    rdfs:label "B C-ensemble + theme-lexicon v1.0"@en ;
+    rdfs:comment "5 PLM Per-Emotion-Weighted ensemble for Mood + keyword lexicon for LyricsTheme."@en .
+
+msd:sentence_59b53bf0c4 a ms:LyricSentence ;
+    rdfs:label "혼자 힘들게 지내고 있었어"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.7385"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6c55602ca3 a ms:LyricSentence ;
+    rdfs:label "난 널 떠날 수 없단 걸"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8867"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_bc1ce95d2d a ms:LyricSentence ;
+    rdfs:label "널 잡지 못했던 내가"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8102"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3d66922df2 a ms:LyricSentence ;
+    rdfs:label "더 좋았었던 것 같아"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8260"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6d0993fdc7 a ms:LyricSentence ;
+    rdfs:label "이렇게 돼버린 우릴"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7017"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_85831b729a a ms:LyricSentence ;
+    rdfs:label "이 아픔이 난 행복해"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7455"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6ed8e53adc a ms:LyricSentence ;
+    rdfs:label "Tell me Tell me Please don’t tell"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7794"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8024feb1a6 a ms:LyricSentence ;
+    rdfs:label "So watch me bring the fire"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9538"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_63c0941e94 a ms:LyricSentence ;
+    rdfs:label "말이 안 되는 말이란 걸 왜 몰라"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7467"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0017681945 a ms:LyricSentence ;
+    rdfs:label "미친놈처럼 I keep sayin"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8922"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8e092b071a a ms:LyricSentence ;
+    rdfs:label "And I know theres no making"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7845"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_34f5e711ba a ms:LyricSentence ;
+    rdfs:label "네가 참 좋아했었던 이런 날이면"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7029"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_abbeefcfee a ms:LyricSentence ;
+    rdfs:label "난 널 떠나서 행복할 수 없어"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_freedom ;
+    ms:taggingConfidence "0.7447"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_11eb91a70c a ms:LyricSentence ;
+    rdfs:label "밤 하늘을 보며 너를 추억해"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.7403"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_46e54d3528 a ms:LyricSentence ;
+    rdfs:label "그리운 마음만"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7832"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f2af3ab7af a ms:LyricSentence ;
+    rdfs:label "날개 잃은 채로 추락했던 날"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7905"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0565e14a74 a ms:LyricSentence ;
+    rdfs:label "딱한 감정의 노예"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9356"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6bd039e4d5 a ms:LyricSentence ;
+    rdfs:label "Zoom, I hit the mic like boom"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9716"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_438dd8fdbd a ms:LyricSentence ;
+    rdfs:label "Beating louder with no way to guard it"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7241"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e6dcc767d3 a ms:LyricSentence ;
+    rdfs:label "당장 놈의 주리를 틀어"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8998"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_43e23f547a a ms:LyricSentence ;
+    rdfs:label "Yeah I got all the feels for ya"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9565"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f56ceaed80 a ms:LyricSentence ;
+    rdfs:label "모두 무너질까 봐"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9038"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9b83596636 a ms:LyricSentence ;
+    rdfs:label "But 뒤를 돌아보니 여기 우두커니 서니"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7434"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_864493df01 a ms:LyricSentence ;
+    rdfs:label "Hittin' you from every angle, there's no doubt"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8072"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4292b50005 a ms:LyricSentence ;
+    rdfs:label "나 나나나 난난 난난나 나나난나"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9749"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9c7877625f a ms:LyricSentence ;
+    rdfs:label "다 똑같은 사람이야 aint so special"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7693"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_17c21ae8c5 a ms:LyricSentence ;
+    rdfs:label "난 싫은데 왜 날 밀어내려고 하니"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7871"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_21e9b91abe a ms:LyricSentence ;
+    rdfs:label "Zoom I hit the mic like boom"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9529"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_cf5fe3295a a ms:LyricSentence ;
+    rdfs:label "억울한가 봐 나만 힘든 것 같아"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7247"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6634e0de6f a ms:LyricSentence ;
+    rdfs:label "내 손 트로피와 금빛 마이크"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.9773"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_be1818e08c a ms:LyricSentence ;
+    rdfs:label "만 원짜리 커플링 고맙다며 펑펑 울던"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7897"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3fb8ee882c a ms:LyricSentence ;
+    rdfs:label "Like an arrow in the blue sky"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9778"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_eea8f6b4e4 a ms:LyricSentence ;
+    rdfs:label "난 두려워 시간이 쌓여갈수록"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9611"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_5c5e0c083e a ms:LyricSentence ;
+    rdfs:label "그리워질 빗소리에"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9094"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c61977136f a ms:LyricSentence ;
+    rdfs:label "I do it I do it 넌 맛없는 라따뚜이"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7339"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9905aeb2e5 a ms:LyricSentence ;
+    rdfs:label "너를 만날 때 가장 난 행복해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9892"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6e9715df9a a ms:LyricSentence ;
+    rdfs:label "몹시 아프네"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7899"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_36efccb9c1 a ms:LyricSentence ;
+    rdfs:label "Hope on the street 이젠 나만의 길"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_freedom ;
+    ms:taggingConfidence "0.9708"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_fb6981df45 a ms:LyricSentence ;
+    rdfs:label "지울 수도 없는 너를"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7756"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c10520ff57 a ms:LyricSentence ;
+    rdfs:label "난데 말이야"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7213"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f8fccf726b a ms:LyricSentence ;
+    rdfs:label "우리는 너를 따라 이 긴 밤을 수놓을 거야"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9864"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_b4be2ab35f a ms:LyricSentence ;
+    rdfs:label "마냥 삼시 세끼 다 먹는 나란 새끼"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8061"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0a370b11f2 a ms:LyricSentence ;
+    rdfs:label "오 왜 그럴까 조금"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8127"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_af2d03880d a ms:LyricSentence ;
+    rdfs:label "아름답던 우리 그날"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7343"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e4d16d7f34 a ms:LyricSentence ;
+    rdfs:label "제발 혼자 두지 말아 줘 너무 아파"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.8676"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_299ecbe883 a ms:LyricSentence ;
+    rdfs:label "Ain’t no (bummer)"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7521"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_76de270570 a ms:LyricSentence ;
+    rdfs:label "한 번 더 떠오른 추억에"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.8443"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8b71b767a8 a ms:LyricSentence ;
+    rdfs:label "나처럼 아픈 시간 속에 살았기를"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7087"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_089ee2d459 a ms:LyricSentence ;
+    rdfs:label "There ain’t no one to prove"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8156"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_69272ca791 a ms:LyricSentence ;
+    rdfs:label "해야 하나 싶죠"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7273"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f5f31f58dc a ms:LyricSentence ;
+    rdfs:label "What’s my thang"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7687"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6ebc33dd23 a ms:LyricSentence ;
+    rdfs:label "So I’mma light it up"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9840"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6bdfaebf17 a ms:LyricSentence ;
+    rdfs:label "Like a criminal undercover"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7524"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c90e59f849 a ms:LyricSentence ;
+    rdfs:label "그때가 좋았어"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.7427"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9be3a5450f a ms:LyricSentence ;
+    rdfs:label "울컥 그리움이 솟는다"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7169"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1debede4da a ms:LyricSentence ;
+    rdfs:label "내 맘을 설레게 해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9945"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9134fe1296 a ms:LyricSentence ;
+    rdfs:label "손가락질 해"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7277"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c081ad5854 a ms:LyricSentence ;
+    rdfs:label "난 내 눈에 널 맞추고 싶어"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.9673"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7cd580e3cb a ms:LyricSentence ;
+    rdfs:label "언제나 사랑 받는 아이 YOU"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9908"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_facf2dd195 a ms:LyricSentence ;
+    rdfs:label "너 없는 바다는 결국"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.7267"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9a5907ae15 a ms:LyricSentence ;
+    rdfs:label "웃음에 감춰진 나의 색깔 blue & grey"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9699"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_fd170be16f a ms:LyricSentence ;
+    rdfs:label "기다리는 게 이별일 텐데"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.8698"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_b333e87f3d a ms:LyricSentence ;
+    rdfs:label "Yeah 누가 내 수저 더럽대"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8193"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ac8bd43a59 a ms:LyricSentence ;
+    rdfs:label "걷기만 해도 그리워지니까"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9008"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_62981086b5 a ms:LyricSentence ;
+    rdfs:label "좀 독해 난 Toxic"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7170"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e2c69bee1f a ms:LyricSentence ;
+    rdfs:label "왜 자꾸 나를 밀어내려 해"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8630"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ff90841294 a ms:LyricSentence ;
+    rdfs:label "자격도 없으니까"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8637"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a026a2906c a ms:LyricSentence ;
+    rdfs:label "나를 불쌍해 하는 네가 내 눈엔 더 불쌍해"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.7764"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_bf2543e80f a ms:LyricSentence ;
+    rdfs:label "다 알면서 딴청 피우지 마"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8038"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9f783d0355 a ms:LyricSentence ;
+    rdfs:label "더 소중하니까"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9604"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_be6e98ffb5 a ms:LyricSentence ;
+    rdfs:label "붙잡지 못해 아프다"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8783"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c8390c386a a ms:LyricSentence ;
+    rdfs:label "Makin’ you fall like that"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7105"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_5ac9e1c4a3 a ms:LyricSentence ;
+    rdfs:label "Yeah we’ll keep going"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9512"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_bf58d16c85 a ms:LyricSentence ;
+    rdfs:label "오늘도 의미없는"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7647"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_2ddfad9a90 a ms:LyricSentence ;
+    rdfs:label "돌아 올 거라고 믿은 내가 바보야"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7046"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6e91bba635 a ms:LyricSentence ;
+    rdfs:label "사랑의 숨통을 끊어야겠어"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7574"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_2f39c51ae2 a ms:LyricSentence ;
+    rdfs:label "Whats my thang"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7602"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d43e965302 a ms:LyricSentence ;
+    rdfs:label "그 어느 때보다 밝게 보이는 star"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9916"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_b6a689e9e4 a ms:LyricSentence ;
+    rdfs:label "못 해준 게 더 많아서 미안해"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7288"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e5d3ea2a6d a ms:LyricSentence ;
+    rdfs:label "눈물이 언젠가는"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.8589"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9a49720945 a ms:LyricSentence ;
+    rdfs:label "옆자리 허전한 너의 풍경"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7752"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9d7a35d805 a ms:LyricSentence ;
+    rdfs:label "너 하나로 나는 행복해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9909"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f77c2c691b a ms:LyricSentence ;
+    rdfs:label "왜 원하지도 않는 걸 강요해"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.7199"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f877b06b5f a ms:LyricSentence ;
+    rdfs:label "No love letters no x and os"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7714"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_41f84360d6 a ms:LyricSentence ;
+    rdfs:label "가장 독한 걸로 줘"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9203"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8f921d551c a ms:LyricSentence ;
+    rdfs:label "너와 함께 날아가 가"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9721"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d97a5cf41f a ms:LyricSentence ;
+    rdfs:label "난 혼자 남겨지는 게"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.8360"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_80b3c70972 a ms:LyricSentence ;
+    rdfs:label "난 이 순간 행복해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9926"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c59892b13b a ms:LyricSentence ;
+    rdfs:label "날카롭게 패인 이 상처가 깊어"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9151"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_79e5881492 a ms:LyricSentence ;
+    rdfs:label "색채 같은 말은 간지러워"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8066"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ee8a8b653a a ms:LyricSentence ;
+    rdfs:label "너는 내가 사랑하니까"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9567"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7e3d3bcca6 a ms:LyricSentence ;
+    rdfs:label "붕 떠 버린 것 같아"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9013"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_769d85aaf2 a ms:LyricSentence ;
+    rdfs:label "내일 무슨 일이 있어도 함께"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.9733"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_5f1e7f24fb a ms:LyricSentence ;
+    rdfs:label "어느 누구도 난 부럽지 않아"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9508"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_765708fd51 a ms:LyricSentence ;
+    rdfs:label "Errday do ma thang damn if I fail"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7270"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_73c3dd054e a ms:LyricSentence ;
+    rdfs:label "초점 없이 난 덩그러니 서있어"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7019"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7c3b613c32 a ms:LyricSentence ;
+    rdfs:label "그대와 함께 하는 매일이"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9870"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7e186c2597 a ms:LyricSentence ;
+    rdfs:label "돌이킬 수 없이 멀리 왔다는 거"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7139"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3fbc64da29 a ms:LyricSentence ;
+    rdfs:label "바래다주던 그 날 밤처럼"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8656"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_432bd63885 a ms:LyricSentence ;
+    rdfs:label "버려 겁겁겁 버려"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7286"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c7574f60a8 a ms:LyricSentence ;
+    rdfs:label "천사 같은 Hi 끝엔 악마 같은 Bye"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9188"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ca83730248 a ms:LyricSentence ;
+    rdfs:label "but don’t shop there"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8705"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0bea45d114 a ms:LyricSentence ;
+    rdfs:label "내 맘 너의 곁에 닿게 될까"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7656"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f9e4065227 a ms:LyricSentence ;
+    rdfs:label "내게 그랬던 것처럼"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7481"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_40ceee3f16 a ms:LyricSentence ;
+    rdfs:label "내겐 천국이죠"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9877"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f46e2675a4 a ms:LyricSentence ;
+    rdfs:label "신기하게 자꾸만 숨이 멎는 게"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7094"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4b1ad96abd a ms:LyricSentence ;
+    rdfs:label "절대 돌이킬 수 없게 돼버린걸"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8135"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_b55006556e a ms:LyricSentence ;
+    rdfs:label "You gon like that that that that that"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8169"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_82d47eabd0 a ms:LyricSentence ;
+    rdfs:label "너무 busy 내 온몸이 모잘라"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7009"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9a1fc7f0f4 a ms:LyricSentence ;
+    rdfs:label "갑자기 낯선 이 풍경"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7855"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1234978240 a ms:LyricSentence ;
+    rdfs:label "So Imma light it up"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9600"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ea17a84ae4 a ms:LyricSentence ;
+    rdfs:label "다시 그때로 우리"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.7739"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4f3b3cc786 a ms:LyricSentence ;
+    rdfs:label "삼켰던 내 눈물이"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.7521"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_89fb9589ed a ms:LyricSentence ;
+    rdfs:label "내가 없이 혼자 걷는 널 바라본다"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.8144"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_82a7d311cd a ms:LyricSentence ;
+    rdfs:label "오직 너를 위한 내가 될게"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9646"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e78dae21dd a ms:LyricSentence ;
+    rdfs:label "고개를 떨구던 뒷모습만"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7593"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_27b2b6aef3 a ms:LyricSentence ;
+    rdfs:label "괜찮아 질거라고 왜 거짓말을 해"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_comfort ;
+    ms:taggingConfidence "0.8378"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_586cd35cca a ms:LyricSentence ;
+    rdfs:label "후회가 돼"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9415"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8f08859c1c a ms:LyricSentence ;
+    rdfs:label "추억할 그 밤 위에 갈피를 꽂고선"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.8164"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3331ed256c a ms:LyricSentence ;
+    rdfs:label "지나간 날들에 눈물이 흘러"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.9291"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9ce6e04ee1 a ms:LyricSentence ;
+    rdfs:label "그러면 이따 밤에 잠도 잘 올 거에요"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9543"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0a16e300b6 a ms:LyricSentence ;
+    rdfs:label "이건 답이 없는 Test"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9703"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_927305c594 a ms:LyricSentence ;
+    rdfs:label "아무것도 몰랐네"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8547"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a165243c2a a ms:LyricSentence ;
+    rdfs:label "방아쇠를 cock back"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8445"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9076f97e76 a ms:LyricSentence ;
+    rdfs:label "You gon’ like that that that that that"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8431"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1c3c40a5f1 a ms:LyricSentence ;
+    rdfs:label "다 성가시죠"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7425"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7c96590026 a ms:LyricSentence ;
+    rdfs:label "우리 만남은 수학의 공식"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9857"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_af01019b04 a ms:LyricSentence ;
+    rdfs:label "사랑은 slippin’ and fallin’"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7398"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_2a193e37c5 a ms:LyricSentence ;
+    rdfs:label "Lalisa Lalisa Lalisa 하늘 위 당당해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.9892"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_dcc2572ea1 a ms:LyricSentence ;
+    rdfs:label "Day or night the skys alight"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9835"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_12c77377e1 a ms:LyricSentence ;
+    rdfs:label "되돌아가자 그때로"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.8910"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_71fad58ff6 a ms:LyricSentence ;
+    rdfs:label "이제 너를 다 지워냈지만"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.8618"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f6e59e8dc4 a ms:LyricSentence ;
+    rdfs:label "싹다 죽여 난 예의 없이"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8248"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_dcb2bc9a3e a ms:LyricSentence ;
+    rdfs:label "Im in the stars tonight"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9642"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c3aca24f0c a ms:LyricSentence ;
+    rdfs:label "Yeah 날 만든 사람 바로 너니까"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9636"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_51202f7305 a ms:LyricSentence ;
+    rdfs:label "미련 남길바엔 그리워 아픈 게 나아"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7694"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_5db09715e3 a ms:LyricSentence ;
+    rdfs:label "아마 다 잠깐 일지도 몰라"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7911"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d642f65741 a ms:LyricSentence ;
+    rdfs:label "No love letters, no x and o’s"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8252"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_2247652762 a ms:LyricSentence ;
+    rdfs:label "Cos you got me good and I wanna be ya boo"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9714"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ae820481a9 a ms:LyricSentence ;
+    rdfs:label "Cause theres no looking back"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7958"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_70f6ab1716 a ms:LyricSentence ;
+    rdfs:label "니가 준 이카루스의 날개로"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9548"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_af859328a0 a ms:LyricSentence ;
+    rdfs:label "내 눈물이 무뎌져도"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.7314"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_109079fab4 a ms:LyricSentence ;
+    rdfs:label "훅 들어갑니다"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7602"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_411ded2cfa a ms:LyricSentence ;
+    rdfs:label "kiss kiss and make up"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9618"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1451768a0d a ms:LyricSentence ;
+    rdfs:label "너는 내 별이자 나의 우주니까"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.9932"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_b6f12f0910 a ms:LyricSentence ;
+    rdfs:label "I wanna be your summer"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9611"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6a3677da5d a ms:LyricSentence ;
+    rdfs:label "but dont shop there"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8596"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_aa47f7e6eb a ms:LyricSentence ;
+    rdfs:label "알 수 없는 이 떨림과 둘이 걸어요"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9670"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_31aa855e30 a ms:LyricSentence ;
+    rdfs:label "너 없인 나 혼자 살지 못해"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.8311"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3096971ef2 a ms:LyricSentence ;
+    rdfs:label "끝까지 이기적인 내가"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7337"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6fe289dc56 a ms:LyricSentence ;
+    rdfs:label "네 전부를 함께하고 싶어"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9741"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6038b5b6fb a ms:LyricSentence ;
+    rdfs:label "Don't be a liar 까고 말해봐요"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9079"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a531e64291 a ms:LyricSentence ;
+    rdfs:label "행복해서 눈물 나던"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.8669"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c8e0572b3b a ms:LyricSentence ;
+    rdfs:label "역시 넌 받아 주지를 않네"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8045"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_b12d2dafee a ms:LyricSentence ;
+    rdfs:label "헤어지면 가슴 아플 거라 생각해"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.7714"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_56786d1b35 a ms:LyricSentence ;
+    rdfs:label "아프다 행복해 줘"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8245"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f2fe26e576 a ms:LyricSentence ;
+    rdfs:label "니가 있는 곳에 나도 함께 할게"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9795"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3ab2f75890 a ms:LyricSentence ;
+    rdfs:label "원할 땐 대놓고 뺏지"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7299"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_b3ea8684d3 a ms:LyricSentence ;
+    rdfs:label "불안한 내 눈빛 속에 널 담아"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.8247"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7d926d9742 a ms:LyricSentence ;
+    rdfs:label "다시 고쳐볼 수는 없을 지"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8042"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_da2f5085f2 a ms:LyricSentence ;
+    rdfs:label "But 너의 상처는 나의 상처"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8697"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a821a87611 a ms:LyricSentence ;
+    rdfs:label "흑백 거리 가운데 넌 뒤돌아본다"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7006"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c19b91fb5f a ms:LyricSentence ;
+    rdfs:label "여긴 나의 작업실 내 스튜디오"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9796"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e426e69119 a ms:LyricSentence ;
+    rdfs:label "아름답던 그날처럼"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8138"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7bb4b2b8c8 a ms:LyricSentence ;
+    rdfs:label "그 속에 영원히 갇혀 버린 데도"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8525"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7f5277fadc a ms:LyricSentence ;
+    rdfs:label "Shining through the city"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9777"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4871055dd9 a ms:LyricSentence ;
+    rdfs:label "Cos ah ah"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9703"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3e26e8ae91 a ms:LyricSentence ;
+    rdfs:label "like dynamite"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9573"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_81aa760287 a ms:LyricSentence ;
+    rdfs:label "밤새도록 커져 버린 그리움"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7090"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_387ec6d2fe a ms:LyricSentence ;
+    rdfs:label "새로운 우리가 될 거야"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9906"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_20c4f293f1 a ms:LyricSentence ;
+    rdfs:label "시끄런 감정은 태울래"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8938"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_56c03cc6eb a ms:LyricSentence ;
+    rdfs:label "작은 감정마저 그렇게 사라질까 봐"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8092"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_801954935d a ms:LyricSentence ;
+    rdfs:label "부서진 내 맘이 더 아파와"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9236"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e700ffe686 a ms:LyricSentence ;
+    rdfs:label "아무 말 하지 못했는데"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7768"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_cac392c29e a ms:LyricSentence ;
+    rdfs:label "오늘도 그리고 그리워하다"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.8711"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_43f15027c6 a ms:LyricSentence ;
+    rdfs:label "까맣게 그을린 밤이 찾아오고"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7485"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_62d8d1a828 a ms:LyricSentence ;
+    rdfs:label "When I buy the things I like"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9513"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_30a952ac6f a ms:LyricSentence ;
+    rdfs:label "I’m in the stars tonight"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9806"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_29929b53bf a ms:LyricSentence ;
+    rdfs:label "나 널 아프게 했던"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9159"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_af2f29e6cb a ms:LyricSentence ;
+    rdfs:label "like dynamite woah"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9686"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1810fffc21 a ms:LyricSentence ;
+    rdfs:label "갑작스런 맘에 문득"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7447"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_404c4e0051 a ms:LyricSentence ;
+    rdfs:label "만약에 내가 널 지우게"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7633"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_71c468026f a ms:LyricSentence ;
+    rdfs:label "‘Cause there’s no looking back"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7370"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_84b224c3dd a ms:LyricSentence ;
+    rdfs:label "그만 좀 해"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7630"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_269a6b4a71 a ms:LyricSentence ;
+    rdfs:label "비록 지금은 멀어졌어도"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_longing ;
+    ms:taggingConfidence "0.7689"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_54224b3e9b a ms:LyricSentence ;
+    rdfs:label "상처난 내 마음을"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9491"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e53b88b16a a ms:LyricSentence ;
+    rdfs:label "커피 한잔의 여유를 아는 품격"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9633"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_422d27c1e0 a ms:LyricSentence ;
+    rdfs:label "너란 사람은 내게 가장 특별해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.9812"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8fa76a0762 a ms:LyricSentence ;
+    rdfs:label "네 멋대로 내 사랑을 끝낼 순 없어"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7626"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d5e588f7b8 a ms:LyricSentence ;
+    rdfs:label "난 더 갈 수 없단 걸"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8079"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7900520942 a ms:LyricSentence ;
+    rdfs:label "Yeah, tell me baby what’s the deal"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7347"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c62cc19141 a ms:LyricSentence ;
+    rdfs:label "I’m not sorry"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7090"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_45b3011447 a ms:LyricSentence ;
+    rdfs:label "계속 으르렁대 썩은 동아줄을 tap"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8909"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_50aaf0f507 a ms:LyricSentence ;
+    rdfs:label "다 똑같은 사람이야 ain’t so special"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8665"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d6fa40f788 a ms:LyricSentence ;
+    rdfs:label "새까만 핑크빛 왕관 belongs to we"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.9506"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3d4dfc69de a ms:LyricSentence ;
+    rdfs:label "또 그리워 더 그리워"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9002"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_48f861d257 a ms:LyricSentence ;
+    rdfs:label "사랑했던 우리가 참 그리워"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9144"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c08fd0056c a ms:LyricSentence ;
+    rdfs:label "널 좋아하는 내 마음이 표현이 안 돼"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9734"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0a51de55c1 a ms:LyricSentence ;
+    rdfs:label "우린 그저 눈물만"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.8373"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1a60ca8cba a ms:LyricSentence ;
+    rdfs:label "널 사랑해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9691"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9ae211dfd6 a ms:LyricSentence ;
+    rdfs:label "그리워 더 그리워"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9149"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_559ddaa7d4 a ms:LyricSentence ;
+    rdfs:label "why do you push me away"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8044"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_000e4da8b2 a ms:LyricSentence ;
+    rdfs:label "Why you sad I don't know 난 몰라"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7964"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a7eda7fa84 a ms:LyricSentence ;
+    rdfs:label "Don't know what to do with"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7348"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4a7e1c4cae a ms:LyricSentence ;
+    rdfs:label "찢어질 것같이 아파할 수 없어 난"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9013"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_71f1fc51ec a ms:LyricSentence ;
+    rdfs:label "난 미움보다 걱정스런 맘에"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8391"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4c62ad3a3f a ms:LyricSentence ;
+    rdfs:label "Don’t like me"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7155"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c0d946ab21 a ms:LyricSentence ;
+    rdfs:label "Rollin up to party got the right vibe"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9672"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1fd88eb49d a ms:LyricSentence ;
+    rdfs:label "너와 함께 날아가 (가)"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9518"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_17a50e3875 a ms:LyricSentence ;
+    rdfs:label "내게 아침을 선물한 건 너야"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9745"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f1f9eb5324 a ms:LyricSentence ;
+    rdfs:label "넌 모르지만 조금은 힘들었어"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7425"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f196f976c0 a ms:LyricSentence ;
+    rdfs:label "조금 아쉬울 뿐이니까"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7461"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8ee3195e81 a ms:LyricSentence ;
+    rdfs:label "내 안에 숨쉬는 아름 다운 그대"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9851"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ace4a14cf2 a ms:LyricSentence ;
+    rdfs:label "사랑은 slippin and fallin"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7029"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a54e536082 a ms:LyricSentence ;
+    rdfs:label "Dont be a liar 까고 말해봐요"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8981"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8ec48f32bb a ms:LyricSentence ;
+    rdfs:label "내가 안쓰러워 보여"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7368"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_227fc56d2b a ms:LyricSentence ;
+    rdfs:label "I’m ill, 그래 내가 일 그 자체"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9850"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d632ad7507 a ms:LyricSentence ;
+    rdfs:label "오늘은 슬프거나"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8693"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_68cb4fd55f a ms:LyricSentence ;
+    rdfs:label "Oh 너의 눈을 나의 손으로 포개"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.9509"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0a14ffa99a a ms:LyricSentence ;
+    rdfs:label "나도 모르게"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7717"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a2d7330af4 a ms:LyricSentence ;
+    rdfs:label "그대 상처 주네요"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9511"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_179e39e93a a ms:LyricSentence ;
+    rdfs:label "So sorry 누가 You are"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7688"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a1425e5c5a a ms:LyricSentence ;
+    rdfs:label "한 번 더 떠오른 기억에"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.8489"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_67136f17c2 a ms:LyricSentence ;
+    rdfs:label "무력해져 가는 내가 싫어"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7533"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_cf56ec653d a ms:LyricSentence ;
+    rdfs:label "그저 내 곁에만 있어줘"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8427"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d9f3e6336a a ms:LyricSentence ;
+    rdfs:label "아직은 잘 모르겠지"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7228"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_fa4f8963bc a ms:LyricSentence ;
+    rdfs:label "너보다 다섯 살 밖에 안 먹었는데"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7527"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_363c2e86d4 a ms:LyricSentence ;
+    rdfs:label "이 아픔 없인 난 아무 의미가 없어"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9465"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9489071736 a ms:LyricSentence ;
+    rdfs:label "이제 끝이라는 걸 알지만"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7776"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e09ddf4364 a ms:LyricSentence ;
+    rdfs:label "눈물 머금고"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.7943"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_b2ff447717 a ms:LyricSentence ;
+    rdfs:label "이제 그 손 내가 잡아도 될까"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7522"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0e5c91c86b a ms:LyricSentence ;
+    rdfs:label "불안한 지금이라도"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7720"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0a56f23b97 a ms:LyricSentence ;
+    rdfs:label "Dynnnnnanana life is dynamite"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9937"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3e5cf94631 a ms:LyricSentence ;
+    rdfs:label "떠나야만 했어"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_freedom ;
+    ms:taggingConfidence "0.7378"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_aee5250496 a ms:LyricSentence ;
+    rdfs:label "나를 꿰뚫어 무너뜨려"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7023"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c570822cc7 a ms:LyricSentence ;
+    rdfs:label "믿어요 Marry Me"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9716"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_44433fb13e a ms:LyricSentence ;
+    rdfs:label "슬픈 기억 속으로 보내"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.7425"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d025ed69ae a ms:LyricSentence ;
+    rdfs:label "Yeah we were born to be alone"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7021"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_400abfef6f a ms:LyricSentence ;
+    rdfs:label "되돌려 놓을 수 없는 그 얘기"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7006"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_13718ebb21 a ms:LyricSentence ;
+    rdfs:label "새하얀 빛으로 그댈 비춰 줄게요"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.9730"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7b9bb49225 a ms:LyricSentence ;
+    rdfs:label "널 가둔 채 살아"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7995"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f3ad57ff1e a ms:LyricSentence ;
+    rdfs:label "니 곁에 있음에 감사해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9840"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_b528f804fb a ms:LyricSentence ;
+    rdfs:label "어제보다 더 내일 더 널 사랑해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9780"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_31785ec143 a ms:LyricSentence ;
+    rdfs:label "And I know there's no making"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7966"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_45d97d5f12 a ms:LyricSentence ;
+    rdfs:label "이기적이고 불안한 내가"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9342"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c2085449a6 a ms:LyricSentence ;
+    rdfs:label "I got the medicine"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9555"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9e0b28d533 a ms:LyricSentence ;
+    rdfs:label "운전대를 못 잡던 어릴 때가"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.8448"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a985bdeb10 a ms:LyricSentence ;
+    rdfs:label "어느 장단에 맞춰야 될지"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7703"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a289c2547f a ms:LyricSentence ;
+    rdfs:label "그날의 그때처럼 말없이"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.8738"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_5f09b4e032 a ms:LyricSentence ;
+    rdfs:label "멀어지는 바람처럼"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_longing ;
+    ms:taggingConfidence "0.7551"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_abdd1c7e68 a ms:LyricSentence ;
+    rdfs:label "날 지워 너의 인형이 되려 해"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.7296"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_510f618264 a ms:LyricSentence ;
+    rdfs:label "얼마나 그리고 그리워해야"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.8272"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6f504d8eea a ms:LyricSentence ;
+    rdfs:label "애초부터 내 심장은 널 향해 뛰니까"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9516"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8b00ceb8e1 a ms:LyricSentence ;
+    rdfs:label "찬란했던 우리 그날처럼"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8734"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_548ec8d68b a ms:LyricSentence ;
+    rdfs:label "How you like that that that that that"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8655"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c9abb16724 a ms:LyricSentence ;
+    rdfs:label "참 많은 시간이 흘러가고"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8939"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_12a0e534f8 a ms:LyricSentence ;
+    rdfs:label "너는 내 꿈의 출처"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.9544"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9e0adaf839 a ms:LyricSentence ;
+    rdfs:label "이 순간이 영원하길 난 정말 행복해"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_freedom ;
+    ms:taggingConfidence "0.9932"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_90f8e58995 a ms:LyricSentence ;
+    rdfs:label "What’s my thang tell me now"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8281"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d0375a25be a ms:LyricSentence ;
+    rdfs:label "못 배기겠어"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7590"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4fcd126fad a ms:LyricSentence ;
+    rdfs:label "모든 순간들이 영원이 돼"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9774"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_74dcbc1891 a ms:LyricSentence ;
+    rdfs:label "아무런 말도 넌 하지마"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8579"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0ee381276f a ms:LyricSentence ;
+    rdfs:label "뜻밖의 표정 하나에 넌 당황하겠지"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8712"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ec00e50249 a ms:LyricSentence ;
+    rdfs:label "애써 참았던 눈물이 흘러"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.9034"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9d4f82e58d a ms:LyricSentence ;
+    rdfs:label "보란 듯이 널 끌어 안고 싶어"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7010"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1eb25789e5 a ms:LyricSentence ;
+    rdfs:label "너무 빨러 너는 삐끗"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7339"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d2ca2a2377 a ms:LyricSentence ;
+    rdfs:label "and set the night alight"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9785"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_091a91c4e0 a ms:LyricSentence ;
+    rdfs:label "많이 좋아해요"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9795"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_073c96633c a ms:LyricSentence ;
+    rdfs:label "미친놈처럼 I keep sayin’"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7321"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d9e93a5455 a ms:LyricSentence ;
+    rdfs:label "한 눈 팔지 마 너야말로"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.7568"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_6f9e3f920a a ms:LyricSentence ;
+    rdfs:label "다시 살아가야만 해"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7250"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7619731aa9 a ms:LyricSentence ;
+    rdfs:label "그댈 추억하기보단 기다리는 게"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_longing ;
+    ms:taggingConfidence "0.7484"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_68c9cd46e2 a ms:LyricSentence ;
+    rdfs:label "어두운 나날 속에 갇혀 있던 날"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7136"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_306674b747 a ms:LyricSentence ;
+    rdfs:label "이제 너라는 지도를 활짝 펼칠게"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9931"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_96d0c57d4c a ms:LyricSentence ;
+    rdfs:label "알랑가몰라 난리난리 났어"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7396"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d5f7288494 a ms:LyricSentence ;
+    rdfs:label "계속 함께 있을 줄 알았나 봐"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7075"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c2b10d31a5 a ms:LyricSentence ;
+    rdfs:label "물리적인 건 직업이 주는 stun!"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7002"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f1280bc708 a ms:LyricSentence ;
+    rdfs:label "Hittin' you from every angle there's no doubt"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8173"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4dd07d396a a ms:LyricSentence ;
+    rdfs:label "핸드폰은 내려놔 고개 돌릴 생각도 마"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7726"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9ca6eed33d a ms:LyricSentence ;
+    rdfs:label "난 너에게만 이제 약속할게"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9597"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_cb6f529e47 a ms:LyricSentence ;
+    rdfs:label "버럭해 잘 못 익은 것들"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7522"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_83b677f53e a ms:LyricSentence ;
+    rdfs:label "아무도 없는 방"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7175"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9541ae9a21 a ms:LyricSentence ;
+    rdfs:label "이 아픔을 기다린 것처럼"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7651"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_de29a2d852 a ms:LyricSentence ;
+    rdfs:label "얼어 죽을 사랑해"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7475"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d99ff75fba a ms:LyricSentence ;
+    rdfs:label "큰 비전 그려가는 Plan"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.9684"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c29d2d6d1c a ms:LyricSentence ;
+    rdfs:label "Electricity tonight bebe"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9784"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_78c84d939d a ms:LyricSentence ;
+    rdfs:label "세상이 어두워지고"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8476"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_85a718894b a ms:LyricSentence ;
+    rdfs:label "Party's over, it ain't over"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7754"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d87af70d40 a ms:LyricSentence ;
+    rdfs:label "당장 놈의 목을 쳐"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9364"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_390bdde980 a ms:LyricSentence ;
+    rdfs:label "괜히 추억에 잠겨"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.7131"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e26f7c5c05 a ms:LyricSentence ;
+    rdfs:label "창문 없는 방에 우릴 가둔 love"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8047"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_49acbca87e a ms:LyricSentence ;
+    rdfs:label "끝이라는 게 난 너무나 두려워서"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.8393"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9285cec2ea a ms:LyricSentence ;
+    rdfs:label "부자 곁엔 아무도 없는"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7133"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_76b658e43a a ms:LyricSentence ;
+    rdfs:label "Whats my thang tell me now"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7133"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_77ee3dc28d a ms:LyricSentence ;
+    rdfs:label "We are the lovesick girls"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8155"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0d333fe31b a ms:LyricSentence ;
+    rdfs:label "늘 하던 시작과 끝 ‘안녕’이란 말로"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.7191"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_694c266058 a ms:LyricSentence ;
+    rdfs:label "그 슬픈 페이지"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7280"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_5e56aeb6da a ms:LyricSentence ;
+    rdfs:label "이렇게 네가 그리워"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7607"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d92b1cdb75 a ms:LyricSentence ;
+    rdfs:label "여기 내 손을 잡아"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9635"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c8424fb46f a ms:LyricSentence ;
+    rdfs:label "평생의 동반자로 함께"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9831"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c7b33c41f9 a ms:LyricSentence ;
+    rdfs:label "소리 없는 소릴 질러"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9362"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_5d787ef050 a ms:LyricSentence ;
+    rdfs:label "널 사랑하지 않아"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.7943"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7883073e6c a ms:LyricSentence ;
+    rdfs:label "면상에다 침을 칵 뱉어"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8486"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_037204abe0 a ms:LyricSentence ;
+    rdfs:label "이미 떠나버린 니 맘"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_freedom ;
+    ms:taggingConfidence "0.8533"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_54d1359f5a a ms:LyricSentence ;
+    rdfs:label "눈 감아도 잊지 못할 추억의 널 묻고"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.8243"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_0d087be96d a ms:LyricSentence ;
+    rdfs:label "죽어도 못 보내 정말로 못 보내"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7031"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_68cac009ae a ms:LyricSentence ;
+    rdfs:label "노란색 빛을 내는 저기 저 신호등이"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.7520"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f16bdf66ef a ms:LyricSentence ;
+    rdfs:label "신사이길 거부하는 신사"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_freedom ;
+    ms:taggingConfidence "0.8079"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c36db4d486 a ms:LyricSentence ;
+    rdfs:label "더 내놔봐 give me some more"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8579"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_40d9bf071f a ms:LyricSentence ;
+    rdfs:label "어차피 떠나면 상처투성인 채로"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_freedom ;
+    ms:taggingConfidence "0.7733"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_29a2a0bc82 a ms:LyricSentence ;
+    rdfs:label "말도 안돼"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9486"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_51cbc61001 a ms:LyricSentence ;
+    rdfs:label "왜 나만 다른 시공간 속인 걸까"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8643"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_cefb3fa573 a ms:LyricSentence ;
+    rdfs:label "뭘 어쩌고 저쩌고 떠들어대셔"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7542"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8dd9f0d7c3 a ms:LyricSentence ;
+    rdfs:label "이 도시 위로 춤춘다"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_comfort ;
+    ms:taggingConfidence "0.9619"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4466eac350 a ms:LyricSentence ;
+    rdfs:label "우리의 시간을 되돌려줘"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7070"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7435caf759 a ms:LyricSentence ;
+    rdfs:label "뱉어댄 차가운 말들"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7724"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_893ecf2a59 a ms:LyricSentence ;
+    rdfs:label "그런데 이게 뭐랄까 난 난 술 한잔하면서"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9125"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f66c97d1e5 a ms:LyricSentence ;
+    rdfs:label "Tic tok 선비새끼들"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.9053"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8f20d2dcf9 a ms:LyricSentence ;
+    rdfs:label "나는 전혀 신경 쓰지 않네"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8757"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ca37caec8a a ms:LyricSentence ;
+    rdfs:label "이제 우리 같은 시간 속을 남처럼"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7015"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8b299de2ce a ms:LyricSentence ;
+    rdfs:label "보란 듯이 무너졌어"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9594"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_e5bda68ca5 a ms:LyricSentence ;
+    rdfs:label "어둠이 오면 빛이 돼줄게"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.9727"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_04ecbb09ab a ms:LyricSentence ;
+    rdfs:label "Hittin you from every angle theres no doubt"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7305"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c64a1e27ce a ms:LyricSentence ;
+    rdfs:label "흩날리는 벚꽃 잎이 많군요 좋아요"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9716"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_82aaac1a05 a ms:LyricSentence ;
+    rdfs:label "매번 미칠듯한 High 뒤엔 뱉어야"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7243"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_bfcb34154c a ms:LyricSentence ;
+    rdfs:label "답답해 미치겠어"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8892"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9a773819e9 a ms:LyricSentence ;
+    rdfs:label "Hater들은 벌써 학을 떼"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7491"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_721c234491 a ms:LyricSentence ;
+    rdfs:label "그녀를 볼 때마다 소스라치게 놀라"@ko ;
+    ms:hasMood msd:mood_embarrassment ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7713"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_26cd9811dd a ms:LyricSentence ;
+    rdfs:label "그 때로 돌아가고 싶은데"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8289"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_673b8f3f13 a ms:LyricSentence ;
+    rdfs:label "그렇게 웃고 울었던 기억들이"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.8317"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_5e2b656b07 a ms:LyricSentence ;
+    rdfs:label "난 너뿐이야"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9810"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8588241d31 a ms:LyricSentence ;
+    rdfs:label "적막 짙은 도로 위에 걸음을 포갠다"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7962"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7199413fc3 a ms:LyricSentence ;
+    rdfs:label "눈부시게 빛나던 추억 속에"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.9197"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f017745ac9 a ms:LyricSentence ;
+    rdfs:label "Day or night the sky’s alight"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9776"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4b0e6334f1 a ms:LyricSentence ;
+    rdfs:label "혼자 바라고 바라만 보다"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.7024"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3589fd9c0d a ms:LyricSentence ;
+    rdfs:label "슬픔은 간이역의 코스모스로 피고"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8017"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c72efcc806 a ms:LyricSentence ;
+    rdfs:label "밤의 달빛이 어울려요"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_dream ;
+    ms:taggingConfidence "0.9855"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a12e7518e0 a ms:LyricSentence ;
+    rdfs:label "with a little funk and soul"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9648"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_19a270c5e4 a ms:LyricSentence ;
+    rdfs:label "지난날에 그때가 참 좋았어"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.8520"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_cd6df7b778 a ms:LyricSentence ;
+    rdfs:label "넌 부족하다는 그 말"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7220"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_cc45c8b538 a ms:LyricSentence ;
+    rdfs:label "모두 결국 떠나가고"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_freedom ;
+    ms:taggingConfidence "0.7993"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1b9b036c56 a ms:LyricSentence ;
+    rdfs:label "느린지도 모르겠어"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7819"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_c6559b7490 a ms:LyricSentence ;
+    rdfs:label "I’m into that I’m good to go"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9683"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_9b0d2635f2 a ms:LyricSentence ;
+    rdfs:label "실컷 비웃어라 꼴좋으니까"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_nature ;
+    ms:taggingConfidence "0.7745"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_302fa7110b a ms:LyricSentence ;
+    rdfs:label "Rollin' up to party got the right vibe"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9577"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d9b22131c0 a ms:LyricSentence ;
+    rdfs:label "주마등이 길을 비춘 먼 곳을 본다"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_freedom ;
+    ms:taggingConfidence "0.8260"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_1c026457c8 a ms:LyricSentence ;
+    rdfs:label "넌 불 보듯이 뻔해"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7584"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_4952bbe3a0 a ms:LyricSentence ;
+    rdfs:label "오래되었어 그때 너의 웃음"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:taggingConfidence "0.7292"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7ac4146874 a ms:LyricSentence ;
+    rdfs:label "중간에 금방 에러가 날것인지"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8352"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_38c2f59bf3 a ms:LyricSentence ;
+    rdfs:label "혹 배가 아프다면 고소해"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7975"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8dfb6ffb9b a ms:LyricSentence ;
+    rdfs:label "Light it up like dynamite"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9682"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8a25602d40 a ms:LyricSentence ;
+    rdfs:label "내가 빠른지도"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8822"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f2a3bb608a a ms:LyricSentence ;
+    rdfs:label "이럴 거면 바래다주었던 그날 밤"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7987"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_d8861ea493 a ms:LyricSentence ;
+    rdfs:label "Don’t need no Usher"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7980"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_a5acf8dab3 a ms:LyricSentence ;
+    rdfs:label "니 현실을 봐라 쌔 쌤통"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9018"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3358463c69 a ms:LyricSentence ;
+    rdfs:label "더 두려울 텐데"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8690"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_8edd453d36 a ms:LyricSentence ;
+    rdfs:label "Let’s go"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9544"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_5b86c98281 a ms:LyricSentence ;
+    rdfs:label "Im ill 그래 내가 일 그 자체"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9750"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_3510a9a1a0 a ms:LyricSentence ;
+    rdfs:label "늘 그리워 그리워"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_love ;
+    ms:taggingConfidence "0.9207"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_851549c011 a ms:LyricSentence ;
+    rdfs:label "이 아픔없인 난 아무 의미가 없어"@ko ;
+    ms:hasMood msd:mood_hurt ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9533"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_ab9918d255 a ms:LyricSentence ;
+    rdfs:label "Ain’t no other"@ko ;
+    ms:hasMood msd:mood_anger ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.8465"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_02b2aa2118 a ms:LyricSentence ;
+    rdfs:label "혼자가 아니야 우린 함께니까"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_breakup ;
+    ms:taggingConfidence "0.9908"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_62836e2f59 a ms:LyricSentence ;
+    rdfs:label "Yeah, I got all the feels for ya"@ko ;
+    ms:hasMood msd:mood_joy ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.9620"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_7a224f8197 a ms:LyricSentence ;
+    rdfs:label "내 곁에만 있어줘"@ko ;
+    ms:hasMood msd:mood_anxiety ;
+    ms:hasLyricsTheme msd:theme_daily ;
+    ms:taggingConfidence "0.7389"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .
+
+msd:sentence_f37c0d6ef6 a ms:LyricSentence ;
+    rdfs:label "뜨거웠던 여름 지나"@ko ;
+    ms:hasMood msd:mood_sadness ;
+    ms:hasLyricsTheme msd:theme_season ;
+    ms:taggingConfidence "0.9079"^^xsd:float ;
+    ms:taggedBy msd:auto_tag_method_v0 .

@@ -1,0 +1,9 @@
+{ "head": {
+    "vars": [ "song" , "title" , "year" ]
+  } ,
+  "results": {
+    "bindings": [
+      
+    ]
+  }
+}

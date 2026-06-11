@@ -1,0 +1,256 @@
+{
+  "version": "1.1.0",
+  "created": "2026-05-09",
+  "purpose": "Mood 매핑 옵션 (e) — 감정(Mood)과 분리된 가사 주제(LyricsTheme) 키워드 사전. 자동 태깅 분류기에서 사용.",
+  "scoring_rule": "각 테마별 키워드가 가사에 1회 등장 시 +1점. 가장 높은 점수의 테마를 선택. 동점 시 priority_order 따름.",
+  "themes": {
+    "love": {
+      "uri": "msd:theme_love",
+      "label_ko": "사랑",
+      "label_en": "Love",
+      "keywords": [
+        "그대",
+        "그리워",
+        "내가널",
+        "내사람",
+        "너무",
+        "널사랑",
+        "두근",
+        "떨려",
+        "보고싶",
+        "사랑",
+        "설레",
+        "심장",
+        "안아",
+        "좋아",
+        "키스"
+      ]
+    },
+    "breakup": {
+      "uri": "msd:theme_breakup",
+      "label_ko": "이별",
+      "label_en": "Breakup",
+      "keywords": [
+        "이별",
+        "헤어",
+        "안녕",
+        "지나간",
+        "마지막",
+        "잊어",
+        "지워",
+        "혼자",
+        "외로",
+        "버림",
+        "떠나간",
+        "끝났",
+        "이제는",
+        "그대안녕"
+      ]
+    },
+    "hope_dream": {
+      "uri": "msd:theme_dream",
+      "label_ko": "꿈/희망",
+      "label_en": "Dream/Hope",
+      "keywords": [
+        "꿈",
+        "희망",
+        "미래",
+        "내일",
+        "빛",
+        "별",
+        "달려",
+        "도전",
+        "포기하지마",
+        "할수있어",
+        "이겨내",
+        "새벽",
+        "여명"
+      ]
+    },
+    "nature": {
+      "uri": "msd:theme_nature",
+      "label_ko": "자연",
+      "label_en": "Nature",
+      "keywords": [
+        "바람",
+        "구름",
+        "하늘",
+        "바다",
+        "강",
+        "산",
+        "꽃",
+        "비",
+        "눈",
+        "별빛",
+        "달빛",
+        "자연",
+        "햇살",
+        "노을"
+      ]
+    },
+    "season": {
+      "uri": "msd:theme_season",
+      "label_ko": "계절",
+      "label_en": "Season",
+      "keywords": [
+        "봄",
+        "여름",
+        "가을",
+        "겨울",
+        "벚꽃",
+        "단풍",
+        "낙엽",
+        "함박눈",
+        "장마",
+        "무더위",
+        "추위"
+      ]
+    },
+    "daily_life": {
+      "uri": "msd:theme_daily",
+      "label_ko": "일상",
+      "label_en": "Daily Life",
+      "keywords": [
+        "출근",
+        "퇴근",
+        "카페",
+        "밥",
+        "친구",
+        "주말",
+        "월요일",
+        "일요일",
+        "지하철",
+        "버스",
+        "회사",
+        "학교",
+        "집",
+        "동네"
+      ]
+    },
+    "nostalgia": {
+      "uri": "msd:theme_nostalgia",
+      "label_ko": "추억/그리움",
+      "label_en": "Nostalgia",
+      "keywords": [
+        "추억",
+        "옛",
+        "그때",
+        "첫",
+        "어릴",
+        "어렸",
+        "시절",
+        "기억",
+        "회상",
+        "옛날",
+        "예전",
+        "과거",
+        "그리워"
+      ]
+    },
+    "freedom": {
+      "uri": "msd:theme_freedom",
+      "label_ko": "자유/여행",
+      "label_en": "Freedom/Travel",
+      "keywords": [
+        "자유",
+        "떠나",
+        "여행",
+        "비행",
+        "발걸음",
+        "길",
+        "도망",
+        "벗어나",
+        "탈출",
+        "광야"
+      ]
+    },
+    "comfort": {
+      "uri": "msd:theme_comfort",
+      "label_ko": "위로/응원",
+      "label_en": "Comfort/Encouragement",
+      "keywords": [
+        "괜찮아",
+        "위로",
+        "응원",
+        "힘내",
+        "고생",
+        "수고",
+        "토닥",
+        "안심",
+        "걱정마",
+        "다잘될거"
+      ]
+    },
+    "resistance": {
+      "uri": "msd:theme_resistance",
+      "label_ko": "저항/사회비판",
+      "label_en": "Resistance",
+      "keywords": [
+        "저항",
+        "외쳐",
+        "분노",
+        "거짓",
+        "진실",
+        "권력",
+        "투쟁",
+        "싸워",
+        "맞서"
+      ]
+    },
+    "youth_party": {
+      "uri": "msd:theme_youth",
+      "label_ko": "청춘/파티",
+      "label_en": "Youth/Party",
+      "keywords": [
+        "청춘",
+        "젊음",
+        "파티",
+        "클럽",
+        "춤춰",
+        "신나",
+        "흥",
+        "리듬",
+        "비트",
+        "오늘밤"
+      ]
+    },
+    "longing": {
+      "uri": "msd:theme_longing",
+      "label_ko": "그리움/기다림",
+      "label_en": "Longing/Waiting",
+      "keywords": [
+        "기다리",
+        "그리워",
+        "보고싶",
+        "사라지",
+        "지나가",
+        "이루어",
+        "멀어",
+        "떠난",
+        "기다림",
+        "기다려"
+      ]
+    }
+  },
+  "priority_order": [
+    "breakup",
+    "love",
+    "longing",
+    "nostalgia",
+    "comfort",
+    "hope_dream",
+    "resistance",
+    "youth_party",
+    "freedom",
+    "season",
+    "nature",
+    "daily_life"
+  ],
+  "minimum_score": 1,
+  "fallback_theme": "msd:theme_daily",
+  "notes": [
+    "사용자 결정: Mood 매핑 옵션 (e) — Mood(감정 7→6 라벨)과 LyricsTheme(주제 11종)를 직교 차원으로 운영",
+    "Mood는 B의 분류기로 자동 태깅, LyricsTheme은 본 키워드 사전으로 룰베이스 분류",
+    "추후 BERTopic / LDA로 자동 발견 테마 추가 가능 (v2.0)"
+  ]
+}

@@ -1,0 +1,12 @@
+{ "head": {
+    "vars": [ "title" , "date" ]
+  } ,
+  "results": {
+    "bindings": [
+      { 
+        "title": { "type": "literal" , "value": "Storm Inside" } ,
+        "date": { "type": "literal" , "datatype": "http://www.w3.org/2001/XMLSchema#date" , "value": "2018-09-12" }
+      }
+    ]
+  }
+}

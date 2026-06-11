@@ -1,0 +1,205 @@
+# =========================================================
+# Moodia SPARQL 1.1 샘플 쿼리 모음
+# 참고: KG_노래검색_택소노미.pdf §6 SPARQL 쿼리 예시
+# 담당: A_kg-agent | 날짜: 2026-05-08
+# =========================================================
+
+PREFIX ms:   <http://music-search.org/ontology#>
+PREFIX msd:  <http://music-search.org/data/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+
+# ---------------------------------------------------------
+# Q1. 단일 탐색 (1-hop): 특정 아티스트의 모든 곡
+#     택소노미 G01 — 단일 탐색 (Must, 1단계)
+# ---------------------------------------------------------
+# 사용 예: "BTS의 모든 곡을 보여줘"
+# 파라미터: artist_id (예: msd:artist_bts)
+
+SELECT ?song ?title ?rank ?year ?month
+WHERE {
+    ?song a ms:Song ;
+          ms:performedBy msd:artist_bts ;
+          ms:title ?title .
+    OPTIONAL { ?song ms:rank  ?rank  . }
+    OPTIONAL { ?song ms:year  ?year  . }
+    OPTIONAL { ?song ms:month ?month . }
+}
+ORDER BY DESC(?year) DESC(?month) ?rank
+LIMIT 100
+
+
+# ---------------------------------------------------------
+# Q2. 다중 탐색 (2-hop): X에게 영향을 준 아티스트의 곡
+#     택소노미 G02 — 다중 탐색 N-hop (Should, 2단계)
+# ---------------------------------------------------------
+# 사용 예: "방탄소년단에게 영향을 준 아티스트들의 슬픈 곡 찾아줘"
+# 파라미터: target_artist (예: msd:artist_bts)
+
+SELECT ?song ?title ?influencer ?influencerName
+WHERE {
+    # 1-hop: BTS에게 영향을 준 아티스트
+    msd:artist_bts ms:influencedBy ?influencer .
+    ?influencer ms:name ?influencerName .
+
+    # 2-hop: 그 아티스트의 곡
+    ?song a ms:Song ;
+          ms:performedBy ?influencer ;
+          ms:title ?title .
+
+    # 선택: 슬픈 분위기 필터
+    OPTIONAL {
+        ?song ms:hasMood msd:mood_sad .
+    }
+}
+ORDER BY ?influencerName ?title
+LIMIT 200
+
+
+# ---------------------------------------------------------
+# Q3. 필터 탐색: 90년대 록 장르 슬픈 곡
+#     택소노미 §6 "필터: 90년대 록 장르의 슬픈 곡" 직접 구현
+# ---------------------------------------------------------
+# 사용 예: "90년대 록 장르 슬픈 노래 추천해줘"
+
+SELECT ?song ?title ?year
+WHERE {
+    ?song a ms:Song ;
+          ms:title ?title ;
+          ms:hasGenre msd:genre_rock ;
+          ms:hasMood msd:mood_sad ;
+          ms:year ?year .
+    FILTER ( ?year >= 1990 && ?year < 2000 )
+}
+ORDER BY ?year ?title
+LIMIT 50
+
+
+# ---------------------------------------------------------
+# Q4. 자동완성용 prefix 매칭 (제목/아티스트명 전방 일치)
+#     택소노미 S01 키워드 검색 + 자동완성 지원
+# ---------------------------------------------------------
+# 사용 예: 사용자가 "봄" 입력 시 제목 후보 반환
+# 파라미터: prefix_str (예: "봄")
+
+SELECT DISTINCT ?label ?type ?uri
+WHERE {
+    {
+        # 곡 제목 자동완성
+        ?uri a ms:Song ;
+             ms:title ?label .
+        BIND("song" AS ?type)
+    }
+    UNION
+    {
+        # 아티스트명 자동완성
+        ?uri a ms:Artist ;
+             ms:name ?label .
+        BIND("artist" AS ?type)
+    }
+    UNION
+    {
+        # 앨범명 자동완성
+        ?uri a ms:Album ;
+             ms:name ?label .
+        BIND("album" AS ?type)
+    }
+    FILTER ( STRSTARTS(LCASE(?label), LCASE("봄")) )
+}
+ORDER BY ?type ?label
+LIMIT 20
+
+
+# ---------------------------------------------------------
+# Q5. 복합 필터: 연도 + 장르 + 아티스트 조합 검색
+#     택소노미 S03 필터/패싯 검색 (Must, 1단계)
+# ---------------------------------------------------------
+# 사용 예: "2020년 케이팝 아이유 노래"
+# 파라미터: year=2020, genre=kpop, artist_keyword="아이유"
+
+SELECT ?song ?title ?rank ?likeCount
+WHERE {
+    ?song a ms:Song ;
+          ms:title ?title ;
+          ms:year 2020 ;
+          ms:hasGenre msd:genre_kpop ;
+          ms:performedBy ?artist .
+    ?artist ms:name ?artistName .
+    FILTER ( CONTAINS(?artistName, "아이유") )
+    OPTIONAL { ?song ms:rank      ?rank      . }
+    OPTIONAL { ?song ms:likeCount ?likeCount . }
+}
+ORDER BY ?rank
+LIMIT 50
+
+
+# ---------------------------------------------------------
+# Q6. 관계 기반 N-hop 탐색: 곡-아티스트-앨범-작곡가 연결
+#     택소노미 G02 그래프 탐색 (explore nodeId depth)
+# ---------------------------------------------------------
+# 사용 예: 특정 곡 노드를 선택하면 연결된 모든 엔티티를 반환
+# 파라미터: song_uri (예: msd:song_a1b2c3d4)
+
+SELECT ?entity ?label ?relation
+WHERE {
+    {
+        msd:song_a1b2c3d4 ms:performedBy ?entity .
+        ?entity ms:name ?label .
+        BIND("performedBy" AS ?relation)
+    }
+    UNION
+    {
+        msd:song_a1b2c3d4 ms:inAlbum ?entity .
+        ?entity ms:name ?label .
+        BIND("inAlbum" AS ?relation)
+    }
+    UNION
+    {
+        msd:song_a1b2c3d4 ms:hasGenre ?entity .
+        ?entity skos:prefLabel ?label .
+        FILTER ( LANG(?label) = "ko" )
+        BIND("hasGenre" AS ?relation)
+    }
+    UNION
+    {
+        msd:song_a1b2c3d4 ms:hasMood ?entity .
+        ?entity rdfs:label ?label .
+        FILTER ( LANG(?label) = "ko" )
+        BIND("hasMood" AS ?relation)
+    }
+    UNION
+    {
+        msd:song_a1b2c3d4 ms:composedBy ?entity .
+        ?entity ms:name ?label .
+        BIND("composedBy" AS ?relation)
+    }
+}
+ORDER BY ?relation ?label
+
+
+# ---------------------------------------------------------
+# Q7. OST 곡 목록 조회
+# ---------------------------------------------------------
+# 사용 예: "드라마 OST 노래 목록 보여줘"
+
+SELECT ?song ?title ?artist ?artistName
+WHERE {
+    ?song a ms:Song ;
+          ms:title ?title ;
+          ms:isOST true ;
+          ms:performedBy ?artist .
+    ?artist ms:name ?artistName .
+}
+ORDER BY ?artistName ?title
+LIMIT 100
+
+
+# ---------------------------------------------------------
+# Q8. SPARQL DESCRIBE — 단일 곡 상세 정보 (그래프 전체)
+# ---------------------------------------------------------
+# D 백엔드의 "곡 상세 정보 조회" API에서 사용
+
+DESCRIBE msd:song_a1b2c3d4

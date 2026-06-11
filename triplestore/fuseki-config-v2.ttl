@@ -1,0 +1,98 @@
+@prefix fuseki:  <http://jena.apache.org/fuseki#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ja:      <http://jena.hpl.hp.com/2005/11/Assembler#> .
+
+# =========================================================
+# Moodia Apache Jena Fuseki 설정 파일 v2
+# 버전: 2.0.0 | 날짜: 2026-05-09
+#
+# v1 → v2 변경사항 (H01 수정):
+#   - fuseki:no-op 비표준 endpoint 제거
+#   - 헬스체크: /moodia/ping → /$/ping (Fuseki 내장 ping)
+#   - tdb2: prefix 제거 (운영 TDB2 블록 주석 처리에 의해 미사용이었음)
+#
+# 사용법:
+#   개발(in-memory):
+#     fuseki-server --config=fuseki-config-v2.ttl
+#   운영(TDB2 영구 저장):
+#     FUSEKI_DATASET_TYPE=tdb2 fuseki-server --config=fuseki-config-v2.ttl
+#
+# 헬스체크 URL: http://localhost:3030/$/ping
+#
+# 환경변수:
+#   FUSEKI_PORT         — 포트 (기본 3030)
+#   FUSEKI_JVM_ARGS     — JVM 힙 설정 (예: -Xmx4g)
+#   FUSEKI_BASE         — 데이터 저장 디렉토리 (기본 ./fuseki-data)
+# =========================================================
+
+# ---------------------------------------------------------
+# Fuseki 서버 선언
+# ---------------------------------------------------------
+<#server>
+    a fuseki:Server ;
+    rdfs:label "Moodia Fuseki Server v2" ;
+
+    # 등록된 서비스 목록
+    fuseki:services (
+        <#moodia_service>
+    ) .
+
+# ---------------------------------------------------------
+# /moodia 서비스 — 개발용 in-memory 데이터셋
+# ---------------------------------------------------------
+<#moodia_service>
+    a fuseki:Service ;
+    rdfs:label "Moodia Knowledge Graph Service v2" ;
+
+    # 서비스 마운트 경로 (엔드포인트 베이스)
+    fuseki:name "moodia" ;
+
+    # 연결된 데이터셋
+    fuseki:dataset <#moodia_dataset> ;
+
+    # SPARQL 1.1 Query endpoint
+    fuseki:endpoint [
+        fuseki:operation fuseki:query ;
+        fuseki:name "query" ;           # → /moodia/query
+    ] ;
+
+    # SPARQL 1.1 Update endpoint
+    fuseki:endpoint [
+        fuseki:operation fuseki:update ;
+        fuseki:name "update" ;          # → /moodia/update
+    ] ;
+
+    # Graph Store Protocol (읽기)
+    fuseki:endpoint [
+        fuseki:operation fuseki:gsp-r ;
+        fuseki:name "get" ;             # → /moodia/get
+    ] ;
+
+    # Graph Store Protocol (읽기/쓰기)
+    fuseki:endpoint [
+        fuseki:operation fuseki:gsp-rw ;
+        fuseki:name "data" ;            # → /moodia/data
+    ] .
+
+# NOTE: 헬스체크는 Fuseki 내장 /$/ping 사용.
+#       별도 endpoint 설정 불필요.
+#       참고: endpoint_spec.md §8
+
+# ---------------------------------------------------------
+# 데이터셋 — 개발: in-memory (재시작 시 초기화)
+# ---------------------------------------------------------
+<#moodia_dataset>
+    a ja:MemoryDataset ;
+    rdfs:label "Moodia In-Memory Dataset (Development)" .
+
+# ---------------------------------------------------------
+# 데이터셋 — 운영: TDB2 영구 저장소 (아래 블록으로 교체)
+#
+# @prefix tdb2: <http://jena.apache.org/2016/tdb#> .
+#
+# <#moodia_dataset>
+#     a tdb2:DatasetTDB2 ;
+#     rdfs:label "Moodia TDB2 Dataset (Production)" ;
+#     tdb2:location "./fuseki-data/moodia" .
+# ---------------------------------------------------------

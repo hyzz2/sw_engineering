@@ -1,0 +1,251 @@
+@prefix ms:   <http://music-search.org/ontology#> .
+@prefix msd:  <http://music-search.org/data/> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# =========================================================
+# Moodia 한국 가요 인스턴스 데이터 v2 (2019~2023 가상 메타데이터)
+# - 모든 데이터는 가상 — 저작권/상표권 회피
+# - 실제 가수명 대신 알파벳 코드명 사용
+# - C 프론트엔드 검색 데모 + KG 그래프 시각화 풍부화 목적
+# - R01~R08 + v2 신규 관계(mentionsPlace 등) 모두 사용
+# =========================================================
+
+# ---- Era ----
+msd:era_2010s a ms:Era ; rdfs:label "2010년대"@ko, "2010s"@en ; ms:eraStartYear 2010 ; ms:eraEndYear 2019 .
+msd:era_2020s a ms:Era ; rdfs:label "2020년대"@ko, "2020s"@en ; ms:eraStartYear 2020 ; ms:eraEndYear 2029 .
+
+# ---- Genre ----
+msd:genre_kpop    a ms:Genre ; rdfs:label "케이팝"@ko, "K-Pop"@en ; skos:prefLabel "K-Pop"@en .
+msd:genre_kpop_idol a ms:Genre ; rdfs:label "아이돌 팝"@ko, "Idol Pop"@en ; skos:broader msd:genre_kpop .
+msd:genre_kpop_hiphop a ms:Genre ; rdfs:label "케이힙합"@ko, "K-HipHop"@en ; skos:broader msd:genre_kpop .
+msd:genre_ballad  a ms:Genre ; rdfs:label "발라드"@ko, "Ballad"@en .
+msd:genre_indie   a ms:Genre ; rdfs:label "인디"@ko, "Indie"@en .
+msd:genre_rnb     a ms:Genre ; rdfs:label "알앤비"@ko, "R&B"@en .
+msd:genre_dance   a ms:Genre ; rdfs:label "댄스"@ko, "Dance"@en ; skos:broader msd:genre_kpop .
+
+# ---- Mood ----
+msd:mood_joy           a ms:Mood ; rdfs:label "기쁨"@ko, "Joy"@en .
+msd:mood_sadness       a ms:Mood ; rdfs:label "슬픔"@ko, "Sadness"@en .
+msd:mood_anger         a ms:Mood ; rdfs:label "분노"@ko, "Anger"@en .
+msd:mood_anxiety       a ms:Mood ; rdfs:label "불안"@ko, "Anxiety"@en .
+msd:mood_hurt          a ms:Mood ; rdfs:label "상처"@ko, "Hurt"@en .
+msd:mood_embarrassment a ms:Mood ; rdfs:label "당황"@ko, "Embarrassment"@en .
+
+# ---- LyricsTheme ----
+msd:theme_love      a ms:LyricsTheme ; rdfs:label "사랑"@ko, "Love"@en .
+msd:theme_breakup   a ms:LyricsTheme ; rdfs:label "이별"@ko, "Breakup"@en .
+msd:theme_dream     a ms:LyricsTheme ; rdfs:label "꿈/희망"@ko, "Dream"@en .
+msd:theme_nature    a ms:LyricsTheme ; rdfs:label "자연"@ko, "Nature"@en .
+msd:theme_youth     a ms:LyricsTheme ; rdfs:label "청춘/파티"@ko, "Youth"@en .
+msd:theme_nostalgia a ms:LyricsTheme ; rdfs:label "추억"@ko, "Nostalgia"@en .
+msd:theme_comfort   a ms:LyricsTheme ; rdfs:label "위로"@ko, "Comfort"@en .
+
+# ---- Place (v2 신규) ----
+msd:place_seoul   a ms:Place ; rdfs:label "서울"@ko, "Seoul"@en .
+msd:place_hangang a ms:Place ; rdfs:label "한강"@ko, "Han River"@en .
+msd:place_busan   a ms:Place ; rdfs:label "부산"@ko, "Busan"@en .
+
+# ---- Agency (v2 신규) ----
+msd:agency_alpha   a ms:Agency ; rdfs:label "알파 엔터테인먼트"@ko ; rdfs:comment "가상 소속사"@ko .
+msd:agency_beta    a ms:Agency ; rdfs:label "베타 뮤직"@ko ; rdfs:comment "가상 소속사"@ko .
+msd:agency_gamma   a ms:Agency ; rdfs:label "감마 레이블"@ko ; rdfs:comment "가상 소속사"@ko .
+
+# ---- Person (v2 신규 — 작곡가/작사가) ----
+msd:person_kim_composer a ms:Person ; rdfs:label "김 작곡가"@ko ; ms:role "composer" .
+msd:person_lee_lyricist a ms:Person ; rdfs:label "이 작사가"@ko ; ms:role "lyricist" .
+msd:person_park_producer a ms:Person ; rdfs:label "박 프로듀서"@ko ; ms:role "producer" .
+
+# ---- Artist (가상 코드명, 5명) ----
+msd:artist_LunaQ a ms:Artist ;
+    rdfs:label "루나Q"@ko, "LunaQ"@en ;
+    ms:artistName "LunaQ" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear 2018 ;
+    ms:signedWith msd:agency_alpha .
+
+msd:artist_NovaK a ms:Artist ;
+    rdfs:label "노바K"@ko, "NovaK"@en ;
+    ms:artistName "NovaK" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear 2020 ;
+    ms:signedWith msd:agency_beta .
+
+msd:artist_EchoG a ms:Artist ;
+    rdfs:label "에코G"@ko, "EchoG"@en ;
+    ms:artistName "EchoG" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear 2015 ;
+    ms:signedWith msd:agency_gamma .
+
+msd:artist_HwaB a ms:Artist ;
+    rdfs:label "화비"@ko, "HwaB"@en ;
+    ms:artistName "HwaB" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear 2019 ;
+    ms:signedWith msd:agency_alpha .
+
+msd:artist_RioP a ms:Artist ;
+    rdfs:label "리오P"@ko, "RioP"@en ;
+    ms:artistName "RioP" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear 2021 ;
+    ms:signedWith msd:agency_beta .
+
+# 영향 관계
+msd:artist_NovaK ms:influencedBy msd:artist_EchoG .
+msd:artist_LunaQ ms:influencedBy msd:artist_EchoG .
+msd:artist_HwaB  ms:influencedBy msd:artist_LunaQ .
+msd:artist_RioP  ms:influencedBy msd:artist_NovaK .
+
+# ---- Album (8장) ----
+msd:album_skylight    a ms:Album ; rdfs:label "Skylight"@en ; ms:albumTitle "Skylight"    ; ms:releasedDate "2021-05-08"^^xsd:date .
+msd:album_starlit     a ms:Album ; rdfs:label "Starlit"@en  ; ms:albumTitle "Starlit"     ; ms:releasedDate "2020-09-12"^^xsd:date .
+msd:album_echoes90s   a ms:Album ; rdfs:label "Echoes of 90s"@en ; ms:albumTitle "Echoes of 90s" ; ms:releasedDate "2019-03-21"^^xsd:date .
+msd:album_neon_city   a ms:Album ; rdfs:label "Neon City"@en ; ms:albumTitle "Neon City"  ; ms:releasedDate "2022-07-14"^^xsd:date .
+msd:album_spring_letter a ms:Album ; rdfs:label "Spring Letter"@en ; ms:albumTitle "Spring Letter" ; ms:releasedDate "2023-04-02"^^xsd:date .
+msd:album_blue_hour   a ms:Album ; rdfs:label "Blue Hour"@en ; ms:albumTitle "Blue Hour"  ; ms:releasedDate "2020-11-18"^^xsd:date .
+msd:album_dream_walk  a ms:Album ; rdfs:label "Dream Walk"@en ; ms:albumTitle "Dream Walk" ; ms:releasedDate "2022-02-25"^^xsd:date .
+msd:album_first_winter a ms:Album ; rdfs:label "First Winter"@en ; ms:albumTitle "First Winter" ; ms:releasedDate "2023-12-08"^^xsd:date .
+
+# ---- Songs (15곡) ----
+msd:song_dawn_chaser a ms:Song ;
+    rdfs:label "Dawn Chaser"@en, "새벽을 좇는 자"@ko ; ms:title "Dawn Chaser" ;
+    ms:bpm 120 ; ms:musicalKey "C major" ; ms:releasedDate "2021-05-08"^^xsd:date ; ms:durationSeconds 215 ;
+    ms:performedBy msd:artist_LunaQ ; ms:inAlbum msd:album_skylight ;
+    ms:hasGenre msd:genre_kpop_idol ; ms:hasMood msd:mood_joy ; ms:hasLyricsTheme msd:theme_dream ;
+    ms:composedBy msd:person_kim_composer ; ms:wroteLyricsBy msd:person_lee_lyricist ;
+    ms:mentionsPlace msd:place_seoul ; ms:hasEra msd:era_2020s ;
+    ms:lyrics "새벽 하늘 별빛 따라 너에게 달려가" .
+
+msd:song_fading_letter a ms:Song ;
+    rdfs:label "Fading Letter"@en, "지워진 편지"@ko ; ms:title "Fading Letter" ;
+    ms:bpm 72 ; ms:musicalKey "A minor" ; ms:releasedDate "2021-05-08"^^xsd:date ; ms:durationSeconds 245 ;
+    ms:performedBy msd:artist_LunaQ ; ms:inAlbum msd:album_skylight ;
+    ms:hasGenre msd:genre_ballad ; ms:hasMood msd:mood_sadness ; ms:hasLyricsTheme msd:theme_breakup ;
+    ms:composedBy msd:person_kim_composer ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "잉크가 번진 마음을 다시 접어두고 너의 이름을 지운다" .
+
+msd:song_neon_dream a ms:Song ;
+    rdfs:label "Neon Dream"@en, "네온의 꿈"@ko ; ms:title "Neon Dream" ;
+    ms:bpm 128 ; ms:releasedDate "2022-07-14"^^xsd:date ; ms:durationSeconds 198 ;
+    ms:performedBy msd:artist_NovaK ; ms:inAlbum msd:album_neon_city ;
+    ms:hasGenre msd:genre_dance ; ms:hasMood msd:mood_joy ; ms:hasLyricsTheme msd:theme_youth ;
+    ms:mentionsPlace msd:place_seoul ; ms:hasEra msd:era_2020s ;
+    ms:lyrics "네온이 켜진 거리 위에서 꿈을 꾸는 우리" .
+
+msd:song_storm_inside a ms:Song ;
+    rdfs:label "Storm Inside"@en, "마음의 폭풍"@ko ; ms:title "Storm Inside" ;
+    ms:bpm 150 ; ms:musicalKey "E minor" ; ms:releasedDate "2020-09-12"^^xsd:date ; ms:durationSeconds 232 ;
+    ms:performedBy msd:artist_NovaK ; ms:inAlbum msd:album_starlit ;
+    ms:hasGenre msd:genre_kpop_hiphop ; ms:hasMood msd:mood_anger ; ms:hasLyricsTheme msd:theme_youth ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "내 안의 폭풍이 이 거리 모두를 흔들어 놓는다" .
+
+msd:song_old_radio a ms:Song ;
+    rdfs:label "Old Radio"@en, "낡은 라디오"@ko ; ms:title "Old Radio" ;
+    ms:bpm 90 ; ms:musicalKey "G major" ; ms:releasedDate "2019-03-21"^^xsd:date ; ms:durationSeconds 263 ;
+    ms:performedBy msd:artist_EchoG ; ms:inAlbum msd:album_echoes90s ;
+    ms:hasGenre msd:genre_ballad ; ms:hasMood msd:mood_sadness ; ms:hasLyricsTheme msd:theme_nostalgia ;
+    ms:composedBy msd:person_kim_composer ;
+    ms:hasEra msd:era_2010s ;
+    ms:lyrics "낡은 라디오가 들려주는 그날의 멜로디 그리움이 흐른다" .
+
+msd:song_river_walk a ms:Song ;
+    rdfs:label "River Walk"@en, "한강 산책"@ko ; ms:title "River Walk" ;
+    ms:bpm 88 ; ms:musicalKey "D major" ; ms:releasedDate "2023-04-02"^^xsd:date ; ms:durationSeconds 220 ;
+    ms:performedBy msd:artist_HwaB ; ms:inAlbum msd:album_spring_letter ;
+    ms:hasGenre msd:genre_indie ; ms:hasMood msd:mood_joy ; ms:hasLyricsTheme msd:theme_nature ;
+    ms:mentionsPlace msd:place_hangang ; ms:hasEra msd:era_2020s ;
+    ms:lyrics "한강 따라 걷는 봄 어디로 가야할지 모르는 마음도 가벼워" .
+
+msd:song_blue_room a ms:Song ;
+    rdfs:label "Blue Room"@en, "푸른 방"@ko ; ms:title "Blue Room" ;
+    ms:bpm 76 ; ms:releasedDate "2020-11-18"^^xsd:date ; ms:durationSeconds 256 ;
+    ms:performedBy msd:artist_HwaB ; ms:inAlbum msd:album_blue_hour ;
+    ms:hasGenre msd:genre_rnb ; ms:hasMood msd:mood_hurt ; ms:hasLyricsTheme msd:theme_breakup ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "푸른 방에 혼자 남아 너의 흔적을 다시 본다" .
+
+msd:song_first_snow a ms:Song ;
+    rdfs:label "First Snow"@en, "첫눈"@ko ; ms:title "First Snow" ;
+    ms:bpm 70 ; ms:musicalKey "F major" ; ms:releasedDate "2023-12-08"^^xsd:date ; ms:durationSeconds 244 ;
+    ms:performedBy msd:artist_LunaQ ; ms:inAlbum msd:album_first_winter ;
+    ms:hasGenre msd:genre_ballad ; ms:hasMood msd:mood_joy ; ms:hasLyricsTheme msd:theme_love ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "올해의 첫눈이 너에게 닿기를" .
+
+msd:song_dream_walk a ms:Song ;
+    rdfs:label "Dream Walk"@en, "꿈을 걷다"@ko ; ms:title "Dream Walk" ;
+    ms:bpm 110 ; ms:releasedDate "2022-02-25"^^xsd:date ; ms:durationSeconds 218 ;
+    ms:performedBy msd:artist_RioP ; ms:inAlbum msd:album_dream_walk ;
+    ms:hasGenre msd:genre_kpop_idol ; ms:hasMood msd:mood_joy ; ms:hasLyricsTheme msd:theme_dream ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "꿈을 걷는 길 위에 너와 나" .
+
+msd:song_lonely_busan a ms:Song ;
+    rdfs:label "Lonely Busan"@en, "외로운 부산"@ko ; ms:title "Lonely Busan" ;
+    ms:bpm 82 ; ms:releasedDate "2020-09-12"^^xsd:date ; ms:durationSeconds 238 ;
+    ms:performedBy msd:artist_NovaK ; ms:inAlbum msd:album_starlit ;
+    ms:hasGenre msd:genre_indie ; ms:hasMood msd:mood_sadness ; ms:hasLyricsTheme msd:theme_breakup ;
+    ms:mentionsPlace msd:place_busan ; ms:hasEra msd:era_2020s ;
+    ms:lyrics "부산행 막차 너 없이 혼자 돌아가는 길" .
+
+msd:song_brave_heart a ms:Song ;
+    rdfs:label "Brave Heart"@en, "용감한 마음"@ko ; ms:title "Brave Heart" ;
+    ms:bpm 132 ; ms:releasedDate "2022-07-14"^^xsd:date ; ms:durationSeconds 205 ;
+    ms:performedBy msd:artist_NovaK ; ms:inAlbum msd:album_neon_city ;
+    ms:hasGenre msd:genre_kpop_hiphop ; ms:hasMood msd:mood_anger ; ms:hasLyricsTheme msd:theme_dream ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "두려움 너머의 길로 한 발자국씩 다시 나아가" .
+
+msd:song_quiet_morning a ms:Song ;
+    rdfs:label "Quiet Morning"@en, "조용한 아침"@ko ; ms:title "Quiet Morning" ;
+    ms:bpm 68 ; ms:releasedDate "2023-04-02"^^xsd:date ; ms:durationSeconds 270 ;
+    ms:performedBy msd:artist_HwaB ; ms:inAlbum msd:album_spring_letter ;
+    ms:hasGenre msd:genre_indie ; ms:hasMood msd:mood_joy ; ms:hasLyricsTheme msd:theme_comfort ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "조용한 아침이 너에게 위로가 되기를" .
+
+msd:song_starry_road a ms:Song ;
+    rdfs:label "Starry Road"@en, "별빛 길"@ko ; ms:title "Starry Road" ;
+    ms:bpm 95 ; ms:releasedDate "2022-02-25"^^xsd:date ; ms:durationSeconds 230 ;
+    ms:performedBy msd:artist_RioP ; ms:inAlbum msd:album_dream_walk ;
+    ms:hasGenre msd:genre_kpop_idol ; ms:hasMood msd:mood_joy ; ms:hasLyricsTheme msd:theme_dream ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "별빛 따라 흐르는 길 너의 손을 잡고 걸어가" .
+
+msd:song_winter_letter a ms:Song ;
+    rdfs:label "Winter Letter"@en, "겨울 편지"@ko ; ms:title "Winter Letter" ;
+    ms:bpm 74 ; ms:releasedDate "2023-12-08"^^xsd:date ; ms:durationSeconds 252 ;
+    ms:performedBy msd:artist_LunaQ ; ms:inAlbum msd:album_first_winter ;
+    ms:hasGenre msd:genre_ballad ; ms:hasMood msd:mood_hurt ; ms:hasLyricsTheme msd:theme_breakup ;
+    ms:wroteLyricsBy msd:person_lee_lyricist ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "겨울이 오고 너에게 보내지 못한 편지가 쌓인다" .
+
+msd:song_youth_anthem a ms:Song ;
+    rdfs:label "Youth Anthem"@en, "청춘 찬가"@ko ; ms:title "Youth Anthem" ;
+    ms:bpm 140 ; ms:releasedDate "2022-07-14"^^xsd:date ; ms:durationSeconds 198 ;
+    ms:performedBy msd:artist_NovaK ; ms:inAlbum msd:album_neon_city ;
+    ms:hasGenre msd:genre_dance ; ms:hasMood msd:mood_joy ; ms:hasLyricsTheme msd:theme_youth ;
+    ms:hasEra msd:era_2020s ;
+    ms:lyrics "오늘밤 우리 청춘은 빛나" .
+
+# ---- Featured / Similar / Composed ----
+msd:artist_HwaB ms:featuredIn msd:song_starry_road .
+msd:artist_RioP ms:featuredIn msd:song_dream_walk .
+msd:artist_LunaQ ms:featuredIn msd:song_dawn_chaser .
+msd:artist_EchoG ms:featuredIn msd:song_old_radio .
+
+msd:song_dawn_chaser    ms:similarTo msd:song_neon_dream .
+msd:song_fading_letter  ms:similarTo msd:song_old_radio .
+msd:song_blue_room      ms:similarTo msd:song_winter_letter .
+msd:song_river_walk     ms:similarTo msd:song_quiet_morning .
+msd:song_dream_walk     ms:similarTo msd:song_starry_road .
+msd:song_brave_heart    ms:similarTo msd:song_youth_anthem .
+msd:song_lonely_busan   ms:similarTo msd:song_fading_letter .
+msd:song_first_snow     ms:similarTo msd:song_dawn_chaser .

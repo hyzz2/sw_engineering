@@ -1,0 +1,294 @@
+@prefix ms:   <http://music-search.org/ontology#> .
+@prefix msd:  <http://music-search.org/data/> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# =========================================================
+# Moodia 샘플 인스턴스 데이터 v1 (v2 온톨로지 검증용)
+# - v0 데이터 5곡/3아티스트/3앨범 전체 보존
+# - v2 신규: Person 2명, Agency 1개, Place 2개
+# - 신규 ObjectProperty R09~R15 모두 최소 1회 등장
+# - 모든 인물·곡명·기관은 가상 (저작권·이미지권 회피)
+# =========================================================
+
+# =========================================================
+# § Era 인스턴스 (v0 보존 + v2: hasEra 연결용)
+# =========================================================
+
+msd:era_2010s a ms:Era ;
+    rdfs:label "2010년대"@ko, "2010s"@en ;
+    ms:eraStartYear 2010 ;
+    ms:eraEndYear   2019 .
+
+msd:era_2020s a ms:Era ;
+    rdfs:label "2020년대"@ko, "2020s"@en ;
+    ms:eraStartYear 2020 ;
+    ms:eraEndYear   2029 .
+
+msd:era_1990s a ms:Era ;
+    rdfs:label "1990년대"@ko, "1990s"@en ;
+    ms:eraStartYear 1990 ;
+    ms:eraEndYear   1999 .
+
+# =========================================================
+# § Genre 인스턴스 SKOS (v0 보존)
+# =========================================================
+
+msd:genre_pop a ms:Genre ;
+    rdfs:label "팝"@ko, "Pop"@en ;
+    skos:prefLabel "Pop"@en .
+
+msd:genre_ballad a ms:Genre ;
+    rdfs:label "발라드"@ko, "Ballad"@en ;
+    skos:prefLabel "Ballad"@en ;
+    skos:broader msd:genre_pop .
+
+msd:genre_rock a ms:Genre ;
+    rdfs:label "록"@ko, "Rock"@en .
+
+msd:genre_kpop a ms:Genre ;
+    rdfs:label "케이팝"@ko, "K-Pop"@en ;
+    skos:prefLabel "K-Pop"@en ;
+    skos:broader msd:genre_pop .
+
+# =========================================================
+# § Mood 인스턴스 (v0 보존)
+# =========================================================
+
+msd:mood_joy a ms:Mood ;
+    rdfs:label "기쁨"@ko, "Joy"@en .
+
+msd:mood_sadness a ms:Mood ;
+    rdfs:label "슬픔"@ko, "Sadness"@en .
+
+msd:mood_anger a ms:Mood ;
+    rdfs:label "분노"@ko, "Anger"@en .
+
+msd:mood_anxiety a ms:Mood ;
+    rdfs:label "불안"@ko, "Anxiety"@en .
+
+msd:mood_calm a ms:Mood ;
+    rdfs:label "평온"@ko, "Calm"@en .
+
+# =========================================================
+# § LyricsTheme 인스턴스 (v0 보존 + v2: hasLyricsTheme 연결용)
+# =========================================================
+
+msd:theme_love a ms:LyricsTheme ;
+    rdfs:label "사랑"@ko, "Love"@en .
+
+msd:theme_breakup a ms:LyricsTheme ;
+    rdfs:label "이별"@ko, "Breakup"@en .
+
+msd:theme_dream a ms:LyricsTheme ;
+    rdfs:label "꿈/희망"@ko, "Dream/Hope"@en .
+
+msd:theme_youth a ms:LyricsTheme ;
+    rdfs:label "청춘"@ko, "Youth"@en .
+
+# =========================================================
+# § v2 신규: Person 인스턴스 (작곡가 1명, 작사가 1명)
+# =========================================================
+
+# 작곡가 — 김하늘 (가상)
+msd:person_kim a ms:Person ;
+    rdfs:label "김하늘"@ko, "Kim Haneul"@en ;
+    ms:name        "김하늘" ;
+    ms:personRole  "composer" .
+
+# 작사가 — 이서진 (가상)
+msd:person_lee a ms:Person ;
+    rdfs:label "이서진"@ko, "Lee Seojin"@en ;
+    ms:name        "이서진" ;
+    ms:personRole  "lyricist" .
+
+# =========================================================
+# § v2 신규: Agency 인스턴스 (소속사 1개)
+# =========================================================
+
+msd:agency_starlight a ms:Agency ;
+    rdfs:label "스타라이트 엔터테인먼트"@ko, "Starlight Entertainment"@en ;
+    ms:name           "Starlight Entertainment" ;
+    ms:agencyType     "entertainment_agency" ;
+    ms:agencyCountry  "KR" .
+
+# =========================================================
+# § v2 신규: Place 인스턴스 (가사 속 장소 2개)
+# =========================================================
+
+msd:place_seoul a ms:Place ;
+    rdfs:label "서울"@ko, "Seoul"@en ;
+    ms:name         "서울" ;
+    ms:placeType    "city" ;
+    ms:placeCountry "KR" .
+
+msd:place_hangang a ms:Place ;
+    rdfs:label "한강"@ko, "Han River"@en ;
+    ms:name         "한강" ;
+    ms:placeType    "river" ;
+    ms:placeCountry "KR" .
+
+# =========================================================
+# § Artist 인스턴스 (v0 보존 + v2: signedWith 추가)
+# =========================================================
+
+msd:artist_aurora a ms:Artist ;
+    rdfs:label "오로라"@ko, "Aurora"@en ;
+    ms:artistName        "Aurora" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear         2015 ;
+    ms:signedWith        msd:agency_starlight .   # R13 — v2 신규
+
+msd:artist_nova a ms:Artist ;
+    rdfs:label "노바"@ko, "Nova"@en ;
+    ms:artistName        "Nova" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear         2018 ;
+    ms:signedWith        msd:agency_starlight .   # R13 — v2 신규
+
+msd:artist_echo a ms:Artist ;
+    rdfs:label "에코"@ko, "Echo"@en ;
+    ms:artistName        "Echo" ;
+    ms:artistNationality "KR" ;
+    ms:debutYear         1995 .
+
+# 영향 관계 (R05 — v0 보존)
+msd:artist_nova    ms:influencedBy msd:artist_echo .
+msd:artist_aurora  ms:influencedBy msd:artist_echo .
+
+# =========================================================
+# § Album 인스턴스 (v0 보존)
+# =========================================================
+
+msd:album_skylight a ms:Album ;
+    rdfs:label "Skylight"@en ;
+    ms:albumTitle   "Skylight" ;
+    ms:releasedDate "2021-05-08"^^xsd:date .
+
+msd:album_starlit a ms:Album ;
+    rdfs:label "Starlit"@en ;
+    ms:albumTitle   "Starlit" ;
+    ms:releasedDate "2018-09-12"^^xsd:date .
+
+msd:album_echoes a ms:Album ;
+    rdfs:label "Echoes of 90s"@en ;
+    ms:albumTitle   "Echoes of 90s" ;
+    ms:releasedDate "1996-03-21"^^xsd:date .
+
+# =========================================================
+# § Song 인스턴스 (v0 보존 + v2 신규 속성 추가)
+# =========================================================
+
+msd:song_dawn_chaser a ms:Song ;
+    rdfs:label "Dawn Chaser"@en, "새벽을 좇는 자"@ko ;
+    ms:title            "Dawn Chaser" ;
+    ms:bpm              120 ;
+    ms:musicalKey       "C major" ;
+    ms:releasedDate     "2021-05-08"^^xsd:date ;
+    ms:durationSeconds  215 ;
+    ms:performedBy      msd:artist_aurora ;          # R01
+    ms:inAlbum          msd:album_skylight ;         # R02
+    ms:hasGenre         msd:genre_kpop ;             # R03
+    ms:hasMood          msd:mood_joy ;               # R06
+    ms:hasMood          msd:mood_calm ;              # R06
+    ms:lyrics           "새벽 하늘 별빛 따라 너에게 달려가" ;
+    # v1.1.0 M01 수정
+    ms:hasLyricsTheme   msd:theme_dream ;            # R09 — v1.1.0 신규
+    ms:hasEra           msd:era_2020s ;              # R10 — v1.1.0 신규
+    # v2 신규
+    ms:composedBy       msd:person_kim ;             # R08 → Person (v2 range 확장)
+    ms:wroteLyricsBy    msd:person_lee ;             # R11 — v2 신규
+    ms:mentionsPlace    msd:place_seoul .            # R14 — v2 신규
+
+msd:song_fading_letter a ms:Song ;
+    rdfs:label "Fading Letter"@en, "지워진 편지"@ko ;
+    ms:title            "Fading Letter" ;
+    ms:bpm              72 ;
+    ms:musicalKey       "A minor" ;
+    ms:releasedDate     "2021-05-08"^^xsd:date ;
+    ms:durationSeconds  245 ;
+    ms:performedBy      msd:artist_aurora ;          # R01
+    ms:inAlbum          msd:album_skylight ;         # R02
+    ms:hasGenre         msd:genre_ballad ;           # R03
+    ms:hasMood          msd:mood_sadness ;           # R06
+    ms:lyrics           "잉크가 번진 마음을 다시 접어두고 너의 이름을 지운다" ;
+    # v1.1.0 M01 수정
+    ms:hasLyricsTheme   msd:theme_breakup ;          # R09 — v1.1.0 신규
+    ms:hasEra           msd:era_2020s ;              # R10 — v1.1.0 신규
+    # v2 신규
+    ms:wroteLyricsBy    msd:person_lee ;             # R11 — v2 신규
+    ms:mentionsPlace    msd:place_hangang .          # R14 — v2 신규
+
+msd:song_neon_dream a ms:Song ;
+    rdfs:label "Neon Dream"@en, "네온의 꿈"@ko ;
+    ms:title            "Neon Dream" ;
+    ms:bpm              128 ;
+    ms:releasedDate     "2018-09-12"^^xsd:date ;
+    ms:durationSeconds  198 ;
+    ms:performedBy      msd:artist_nova ;            # R01
+    ms:inAlbum          msd:album_starlit ;          # R02
+    ms:hasGenre         msd:genre_kpop ;             # R03
+    ms:hasMood          msd:mood_joy ;               # R06
+    ms:lyrics           "네온이 켜진 거리 위에서 꿈을 꾸는 우리" ;
+    # v1.1.0 M01 수정
+    ms:hasLyricsTheme   msd:theme_youth ;            # R09 — v1.1.0 신규
+    ms:hasEra           msd:era_2010s ;              # R10 — v1.1.0 신규
+    # v2 신규
+    ms:producedBy       msd:person_kim ;             # R12 — v2 신규
+    ms:mentionsPlace    msd:place_seoul .            # R14 — v2 신규
+
+msd:song_storm_inside a ms:Song ;
+    rdfs:label "Storm Inside"@en, "마음의 폭풍"@ko ;
+    ms:title            "Storm Inside" ;
+    ms:bpm              150 ;
+    ms:musicalKey       "E minor" ;
+    ms:releasedDate     "2018-09-12"^^xsd:date ;
+    ms:durationSeconds  232 ;
+    ms:performedBy      msd:artist_nova ;            # R01
+    ms:inAlbum          msd:album_starlit ;          # R02
+    ms:hasGenre         msd:genre_rock ;             # R03
+    ms:hasMood          msd:mood_anger ;             # R06
+    ms:hasMood          msd:mood_anxiety ;           # R06
+    ms:lyrics           "내 안의 폭풍이 이 거리 모두를 흔들어 놓는다" ;
+    # v1.1.0 M01 수정
+    ms:hasLyricsTheme   msd:theme_youth ;            # R09 — v1.1.0 신규
+    ms:hasEra           msd:era_2010s ;              # R10 — v1.1.0 신규
+    # v2 신규
+    ms:composedBy       msd:person_kim .             # R08 → Person (v2 range 확장)
+
+msd:song_old_radio a ms:Song ;
+    rdfs:label "Old Radio"@en, "낡은 라디오"@ko ;
+    ms:title            "Old Radio" ;
+    ms:bpm              90 ;
+    ms:musicalKey       "G major" ;
+    ms:releasedDate     "1996-03-21"^^xsd:date ;
+    ms:durationSeconds  263 ;
+    ms:performedBy      msd:artist_echo ;            # R01
+    ms:inAlbum          msd:album_echoes ;           # R02
+    ms:hasGenre         msd:genre_ballad ;           # R03
+    ms:hasMood          msd:mood_sadness ;           # R06
+    ms:lyrics           "낡은 라디오가 들려주는 그날의 멜로디 그리움이 흐른다" ;
+    # v1.1.0 M01 수정
+    ms:hasLyricsTheme   msd:theme_love ;             # R09 — v1.1.0 신규
+    ms:hasEra           msd:era_1990s ;              # R10 — v1.1.0 신규
+    # v2 신규
+    ms:mentionsPlace    msd:place_hangang .          # R14 — v2 신규
+
+# =========================================================
+# § Featured_in (R07 — v0 보존)
+# =========================================================
+msd:artist_echo  ms:featuredIn msd:song_old_radio .
+msd:artist_nova  ms:featuredIn msd:song_dawn_chaser .
+
+# =========================================================
+# § SimilarTo (R04 — v0 보존, 대칭)
+# =========================================================
+msd:song_dawn_chaser   ms:similarTo msd:song_neon_dream .
+msd:song_fading_letter ms:similarTo msd:song_old_radio .
+
+# =========================================================
+# § v0 composedBy (v2에서 range가 Person으로 확장됨)
+# =========================================================
+msd:song_old_radio    ms:composedBy msd:artist_echo .   # Artist ⊂ Person — 호환 유지

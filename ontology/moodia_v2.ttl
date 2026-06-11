@@ -1,0 +1,547 @@
+@prefix ms:   <http://music-search.org/ontology#> .
+@prefix msd:  <http://music-search.org/data/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+
+# =========================================================
+# Ontology Header
+# =========================================================
+
+<http://music-search.org/ontology>
+    a owl:Ontology ;
+    rdfs:label "Moodia Music Knowledge Graph Ontology"@en ;
+    rdfs:label "Moodia 음악 지식그래프 온톨로지"@ko ;
+    rdfs:comment "지식그래프 기반 노래 검색 시스템 Moodia의 OWL 2 + SKOS 온톨로지 v2"@ko ;
+    rdfs:comment "OWL 2 + SKOS ontology for Moodia knowledge-graph-based music search system v2"@en ;
+    owl:versionInfo "2.0.0" ;
+    owl:priorVersion <http://music-search.org/ontology/1.0.0> ;
+    dct:created "2026-05-08"^^xsd:date ;
+    dct:modified "2026-05-09"^^xsd:date ;
+    dct:creator "A_kg-agent (팀원 A — 최현정)" .
+
+# =========================================================
+# 1. Classes — v1 기존 7종 (보존)
+# =========================================================
+
+# E01 — Song (노래)
+ms:Song
+    a owl:Class ;
+    rdfs:label "Song"@en ;
+    rdfs:label "노래"@ko ;
+    rdfs:comment "멜론 차트 등에서 수집된 개별 노래 트랙. title, lyric, BPM 등 메타데이터를 포함한다."@ko ;
+    rdfs:comment "An individual music track collected from Melon chart or similar sources."@en .
+
+# E02 — Artist (아티스트) — v2: subClassOf ms:Person으로 재정의
+ms:Artist
+    a owl:Class ;
+    rdfs:subClassOf ms:Person ;
+    rdfs:label "Artist"@en ;
+    rdfs:label "아티스트"@ko ;
+    rdfs:comment "가수 또는 그룹. ms:Person의 하위 클래스. 이름, 국적, 데뷔 연도 정보를 포함한다."@ko ;
+    rdfs:comment "A singer or group. Subclass of ms:Person. Includes name, nationality, and debut year."@en .
+
+# E03 — Album (앨범)
+ms:Album
+    a owl:Class ;
+    rdfs:label "Album"@en ;
+    rdfs:label "앨범"@ko ;
+    rdfs:comment "노래가 수록된 앨범. 제목, 발매일, 발매사 정보를 포함한다."@ko ;
+    rdfs:comment "An album containing songs, with title, release date, and label information."@en .
+
+# E04 — Genre (장르)
+ms:Genre
+    a owl:Class ;
+    rdfs:label "Genre"@en ;
+    rdfs:label "장르"@ko ;
+    rdfs:comment "음악 장르. SKOS 개념 체계로 상위/하위 장르 계층을 표현한다."@ko ;
+    rdfs:comment "A music genre represented as a SKOS concept with broader/narrower hierarchy."@en .
+
+# E05 — Mood (분위기)
+ms:Mood
+    a owl:Class ;
+    rdfs:label "Mood"@en ;
+    rdfs:label "분위기"@ko ;
+    rdfs:comment "노래의 감정적 분위기 태그. 행복, 슬픔, 에너지, 평온 등. B가 NLP 자동 태깅을 담당한다."@ko ;
+    rdfs:comment "Emotional mood tag of a song (happy, sad, energetic, calm, etc.). Auto-tagged by B agent."@en .
+
+# E06 — LyricsTheme (가사 주제)
+ms:LyricsTheme
+    a owl:Class ;
+    rdfs:label "LyricsTheme"@en ;
+    rdfs:label "가사 주제"@ko ;
+    rdfs:comment "노래 가사의 주제 분류. 사랑, 이별, 자연, 저항 등. B가 NLP 분석으로 추출한다."@ko ;
+    rdfs:comment "Thematic classification of lyrics (love, breakup, nature, resistance, etc.). Extracted by B agent."@en .
+
+# E07 — Era (시대)
+ms:Era
+    a owl:Class ;
+    rdfs:label "Era"@en ;
+    rdfs:label "시대"@ko ;
+    rdfs:comment "음악 시대 분류. 80년대, 90년대, 2000년대, 2010년대, 2020년대 등 시기 구분."@ko ;
+    rdfs:comment "Temporal classification of music by decade: 80s, 90s, 2000s, 2010s, 2020s, etc."@en .
+
+# =========================================================
+# 2. Classes — v2 신규 4종 (NER 기반)
+# =========================================================
+
+# E08 — Person (인물) — NER PS 기반
+ms:Person
+    a owl:Class ;
+    rdfs:label "Person"@en ;
+    rdfs:label "인물"@ko ;
+    rdfs:comment "작곡가, 작사가, 피처링 아티스트, 프로듀서 등 음악 창작에 참여한 인물. ms:Artist는 이 클래스의 하위 클래스."@ko ;
+    rdfs:comment "A person involved in music creation: composer, lyricist, featured artist, or producer. ms:Artist is a subclass."@en .
+
+# E09 — Agency (소속사/레이블) — NER OG 기반
+ms:Agency
+    a owl:Class ;
+    rdfs:label "Agency"@en ;
+    rdfs:label "소속사·레이블"@ko ;
+    rdfs:comment "아티스트가 소속된 연예기획사, 음반 레이블, 또는 제작 스튜디오. NER OG(기관명) 태그에서 파생."@ko ;
+    rdfs:comment "An entertainment agency, record label, or production studio. Derived from NER OG (organization) tag."@en .
+
+# E10 — Place (장소) — NER LC 기반
+ms:Place
+    a owl:Class ;
+    rdfs:label "Place"@en ;
+    rdfs:label "장소·지명"@ko ;
+    rdfs:comment "가사에 등장하거나 발매와 관련된 지명. 한강, 부산, 서울 등. NER LC(지명) 태그에서 파생."@ko ;
+    rdfs:comment "A place mentioned in lyrics or associated with a release. Derived from NER LC (location) tag."@en .
+
+# E11 — Event (사건) — NER EV 기반 (P3)
+ms:Event
+    a owl:Class ;
+    rdfs:label "Event"@en ;
+    rdfs:label "사건·이벤트"@ko ;
+    rdfs:comment "(P3) 가사 속 역사적 사건, 축제, 또는 시대적 사건. NER EV(사건) 태그에서 파생."@ko ;
+    rdfs:comment "(P3) A historical event, festival, or incident mentioned in lyrics. Derived from NER EV (event) tag."@en .
+
+# =========================================================
+# 3. Object Properties — v1 기존 8종 (보존)
+# =========================================================
+
+# R01 — performedBy (PERFORMED_BY)
+ms:performedBy
+    a owl:ObjectProperty ;
+    rdfs:label "performedBy"@en ;
+    rdfs:label "수행 아티스트"@ko ;
+    rdfs:comment "노래를 부른 메인 아티스트. Song → Artist."@ko ;
+    rdfs:comment "The main artist who performed the song. Song → Artist."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Artist .
+
+# R02 — inAlbum (IN_ALBUM)
+ms:inAlbum
+    a owl:ObjectProperty ;
+    rdfs:label "inAlbum"@en ;
+    rdfs:label "소속 앨범"@ko ;
+    rdfs:comment "노래가 수록된 앨범. Song → Album."@ko ;
+    rdfs:comment "The album that contains the song. Song → Album."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Album .
+
+# R03 — hasGenre (HAS_GENRE)
+# domain 미선언 의도적 (Song·Artist 양쪽에 사용). 다중 도메인 허용.
+ms:hasGenre
+    a owl:ObjectProperty ;
+    rdfs:label "hasGenre"@en ;
+    rdfs:label "장르 분류"@ko ;
+    rdfs:comment "노래 또는 아티스트의 장르 분류. Song/Artist → Genre. (domain 미선언은 의도적 — 다중 도메인 허용)"@ko ;
+    rdfs:comment "Genre classification for a song or artist. Song/Artist → Genre."@en ;
+    rdfs:range ms:Genre .
+
+# R04 — similarTo (SIMILAR_TO)
+ms:similarTo
+    a owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:label "similarTo"@en ;
+    rdfs:label "유사 곡"@ko ;
+    rdfs:comment "유사도 가중치 기반 곡-곡 유사 관계 (대칭). Song ↔ Song."@ko ;
+    rdfs:comment "Similarity-weighted symmetric song-to-song relation. Song ↔ Song."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Song .
+
+# R05 — influencedBy (INFLUENCED_BY)
+ms:influencedBy
+    a owl:ObjectProperty ;
+    rdfs:label "influencedBy"@en ;
+    rdfs:label "영향 받은 아티스트"@ko ;
+    rdfs:comment "아티스트 간 음악적 영향 관계. Artist → Artist."@ko ;
+    rdfs:comment "Musical influence relation between artists. Artist → Artist."@en ;
+    rdfs:domain ms:Artist ;
+    rdfs:range ms:Artist .
+
+# R06 — hasMood (HAS_MOOD)
+ms:hasMood
+    a owl:ObjectProperty ;
+    rdfs:label "hasMood"@en ;
+    rdfs:label "분위기 태그"@ko ;
+    rdfs:comment "노래의 감정적 분위기 태그. Song → Mood."@ko ;
+    rdfs:comment "Emotional mood tag assigned to a song. Song → Mood."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Mood .
+
+# R07 — featuredIn (FEATURED_IN)
+ms:featuredIn
+    a owl:ObjectProperty ;
+    rdfs:label "featuredIn"@en ;
+    rdfs:label "피처링 참여"@ko ;
+    rdfs:comment "피처링 아티스트가 참여한 노래. Artist → Song."@ko ;
+    rdfs:comment "Song in which an artist participated as a featured artist. Artist → Song."@en ;
+    rdfs:domain ms:Artist ;
+    rdfs:range ms:Song .
+
+# R08 — composedBy (COMPOSED_BY) — v2: range를 Person으로 확장
+ms:composedBy
+    a owl:ObjectProperty ;
+    rdfs:label "composedBy"@en ;
+    rdfs:label "작곡가"@ko ;
+    rdfs:comment "노래를 작곡한 인물. v2: range를 ms:Person으로 확장 (Artist뿐 아니라 전문 작곡가 포함). Song → Person."@ko ;
+    rdfs:comment "The composer of the song. v2: range extended to ms:Person (includes non-artist composers). Song → Person."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Person .
+
+# =========================================================
+# 4. Object Properties — v1.1.0 추가분 (M01 수정)
+# =========================================================
+
+# R09 — hasLyricsTheme (M01 수정 — E06 연결)
+ms:hasLyricsTheme
+    a owl:ObjectProperty ;
+    rdfs:label "hasLyricsTheme"@en ;
+    rdfs:label "가사 주제"@ko ;
+    rdfs:comment "노래의 가사 주제 분류. Song → LyricsTheme. B 에이전트가 NLP로 자동 태깅."@ko ;
+    rdfs:comment "Thematic classification assigned to a song's lyrics. Song → LyricsTheme. Auto-tagged by B agent."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:LyricsTheme .
+
+# R10 — hasEra (M01 수정 — E07 연결)
+ms:hasEra
+    a owl:ObjectProperty ;
+    rdfs:label "hasEra"@en ;
+    rdfs:label "시대 분류"@ko ;
+    rdfs:comment "노래가 속한 음악 시대 분류. Song → Era."@ko ;
+    rdfs:comment "Era classification assigned to a song. Song → Era."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Era .
+
+# =========================================================
+# 5. Object Properties — v2 신규 5종 (NER 기반)
+# =========================================================
+
+# R11 — wroteLyricsBy (작사가)
+ms:wroteLyricsBy
+    a owl:ObjectProperty ;
+    rdfs:label "wroteLyricsBy"@en ;
+    rdfs:label "작사가"@ko ;
+    rdfs:comment "노래 가사를 쓴 인물. Song → Person."@ko ;
+    rdfs:comment "The lyricist who wrote the lyrics of the song. Song → Person."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Person .
+
+# R12 — producedBy (프로듀서)
+ms:producedBy
+    a owl:ObjectProperty ;
+    rdfs:label "producedBy"@en ;
+    rdfs:label "프로듀서"@ko ;
+    rdfs:comment "노래를 프로듀싱한 인물. Song → Person."@ko ;
+    rdfs:comment "The producer of the song. Song → Person."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Person .
+
+# R13 — signedWith (소속사 계약)
+ms:signedWith
+    a owl:ObjectProperty ;
+    rdfs:label "signedWith"@en ;
+    rdfs:label "소속사 계약"@ko ;
+    rdfs:comment "아티스트가 계약 또는 소속된 에이전시/레이블. Artist → Agency."@ko ;
+    rdfs:comment "The agency or label the artist is signed with. Artist → Agency."@en ;
+    rdfs:domain ms:Artist ;
+    rdfs:range ms:Agency .
+
+# R14 — mentionsPlace (가사 속 지명)
+ms:mentionsPlace
+    a owl:ObjectProperty ;
+    rdfs:label "mentionsPlace"@en ;
+    rdfs:label "가사 지명"@ko ;
+    rdfs:comment "가사에 언급된 지명. Song → Place."@ko ;
+    rdfs:comment "A place mentioned in the lyrics of the song. Song → Place."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Place .
+
+# R15 — mentionsEvent (가사 속 사건)
+ms:mentionsEvent
+    a owl:ObjectProperty ;
+    rdfs:label "mentionsEvent"@en ;
+    rdfs:label "가사 속 사건"@ko ;
+    rdfs:comment "(P3) 가사에 언급된 역사적 또는 사회적 사건. Song → Event."@ko ;
+    rdfs:comment "(P3) A historical or social event mentioned in the song lyrics. Song → Event."@en ;
+    rdfs:domain ms:Song ;
+    rdfs:range ms:Event .
+
+# =========================================================
+# 6. Data Properties — Song 속성 (v1 보존)
+# =========================================================
+
+ms:title
+    a owl:DatatypeProperty ;
+    rdfs:label "title"@en ;
+    rdfs:label "제목"@ko ;
+    rdfs:comment "노래 제목."@ko ;
+    rdfs:domain ms:Song ;
+    rdfs:range xsd:string .
+
+ms:lyric
+    a owl:DatatypeProperty ;
+    rdfs:label "lyric"@en ;
+    rdfs:label "가사"@ko ;
+    rdfs:comment "노래 전체 가사 텍스트."@ko ;
+    rdfs:domain ms:Song ;
+    rdfs:range xsd:string .
+
+ms:releasedDate
+    a owl:DatatypeProperty ;
+    rdfs:label "releasedDate"@en ;
+    rdfs:label "발매일"@ko ;
+    rdfs:comment "노래 발매 날짜 (ISO 8601 형식)."@ko ;
+    rdfs:domain ms:Song ;
+    rdfs:range xsd:date .
+
+ms:rank
+    a owl:DatatypeProperty ;
+    rdfs:label "rank"@en ;
+    rdfs:label "차트 순위"@ko ;
+    rdfs:comment "멜론 차트에서의 순위 (해당 연도/월 기준)."@ko ;
+    rdfs:domain ms:Song ;
+    rdfs:range xsd:integer .
+
+ms:year
+    a owl:DatatypeProperty ;
+    rdfs:label "year"@en ;
+    rdfs:label "연도"@ko ;
+    rdfs:comment "차트 집계 연도."@ko ;
+    rdfs:domain ms:Song ;
+    rdfs:range xsd:integer .
+
+ms:month
+    a owl:DatatypeProperty ;
+    rdfs:label "month"@en ;
+    rdfs:label "월"@ko ;
+    rdfs:comment "차트 집계 월 (1~12)."@ko ;
+    rdfs:domain ms:Song ;
+    rdfs:range xsd:integer .
+
+ms:likeCount
+    a owl:DatatypeProperty ;
+    rdfs:label "likeCount"@en ;
+    rdfs:label "좋아요 수"@ko ;
+    rdfs:comment "멜론 기준 누적 좋아요(하트) 수."@ko ;
+    rdfs:domain ms:Song ;
+    rdfs:range xsd:integer .
+
+ms:bpm
+    a owl:DatatypeProperty ;
+    rdfs:label "bpm"@en ;
+    rdfs:label "BPM"@ko ;
+    rdfs:comment "노래의 분당 박자 수 (Beats Per Minute)."@ko ;
+    rdfs:domain ms:Song ;
+    rdfs:range xsd:integer .
+
+ms:isOST
+    a owl:DatatypeProperty ;
+    rdfs:label "isOST"@en ;
+    rdfs:label "OST 여부"@ko ;
+    rdfs:comment "드라마/영화 OST 여부."@ko ;
+    rdfs:domain ms:Song ;
+    rdfs:range xsd:boolean .
+
+# =========================================================
+# 7. Data Properties — Artist / Person / Agency / Place 속성
+# =========================================================
+
+ms:name
+    a owl:DatatypeProperty ;
+    rdfs:label "name"@en ;
+    rdfs:label "이름"@ko ;
+    rdfs:comment "아티스트, 앨범, 인물, 소속사, 장소 등의 이름. (domain 미선언은 의도적 — 다중 도메인 허용)"@ko ;
+    rdfs:range xsd:string .
+
+ms:nationality
+    a owl:DatatypeProperty ;
+    rdfs:label "nationality"@en ;
+    rdfs:label "국적"@ko ;
+    rdfs:domain ms:Artist ;
+    rdfs:range xsd:string .
+
+ms:debutYear
+    a owl:DatatypeProperty ;
+    rdfs:label "debutYear"@en ;
+    rdfs:label "데뷔 연도"@ko ;
+    rdfs:domain ms:Artist ;
+    rdfs:range xsd:integer .
+
+# v2 신규: Person 속성
+ms:personRole
+    a owl:DatatypeProperty ;
+    rdfs:label "personRole"@en ;
+    rdfs:label "역할"@ko ;
+    rdfs:comment "인물의 음악 산업 내 역할 (예: composer, lyricist, producer, artist)."@ko ;
+    rdfs:domain ms:Person ;
+    rdfs:range xsd:string .
+
+# v2 신규: Agency 속성
+ms:agencyType
+    a owl:DatatypeProperty ;
+    rdfs:label "agencyType"@en ;
+    rdfs:label "기관 유형"@ko ;
+    rdfs:comment "소속사 유형 (예: entertainment_agency, record_label, production_studio)."@ko ;
+    rdfs:domain ms:Agency ;
+    rdfs:range xsd:string .
+
+ms:agencyCountry
+    a owl:DatatypeProperty ;
+    rdfs:label "agencyCountry"@en ;
+    rdfs:label "소속사 국가"@ko ;
+    rdfs:domain ms:Agency ;
+    rdfs:range xsd:string .
+
+# v2 신규: Place 속성
+ms:placeType
+    a owl:DatatypeProperty ;
+    rdfs:label "placeType"@en ;
+    rdfs:label "장소 유형"@ko ;
+    rdfs:comment "장소 유형 (예: city, river, building, region, country)."@ko ;
+    rdfs:domain ms:Place ;
+    rdfs:range xsd:string .
+
+ms:placeCountry
+    a owl:DatatypeProperty ;
+    rdfs:label "placeCountry"@en ;
+    rdfs:label "장소 국가"@ko ;
+    rdfs:domain ms:Place ;
+    rdfs:range xsd:string .
+
+# =========================================================
+# 8. SKOS Genre Hierarchy — Placeholder (v1 보존)
+# =========================================================
+
+msd:genre_korean_popular
+    a skos:Concept , ms:Genre ;
+    skos:prefLabel "한국 대중음악"@ko ;
+    skos:prefLabel "Korean Popular Music"@en ;
+    skos:definition "한국에서 제작·유통되는 대중음악 전반."@ko .
+
+msd:genre_kpop
+    a skos:Concept , ms:Genre ;
+    skos:prefLabel "K-Pop"@en ;
+    skos:prefLabel "케이팝"@ko ;
+    skos:broader msd:genre_korean_popular ;
+    skos:definition "아이돌 중심의 한국 대중음악 장르."@ko .
+
+msd:genre_ballad
+    a skos:Concept , ms:Genre ;
+    skos:prefLabel "Ballad"@en ;
+    skos:prefLabel "발라드"@ko ;
+    skos:broader msd:genre_korean_popular ;
+    skos:definition "서정적이고 감성적인 한국 발라드."@ko .
+
+msd:genre_hiphop
+    a skos:Concept , ms:Genre ;
+    skos:prefLabel "Hip-Hop"@en ;
+    skos:prefLabel "힙합"@ko ;
+    skos:broader msd:genre_korean_popular ;
+    skos:definition "랩과 비트 중심의 힙합 음악."@ko .
+
+msd:genre_rnb
+    a skos:Concept , ms:Genre ;
+    skos:prefLabel "R&B"@en ;
+    skos:prefLabel "알앤비"@ko ;
+    skos:broader msd:genre_korean_popular ;
+    skos:definition "리듬 앤 블루스 계열 음악."@ko .
+
+msd:genre_rock
+    a skos:Concept , ms:Genre ;
+    skos:prefLabel "Rock"@en ;
+    skos:prefLabel "록"@ko ;
+    skos:broader msd:genre_korean_popular ;
+    skos:definition "기타 중심의 록 음악."@ko .
+
+msd:genre_indie
+    a skos:Concept , ms:Genre ;
+    skos:prefLabel "Indie"@en ;
+    skos:prefLabel "인디"@ko ;
+    skos:broader msd:genre_korean_popular ;
+    skos:definition "독립 레이블 또는 인디 씬의 음악."@ko .
+
+msd:genre_trot
+    a skos:Concept , ms:Genre ;
+    skos:prefLabel "Trot"@en ;
+    skos:prefLabel "트로트"@ko ;
+    skos:broader msd:genre_korean_popular ;
+    skos:definition "한국 전통 대중가요 트로트."@ko .
+
+# =========================================================
+# 9. Mood Instances — Placeholder (v1 보존)
+# =========================================================
+
+msd:mood_happy
+    a ms:Mood ;
+    rdfs:label "Happy"@en ;
+    rdfs:label "행복"@ko .
+
+msd:mood_sad
+    a ms:Mood ;
+    rdfs:label "Sad"@en ;
+    rdfs:label "슬픔"@ko .
+
+msd:mood_energetic
+    a ms:Mood ;
+    rdfs:label "Energetic"@en ;
+    rdfs:label "에너지"@ko .
+
+msd:mood_calm
+    a ms:Mood ;
+    rdfs:label "Calm"@en ;
+    rdfs:label "평온"@ko .
+
+msd:mood_romantic
+    a ms:Mood ;
+    rdfs:label "Romantic"@en ;
+    rdfs:label "로맨틱"@ko .
+
+msd:mood_melancholic
+    a ms:Mood ;
+    rdfs:label "Melancholic"@en ;
+    rdfs:label "우울"@ko .
+
+# =========================================================
+# 10. Era Instances — Placeholder (v1 보존)
+# =========================================================
+
+msd:era_80s
+    a ms:Era ;
+    rdfs:label "1980s"@en ;
+    rdfs:label "80년대"@ko .
+
+msd:era_90s
+    a ms:Era ;
+    rdfs:label "1990s"@en ;
+    rdfs:label "90년대"@ko .
+
+msd:era_2000s
+    a ms:Era ;
+    rdfs:label "2000s"@en ;
+    rdfs:label "2000년대"@ko .
+
+msd:era_2010s
+    a ms:Era ;
+    rdfs:label "2010s"@en ;
+    rdfs:label "2010년대"@ko .
+
+msd:era_2020s
+    a ms:Era ;
+    rdfs:label "2020s"@en ;
+    rdfs:label "2020년대"@ko .

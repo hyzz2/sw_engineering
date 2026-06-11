@@ -1,0 +1,9 @@
+{ "head": {
+    "vars": [ "song" , "title" , "inf" ]
+  } ,
+  "results": {
+    "bindings": [
+      
+    ]
+  }
+}

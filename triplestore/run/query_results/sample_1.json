@@ -1,0 +1,14 @@
+{ "head": {
+    "vars": [ "title" ]
+  } ,
+  "results": {
+    "bindings": [
+      { 
+        "title": { "type": "literal" , "value": "Dawn Chaser" }
+      } ,
+      { 
+        "title": { "type": "literal" , "value": "Fading Letter" }
+      }
+    ]
+  }
+}

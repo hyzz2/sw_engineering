@@ -1,0 +1,16 @@
+{ "head": {
+    "vars": [ "title" , "artist" ]
+  } ,
+  "results": {
+    "bindings": [
+      { 
+        "title": { "type": "literal" , "value": "Old Radio" } ,
+        "artist": { "type": "literal" , "value": "Echo" }
+      } ,
+      { 
+        "title": { "type": "literal" , "value": "Fading Letter" } ,
+        "artist": { "type": "literal" , "value": "Aurora" }
+      }
+    ]
+  }
+}
